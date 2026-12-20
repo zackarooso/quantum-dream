@@ -42,6 +42,7 @@ header .orn path{stroke:#0a0908}header .orn circle{stroke:#f6efe2}
 .lede{font-size:19px;line-height:1.9;text-align:center;margin:0 4px 34px}
 .snd{display:block;margin:0 auto 38px;font:500 13px var(--caps);letter-spacing:.28em;text-shadow:var(--glow);color:var(--gold);background:none;border:1px solid var(--gold);border-radius:0;padding:0 22px;min-height:44px;cursor:pointer}
 .snd[aria-pressed=true]{background:var(--gold);color:#0a0908}
+#snd[aria-pressed=false]{animation:callglow 2.4s ease-in-out infinite}@keyframes callglow{0%,100%{box-shadow:0 0 6px rgba(242,193,78,.25);color:var(--gold)}50%{box-shadow:0 0 22px rgba(242,193,78,.75),inset 0 0 10px rgba(242,193,78,.25);color:#fff4d6}}
 .snd:focus-visible{outline:2px solid var(--shu);outline-offset:3px}
 </style>
 <header>
@@ -53,7 +54,7 @@ header .orn path{stroke:#0a0908}header .orn circle{stroke:#f6efe2}
 <svg class="orn" viewBox="0 0 140 16" aria-hidden="true"><path d="M0 8H54M86 8H140" stroke="#c99a2e"/><circle cx="70" cy="8" r="6" fill="none" stroke="#b8432d" stroke-width="1.4" stroke-dasharray="30 8"/></svg>
 </header>
 <p class="lede">Every night you fall asleep and something happens that cannot be predicted. For one hour, 150 people move together through one night's sleep, and everything they see and hear is chosen by the oldest dice in the universe: atoms that break apart at random, with nothing deciding when.</p>
-<div class="toggles"><button class="snd" id="snd" aria-pressed="true">sound on · tap to mute</button><button class="snd" id="fogBtn" aria-pressed="false">add fog</button></div>
+<div class="toggles"><button class="snd" id="snd" aria-pressed="false">tap here to turn the sound on</button><button class="snd" id="fogBtn" aria-pressed="false">add fog</button></div>
 
 <style>
 .plate{border:2px solid var(--shu);padding:3px;margin:0 0 44px;background:#0d0b0a}
@@ -462,7 +463,7 @@ let sd = 7; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
 const GOLD = '#f2c14e';
 
 /* ---------- sound ---------- */
-let ac = null, on = true, rev = null, verb = null, master = null;
+let ac = null, on = false, rev = null, verb = null, master = null;
 const buildGraph = ctx => {
   master = ctx.createGain(); master.gain.value = .9;
   const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3;
@@ -498,7 +499,7 @@ const wake = () => {
 ['pointerdown', 'pointerup', 'mousedown', 'click', 'keydown', 'touchstart', 'touchend', 'wheel'].forEach(ev => window.addEventListener(ev, wake, { passive: true }));
 sb.addEventListener('click', () => {
   wake(); on = !on;
-  sb.setAttribute('aria-pressed', on); sb.textContent = on ? 'sound on · tap to mute' : 'sound off · tap to listen';
+  sb.setAttribute('aria-pressed', on); sb.textContent = on ? 'sound on · tap to mute' : 'tap here to turn the sound on';
 });
 const send = (node, dry, wetAmt) => {
   const g1 = ac.createGain(), g2 = ac.createGain(); g1.gain.value = dry; g2.gain.value = wetAmt;
