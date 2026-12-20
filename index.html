@@ -53,7 +53,7 @@ header .orn path{stroke:#0a0908}header .orn circle{stroke:#f6efe2}
 <svg class="orn" viewBox="0 0 140 16" aria-hidden="true"><path d="M0 8H54M86 8H140" stroke="#c99a2e"/><circle cx="70" cy="8" r="6" fill="none" stroke="#b8432d" stroke-width="1.4" stroke-dasharray="30 8"/></svg>
 </header>
 <p class="lede">Every night you fall asleep and something happens that no one can predict, not even you. For one hour, two hundred people will fall asleep together, and the night they dream will be chosen by the oldest dice in the universe: atoms breaking apart at moments nothing decides.</p>
-<div class="toggles"><button class="snd" id="snd" aria-pressed="false">listen, with sound</button><button class="snd" id="fogBtn" aria-pressed="false">add fog</button></div>
+<div class="toggles"><button class="snd" id="snd" aria-pressed="true">sound on · tap to mute</button><button class="snd" id="fogBtn" aria-pressed="false">add fog</button></div>
 
 <style>
 .plate{border:2px solid var(--shu);padding:3px;margin:0 0 44px;background:#0d0b0a}
@@ -461,7 +461,7 @@ let sd = 7; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
 const GOLD = '#f2c14e';
 
 /* ---------- sound ---------- */
-let ac = null, on = false, rev = null, verb = null, master = null;
+let ac = null, on = true, rev = null, verb = null, master = null;
 const buildGraph = ctx => {
   master = ctx.createGain(); master.gain.value = .9;
   const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3;
@@ -487,12 +487,17 @@ const buildGraph = ctx => {
   hpv.connect(conv); conv.connect(shelf); shelf.connect(wet); wet.connect(master); verb = hpv;
 };
 const sb = $('snd');
-sb.addEventListener('click', () => {
+/* sound is on by default; browsers only let it start after the first touch, click or key anywhere on the page */
+const wake = () => {
   try {
     if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); buildGraph(ac); }
-    ac.resume(); on = !on;
-    sb.setAttribute('aria-pressed', on); sb.textContent = on ? 'sound on' : 'listen, with sound';
+    if (ac.state !== 'running') ac.resume();
   } catch (e) { sb.textContent = 'sound unavailable'; }
+};
+['pointerdown', 'pointerup', 'mousedown', 'click', 'keydown', 'touchstart', 'touchend', 'wheel'].forEach(ev => window.addEventListener(ev, wake, { passive: true }));
+sb.addEventListener('click', () => {
+  wake(); on = !on;
+  sb.setAttribute('aria-pressed', on); sb.textContent = on ? 'sound on · tap to mute' : 'sound off · tap to listen';
 });
 const send = (node, dry, wetAmt) => {
   const g1 = ac.createGain(), g2 = ac.createGain(); g1.gain.value = dry; g2.gain.value = wetAmt;
@@ -500,7 +505,7 @@ const send = (node, dry, wetAmt) => {
 };
 /* the Geiger click: a sharp tick that rings out into the big room */
 const tick = (v, t0 = 0) => {
-  if (!on) return;
+  if (!on || !ac || ac.state !== 'running') return;
   const t = ac.currentTime + t0;
   const n = ac.createBufferSource(), b = ac.createBuffer(1, 180, ac.sampleRate), d = b.getChannelData(0);
   for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 2);
@@ -513,7 +518,7 @@ const tick = (v, t0 = 0) => {
 const BELLS = [62, 64, 67, 69, 71, 74, 76, 79, 81, 83, 86];
 let bellAt = 4;
 const waterDrop = (vol = 1, t0 = 0) => {
-  if (!on) return;
+  if (!on || !ac || ac.state !== 'running') return;
   bellAt = Math.max(0, Math.min(BELLS.length - 1, bellAt + (Math.random() < .5 ? -1 : 1) * (Math.random() < .7 ? 1 : 2)));
   const hz = 440 * Math.pow(2, (BELLS[bellAt] - 69) / 12), t = ac.currentTime + t0;
   const g = ac.createGain(), f = ac.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 2400; f.Q.value = .2;
@@ -531,7 +536,7 @@ const waterDrop = (vol = 1, t0 = 0) => {
   sh.connect(sg); sg.connect(verb); sh.start(t); sh.stop(t + 4.6);
 };
 const tone = (f, t0, dur, vol, slide) => {
-  if (!on) return;
+  if (!on || !ac || ac.state !== 'running') return;
   const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + t0;
   o.frequency.setValueAtTime(f, t);
   if (slide) o.frequency.exponentialRampToValueAtTime(f * slide, t + dur);
@@ -807,7 +812,7 @@ const whisperVoice = (at, pan, lvl) => {
   }
 };
 const padTurn = () => {
-  if (!on) return;
+  if (!on || !ac || ac.state !== 'running') return;
   const n = 3 + Math.floor(Math.random() * 4), t = ac.currentTime;
   for (let v = 0; v < n; v++) whisperVoice(t + .9 + Math.random() * 1.8, (Math.random() - .5) * 1.6, .1 + Math.random() * .08);
 };
