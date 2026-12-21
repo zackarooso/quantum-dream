@@ -117,7 +117,7 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 <div class="sub">one guest, one night, walked through</div>
 <div class="by">created by the artist Zack Meyers</div>
 </header>
-<p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening of guests flowing through the rooms: room 1, the pool room; room 2, the tree room; the waiting hall; and room 3, one big room in two parts, 3A the shadow of the dawn room and 3B the morning bar.</p>
+<p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening of guests flowing through the rooms: room 1, the pool room; room 2, the tree room; the waiting hall; and room 3, one big room in two parts with a heavy curtain between them: 3A the shadow of the dawn room and 3B the morning bar.</p>
 
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>図</span></div>
@@ -132,7 +132,7 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 </div>
 <div class="ctrl"><button id="bPlay" aria-pressed="true">playing</button><button id="bFast" aria-pressed="false">faster</button><button id="bReset">start the night again</button></div>
 <div class="text">
-<p>Gold dots are guests. Around the tree, the small lights are futons: <em class="t">gold when free</em>, dark when someone is lying there. Guests leaving the tree room wait in the waiting hall. Every ten to fifteen minutes the dawn wall glows: a group wakes at the front of room 3A, the shadow of the dawn room, then drifts back to room 3B, the morning bar. Watch the line of glass: each click sends a pulse from the pool lantern, over the tree, to the dawn lantern.</p>
+<p>Gold dots are guests. Around the tree, the small lights are futons: <em class="t">gold when free</em>, dark when someone is lying there. Guests leaving the tree room wait in the waiting hall. Every ten to fifteen minutes the dawn wall glows: a group wakes in room 3A, the shadow of the dawn room, then walks through the curtain into room 3B, the morning bar. Watch the line of glass: each click sends a pulse from the pool lantern, over the tree, to the dawn lantern.</p>
 <h3>The numbers behind it</h3>
 <table>
 <tr><td>arrivals</td><td>about 400 an hour, from 5 pm, last entry 9 pm</td></tr>
@@ -191,7 +191,7 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 <div class="num" lang="ja"><span>朝</span></div>
 <h2>The Morning</h2>
 <div class="when">stop 6 · room 3B · the morning bar · as long as you like</div>
-<div class="stop"><div><h4>what you feel</h4><p>When your piece ends, you drift to the back of the room, the morning bar, while the next group sits down in front. Warm light, a bar, couches, somewhere to talk about what just happened. Drinks are bought here. Every ten to fifteen minutes, a brand-new piece plays from the front.</p><p>And you take the night home: your washi card, now with a wax seal on it. At home, tap your phone to it and it plays your piece again.</p></div><div><h4>behind the scenes</h4><p>The shadow of the dawn room and the morning bar are one big room, split by a curtain: 3A at the front by the dawn wall, 3B at the back. The curtain blocks light but lets sound through, so every new piece still carries to the people at the back.</p><p>Because people can stay as long as they like, this is the biggest space: plan for about 300.</p><p><b>There are two dawns.</b> One is quick: each group gets its own dawn on the paper wall in 3A, about seven minutes, dark to gold. The other is slow: the light in the morning bar starts at evening dimness when doors open and rises very slowly across the whole night, warmer and brighter, until it is full morning by about 10:30 pm. No one is asked to leave. When it is fully morning, people know it is time to go home, and they drift out on their own.</p><p>The slow dawn never reaches the waking. The heavy curtain between 3A and 3B holds back the bar's light, so the bar never has to dim. So the last group of the night wakes in the same darkness as the first. The last waking ends before the bar's light is full.</p><p>This is also where the night earns: drinks, and vinyl pre-orders of your night's piece.</p></div></div>
+<div class="stop"><div><h4>what you feel</h4><p>When your piece ends, you walk through the heavy curtain behind you into the morning bar, while the next group sits down in front. Warm light, a bar, couches, somewhere to talk about what just happened. Drinks are bought here. Every ten to fifteen minutes, a brand-new piece plays from the front.</p><p>And you take the night home: your washi card, now with a wax seal on it. At home, tap your phone to it and it plays your piece again.</p></div><div><h4>behind the scenes</h4><p>The shadow of the dawn room and the morning bar are one big room, split in two by a heavy curtain that runs the full width of the room: 3A at the front by the dawn wall, 3B behind the curtain. The curtain blocks light but lets sound through, so every new piece still carries to the people at the back.</p><p>Because people can stay as long as they like, this is the biggest space: plan for about 300.</p><p><b>There are two dawns.</b> One is quick: each group gets its own dawn on the paper wall in 3A, about seven minutes, dark to gold. The other is slow: the light in the morning bar starts at evening dimness when doors open and rises very slowly across the whole night, warmer and brighter, until it is full morning by about 10:30 pm. No one is asked to leave. When it is fully morning, people know it is time to go home, and they drift out on their own.</p><p>The slow dawn never reaches the waking. The heavy curtain between 3A and 3B holds back the bar's light, so the bar never has to dim. So the last group of the night wakes in the same darkness as the first. The last waking ends before the bar's light is full.</p><p>This is also where the night earns: drinks, and vinyl pre-orders of your night's piece.</p></div></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>帰</span></div>
@@ -347,7 +347,7 @@ const DOORS = { poolIn: { x: 118, y: 285 }, treeIn: { x: 366, y: 285 }, hallIn: 
 const spotPool = () => { const a = rand(0, Math.PI * 2), r = rand(62, 104); return { x: poolC.x + Math.cos(a) * r, y: poolC.y + Math.sin(a) * r * 1.9 }; };
 const spotHall = () => ({ x: rand(668, 690), y: rand(160, 440) });
 const spotWake = () => ({ x: rand(724, 872), y: rand(140, 250) });
-const spotBar = () => ({ x: rand(724, 872), y: rand(290, 515) });
+const spotBar = () => ({ x: rand(724, 872), y: rand(318, 515) });
 
 /* ---- the night ---- */
 const START = 17 * 60, LAST = 21 * 60, CLOSE = 22.5 * 60, RATE = 400 / 60, EVERY = 10, WAKE = 7;
@@ -433,9 +433,9 @@ function draw() {
   cx.fillStyle = g2; cx.fillRect(d.x + 12, d.y + 38, d.w - 24, 30);
   cx.fillStyle = 'rgba(20,30,34,.9)'; cx.fillRect(d.x + 12, d.y + 70, d.w - 24, 10);
   cx.fillStyle = `rgba(242,193,78,${.08 + wk * .3})`; cx.fillRect(d.x + 12, d.y + 70, d.w - 24, 10);
-  cx.strokeStyle = 'rgba(241,234,220,.12)'; cx.setLineDash([3, 4]); cx.beginPath(); cx.moveTo(d.x + 8, 270); cx.lineTo(d.x + d.w - 8, 270); cx.stroke(); cx.setLineDash([]);
+  cx.strokeStyle = 'rgba(210,58,42,.85)'; cx.lineWidth = 3; cx.beginPath(); for (let x = d.x; x <= d.x + d.w; x += 6) { const yy = 274 + Math.sin(x * .45) * 2; x === d.x ? cx.moveTo(x, yy) : cx.lineTo(x, yy); } cx.stroke(); cx.lineWidth = 1;
   cx.fillStyle = 'rgba(241,234,220,.45)'; cx.font = '500 9px "Zen Kaku Gothic New", sans-serif'; cx.textAlign = 'right';
-  cx.fillText('3A · WAKING', d.x + d.w - 10, 264); cx.fillText('3B · THE MORNING BAR', d.x + d.w - 10, 286);
+  cx.fillText('3A · WAKING', d.x + d.w - 10, 262); cx.textAlign = 'center'; cx.fillStyle = 'rgba(210,58,42,.95)'; cx.fillText('CURTAIN', d.x + d.w / 2, 290); cx.textAlign = 'right'; cx.fillStyle = 'rgba(241,234,220,.45)'; cx.fillText('3B · THE MORNING BAR', d.x + d.w - 10, 304);
   cx.fillStyle = 'rgba(160,110,60,.45)'; cx.fillRect(d.x + 14, d.y + 470, d.w - 28, 12);
   /* the glass line and its pulses */
   cx.strokeStyle = 'rgba(242,193,78,.16)'; cx.lineWidth = 1.5; cx.beginPath(); LINE.forEach((p, i) => i ? cx.lineTo(p.x, p.y) : cx.moveTo(p.x, p.y)); cx.stroke(); cx.lineWidth = 1;
