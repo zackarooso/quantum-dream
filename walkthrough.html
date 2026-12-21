@@ -117,94 +117,94 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 <div class="sub">one guest, one night, walked through</div>
 <div class="by">created by the artist Zack Meyers</div>
 </header>
-<p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening of guests flowing through the four rooms.</p>
+<p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening of guests flowing through the rooms: room 1, the pool room; room 2, the tree room; the waiting hall; and room 3, one big room in two parts, 3A the shadow of the dawn room and 3B the morning bar.</p>
 
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>図</span></div>
-<div class="art plan"><div class="room">THE WHOLE NIGHT · FROM ABOVE</div><canvas id="plan" width="900" height="600" aria-label="Animated floor plan: guests arrive at the door, wander by the pool, lie under the tree, wake together every ten minutes, and linger at the bar"></canvas></div>
+<div class="art plan"><div class="room">THE WHOLE NIGHT · FROM ABOVE</div><canvas id="plan" width="900" height="600" aria-label="Animated floor plan: guests arrive at the door, wander in the pool room, lie under the tree, wait in the hall, wake together in the shadow of the dawn room, and linger at the morning bar"></canvas></div>
 <div class="hud">
-<div><b id="hClock">6:00 pm</b><span>time tonight</span></div>
+<div><b id="hClock">5:00 pm</b><span>time tonight</span></div>
 <div><b id="hTotal">0</b><span>guests so far</span></div>
 <div><b id="hNext">&mdash;</b><span>next waking</span></div>
-<div><b id="hPool">0</b><span>at the pool</span></div>
-<div><b id="hTree">0 / 150</b><span>under the tree</span></div>
-<div><b id="hBar">0</b><span>in the morning</span></div>
+<div><b id="hPool">0</b><span>pool room</span></div>
+<div><b id="hTree">0 / 150</b><span>tree room</span></div>
+<div><b id="hBar">0</b><span>rooms 3A and 3B</span></div>
 </div>
 <div class="ctrl"><button id="bPlay" aria-pressed="true">playing</button><button id="bFast" aria-pressed="false">faster</button><button id="bReset">start the night again</button></div>
 <div class="text">
-<p>Gold dots are guests. Around the tree, the small lights are futons: <em class="t">gold when free</em>, dark when someone is lying there. Guests leaving the tree wait in the hall; every ten minutes the dawn wall glows, a group wakes at the front of the shadow of the dawn, then drifts back to the bar. Watch the line of glass: each click sends a pulse from the pool lantern, over the tree, to the dawn lantern.</p>
+<p>Gold dots are guests. Around the tree, the small lights are futons: <em class="t">gold when free</em>, dark when someone is lying there. Guests leaving the tree room wait in the waiting hall. Every ten to fifteen minutes the dawn wall glows: a group wakes at the front of room 3A, the shadow of the dawn room, then drifts back to room 3B, the morning bar. Watch the line of glass: each click sends a pulse from the pool lantern, over the tree, to the dawn lantern.</p>
 <h3>The numbers behind it</h3>
 <table>
-<tr><td>arrivals</td><td>about 400 an hour, from 6 pm, last entry 9 pm</td></tr>
-<tr><td>closing</td><td>the morning light is full by 10:30 pm, and the room empties soon after</td></tr>
-<tr><td>the pool</td><td>at least ten minutes, tea if you want it, then wait for a futon</td></tr>
-<tr><td>the tree</td><td>150 futons, about twenty minutes each</td></tr>
-<tr><td>the waking</td><td>every ten minutes, about seven minutes long</td></tr>
-<tr><td>the morning</td><td>about thirty minutes on average, some much longer</td></tr>
+<tr><td>arrivals</td><td>about 400 an hour, from 5 pm, last entry 9 pm</td></tr>
+<tr><td>closing</td><td>the morning light is full by 10:30 pm; last guests out by about 10:30 to 11</td></tr>
+<tr><td>the pool room</td><td>at least ten minutes, tea if you want it, then wait for a futon</td></tr>
+<tr><td>the tree room</td><td>150 futons, about twenty minutes each</td></tr>
+<tr><td>the waking (3A)</td><td>every ten to fifteen minutes, about seven minutes long; the plan uses ten</td></tr>
+<tr><td>the morning bar (3B)</td><td>about thirty minutes on average, some much longer</td></tr>
 </table>
 <p>Every number here is a placeholder to tune once we know the space. The plan is for seeing where people gather, not a promise.</p>
 <h3>What a full night showed</h3>
-<p>Running these numbers from 6 pm to closing:</p>
+<p>Running these numbers from 5 pm to closing:</p>
 <table>
-<tr><td>guests</td><td>about 1,200 in one night</td></tr>
-<tr><td>the tree</td><td>full or nearly full from about 7 pm on, so the tree sets the pace of the whole night; the last guests lie down about 9:15 and wake by about 9:45</td></tr>
-<tr><td>the pool</td><td>around 90 to 115 people at once, wandering, some with tea, while they wait for a futon</td></tr>
-<tr><td>the hall</td><td>up to about 80 waiting for the next waking, so it needs real room, not a corridor</td></tr>
-<tr><td>the waking</td><td>groups of about 60 to 80 every ten minutes, so the front of the shadow of the dawn seats about 80</td></tr>
-<tr><td>the morning</td><td>the fullest room, 250 to 300 at once around 8 to 9 pm</td></tr>
+<tr><td>guests</td><td>about 1,550 to 1,600 in one night</td></tr>
+<tr><td>the tree room</td><td>120 to 140 of the 150 futons in use from about 5:45 pm on, so the tree sets the pace of the whole night; the last guests lie down about 9:15 and wake by about 9:45</td></tr>
+<tr><td>the pool room</td><td>around 70 to 90 people at once, peaking near 125, wandering, some with tea, while they wait for a futon</td></tr>
+<tr><td>the waiting hall</td><td>up to about 80 people, waiting at most about ten minutes, so it needs real room, not a corridor</td></tr>
+<tr><td>the waking (3A)</td><td>groups of about 60 to 80 at a time, so the front of the shadow of the dawn room seats about 80</td></tr>
+<tr><td>the morning bar (3B)</td><td>the fullest space, about 220 to 250 at once from 6:30 pm, peaking near 300</td></tr>
 </table>
-<p>The tree is the limit: 150 futons for twenty minutes moves about 450 people an hour, whatever else changes. So the length of the night decides the number of guests: closing at 9 pm means about 1,200; every extra hour adds about 400.</p>
-<p>The unexpected part: the bar, not the show rooms, is the biggest space to plan for. Room three should hold about 300, and the slow morning light is what keeps it from overflowing. That is also where the night earns.</p>
+<p>The tree is the limit: 150 futons for twenty minutes can take about 450 people an hour. At 400 an hour it stays nearly full without a long wait. Every extra hour open adds about 400 guests.</p>
+<p>The unexpected part: the morning bar, not the show rooms, is the biggest space to plan for. Room 3 as a whole should hold about 300, and the slow morning light is what keeps it from overflowing. That is also where the night earns.</p>
 </div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>券</span></div>
 <h2>The Ticket</h2>
-<div class="when">stop 1 · before you arrive · at the door</div>
-<div class="stop"><div><h4>what you feel</h4><p>You book a time to arrive, not a show time. Inside that window, you come whenever you like.</p><p>At the door it is already dim. Someone takes your coat and your phone; you get it back when you leave.</p></div><div><h4>behind the scenes</h4><p>Tickets are sold in arrival windows, about thirty minutes each, so people arrive spread out rather than all at once.</p><p>Phones are handed in at check-in and sealed in pouches for the whole night, just as The Light We Leave Behind collected phones. That keeps the rooms dark and the mirror moments unphotographed.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> How long is the arrival window, and how many tickets per window? Ask Cedd.</p></div>
+<div class="when">stop 1 · before you arrive · the front door</div>
+<div class="stop"><div><h4>what you feel</h4><p>You book a time to arrive, not a show time. Inside that window, you come whenever you like.</p><p>At the door it is already dim. Someone takes your coat and your phone; you get them back when you leave. In return you are handed your ticket: a small, blank card of washi paper. Keep it. It becomes your night.</p></div><div><h4>behind the scenes</h4><p>Tickets are sold in arrival windows, about thirty minutes each, so people arrive spread out rather than all at once.</p><p>Phones are handed in at check-in and sealed in pouches for the whole night. That keeps the rooms dark and the mirror moments unphotographed.</p><p>Each washi card has a tiny chip hidden inside. How it works is explained further down.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> How long is the arrival window, and how many tickets per window? Ask Cedd.</p></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>池</span></div>
 <h2>The Pool</h2>
-<div class="when">stop 2 · room one · stay as long as you like</div>
-<div class="stop"><div><h4>what you feel</h4><p>If you like, you can buy a cup of warm sleepy-time tea at the tea counter. You wander around the pool, sunk a step or two into the floor. Above it hangs the Geiger counter lantern, glowing with every click.</p><p>A drop falls, the rings spread. There are a few low couches around the edge if you want to sit. You can stay ten minutes or forty.</p></div><div><h4>behind the scenes</h4><p>This room is a lounge, not a theatre. Nobody needs a seat, so it holds everyone waiting for the tree without feeling like a queue. And with no big sunken pit to build into a concrete stage floor, it is much simpler to build.</p><p>The tea is optional and paid for separately, the first thing the night earns. A host watches the tree door and invites the next people in as futons free up.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> How deep is the pool sunk? That gets settled with the floor plan of a real space.</p></div>
+<div class="when">stop 2 · room 1 · the pool room · stay as long as you like</div>
+<div class="stop"><div><h4>what you feel</h4><p>If you like, you can buy a cup of warm sleepy-time tea at the tea counter. You wander around the pool, sunk a step or two into the floor. Above it hangs the Geiger counter lantern, glowing with every click.</p><p>Each click releases a single drop of water from above. It falls into the pool, and where it lands, rings of light spread across the surface. There are a few low couches around the edge if you want to sit. You can stay ten minutes or forty.</p></div><div><h4>behind the scenes</h4><p>The pool room is a lounge, not a theatre. Nobody needs a seat, so it holds everyone waiting for the tree without feeling like a queue. And with no big sunken pit to build into a concrete stage floor, it is much simpler to build.</p><p>The tea is optional and paid for separately, the first thing the night earns. A host watches the tree room door and invites the next people in as futons free up.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> How deep is the pool sunk? That gets settled with the floor plan of a real space. And should the tea counter sell snacks too? Ask Cedd.</p></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>樹</span></div>
 <h2>The Tree</h2>
-<div class="when">stop 3 · room two · about twenty minutes</div>
-<div class="art fut"><canvas id="futon" width="900" height="340" aria-label="Animation: a free futon glows gold, the usher points a guest to it, they lie down and the light goes out, after about twenty minutes a soft vibration and the light glows back, they get up and walk to the hall"></canvas><div class="fcap"><span id="fNum">1</span><span id="fTxt"></span></div></div><div class="stop"><div><h4>what you feel</h4><p>At the doorway, an usher points you to a futon whose little light is glowing gold. As you lie down, the light goes out, and the usher whispers: the tree listens; the stiller you get, the deeper it dreams.</p><p>Above you, the mirror ceiling shows you yourself, lying among the branches. A thin line of glass runs overhead, and with every click a pulse of gold passes silently through it, on its way to the morning.</p></div><div><h4>behind the scenes</h4><p>One in, one out. Every futon has a pressure pad: it switches the light, so the free places show themselves, and it measures stillness for the tree.</p><p>The tree listens to the whole room averaged together, so people coming and going stay under a threshold and do not disturb it.</p><p>The glass line carries the heartbeat: one Geiger tube drives both lanterns, in room one and at the dawn wall, so one universe decides for the whole building. Here it is light only, no sound.</p></div></div>
+<div class="when">stop 3 · room 2 · the tree room · about twenty minutes</div>
+<div class="art fut"><canvas id="futon" width="900" height="340" aria-label="Animation: a free futon glows gold, the usher points a guest to it, they lie down and the light goes out, after about twenty minutes a soft vibration and the light glows back, they get up and walk to the hall"></canvas><div class="fcap"><span id="fNum">1</span><span id="fTxt"></span></div></div><div class="stop"><div><h4>what you feel</h4><p>At the doorway, an usher points you to a futon whose little light is glowing gold. As you lie down, the light goes out, and the usher whispers: the tree listens; the stiller you get, the deeper it dreams.</p><p>Above you, the mirror ceiling shows you lying among the branches, and everyone else too: every sleeper, the whole tree, the room. You see how small you are in the whole of it. A thin line of glass runs overhead, and with every click a pulse of gold passes silently through it, on its way to the dawn.</p></div><div><h4>behind the scenes</h4><p>One in, one out. Every futon has a pressure pad. When someone lies down, it turns the light off and starts their twenty minutes. When the futon is empty, the light glows, so the free places show themselves.</p><p>Stillness is measured only on futons where someone is lying down, from the moment they lie down until they get up. The tree hears the average of those people. Ushers walking around, and people arriving or leaving, never count.</p><p>The glass line carries the heartbeat: one Geiger tube drives both lanterns, in the pool room and at the dawn wall, so one universe decides for the whole building. In the tree room it is light only, no sound.</p></div></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>目</span></div>
 <h2>The Wake-Up</h2>
-<div class="when">stop 4 · the end of your dream</div>
-<div class="stop"><div><h4>what you feel</h4><p>After about twenty minutes, a soft vibration under your back, and your light slowly glows back on, like dawn arriving early just for you.</p><p>You can get up earlier whenever you like. It is a nudge, never a kick out.</p></div><div><h4>behind the scenes</h4><p>The futon times each person from the moment they lie down. When they stand, their light comes on and the next person comes in from the pool.</p><p>The tree room never empties and never stops.</p></div></div>
+<div class="when">stop 4 · still in the tree room · the end of your dream</div>
+<div class="stop"><div><h4>what you feel</h4><p>After about twenty minutes, a soft vibration under your back, and your light slowly glows back on, like dawn arriving early just for you.</p><p>You can get up earlier whenever you like. It is a nudge, never a kick out.</p></div><div><h4>behind the scenes</h4><p>The futon times each person from the moment they lie down. When they stand, their light comes on and the next person comes in from the pool room.</p><p>The tree room never empties and never stops.</p></div></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>暁</span></div>
 <h2>The Waking</h2>
-<div class="when">stop 5 · the front of the shadow of the dawn · every ten minutes</div>
-<div class="stop"><div><h4>what you feel</h4><p>You wait in a dim hallway, the last moment of sleep. Then the doors open and your group walks in together, into the third room, the shadow of the dawn, to its front, facing a great paper wall. The second lantern hangs there, flashing with the same clicks you saw by the pool.</p><p>The dawn begins: the wall glows red, then gold, doubled in the long reflecting pool. Everyone speaks the line together: <em class="t">I am lucid in this dream.</em> And the room answers with music made from every night so far: every drop, every melody from the tree, every audience's voice, with yours now on top.</p></div><div><h4>behind the scenes</h4><p>This is the one fixed moment. It repeats about every ten minutes: five to seven minutes of music, plus seating the group and the line. Each group is about 60 to 100 people.</p><p>Every ten minutes is better than fifteen: smaller groups, a shorter wait in the hall, and the choir is still full, because every audience before them sings underneath.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> If people come out of the tree just after a waking starts, do they slip in or wait in the hall for the next one?</p></div>
+<div class="when">stop 5 · the waiting hall, then room 3A · the shadow of the dawn room</div>
+<div class="stop"><div><h4>what you feel</h4><p>You leave the tree room into a dim hallway, the waiting hall, the last moment of sleep. You wait at most about ten minutes. Then the doors open and your group walks into the shadow of the dawn room together. At the door, you tap your card on a small reader, and an usher presses a wax seal onto it.</p><p>You sit facing a great paper wall. The second lantern hangs there, flashing with the same clicks you saw by the pool. The dawn begins: the wall glows red, then gold, doubled in the long reflecting pool. Everyone speaks the line together: <em class="t">I am lucid in this dream.</em> And the room answers with music made from every night so far: every drop, every melody from the tree, every audience's voice, with yours now on top.</p></div><div><h4>behind the scenes</h4><p>This is the one fixed moment. It repeats about every ten to fifteen minutes: five to seven minutes of music, plus seating the group, the line, and moving them back to the bar.</p><p>Shorter is better: smaller groups, a shorter wait in the hall, and the choir is still full, because every audience before them sings underneath. If you come out of the tree just after a waking starts, you wait in the hall for the next one.</p></div></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>朝</span></div>
 <h2>The Morning</h2>
-<div class="when">stop 6 · the back of the shadow of the dawn · as long as you like</div>
-<div class="stop"><div><h4>what you feel</h4><p>When your piece ends, you drift back with a drink while the next group sits down in front. Warm light, a bar, couches, somewhere to talk about what just happened. Every ten minutes a brand-new piece plays.</p><p>And you take the night home. Your ticket is a small card of washi paper, blank when you arrive. At the bar it is printed for you: the click count at the moment you woke, out of every click since opening night, and the shape of the piece your group woke to, drawn as a line. Inside the card is a tiny chip. At home, tap your phone to it and it plays that piece again.</p></div><div><h4>behind the scenes</h4><p>The waking and the bar are one big room: the front by the dawn wall is where each group wakes, the back is the bar. Nobody is cleared out after their piece.</p><p>Because people can stay as long as they like, this is the biggest room: plan for about 300. No one is asked to leave. The light slowly grows brighter and warmer over an hour or so, a real morning, and people drift out on their own.</p><p>This is also where the night earns: drinks, extra printed cards for friends, and vinyl pre-orders of your night's piece.</p></div></div>
+<div class="when">stop 6 · room 3B · the morning bar · as long as you like</div>
+<div class="stop"><div><h4>what you feel</h4><p>When your piece ends, you drift to the back of the room, the morning bar, while the next group sits down in front. Warm light, a bar, couches, somewhere to talk about what just happened. Drinks are bought here. Every ten to fifteen minutes, a brand-new piece plays from the front.</p><p>And you take the night home: your washi card, now with a wax seal on it. At home, tap your phone to it and it plays your piece again.</p></div><div><h4>behind the scenes</h4><p>The shadow of the dawn room and the morning bar are one big room, split by a sheer curtain: 3A at the front by the dawn wall, 3B at the back. Each time a waking starts, the bar dims and goes quiet, so every new piece still carries to the people at the back.</p><p>Because people can stay as long as they like, this is the biggest space: plan for about 300. No one is asked to leave. The light slowly grows brighter and warmer, a real morning, and people drift out on their own.</p><p>This is also where the night earns: drinks, and vinyl pre-orders of your night's piece.</p></div></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>帰</span></div>
 <h2>Leaving</h2>
 <div class="when">stop 7 · whenever you are ready</div>
-<div class="stop"><div><h4>what you feel</h4><p>You collect your coat and phone and step out. On the way you pass back by the pool, and somewhere in the whispers you might hear your own voice from the line you spoke.</p></div><div><h4>behind the scenes</h4><p>The exit runs past room one so the whispers pay off, without crossing the path of people coming in.</p></div></div>
+<div class="stop"><div><h4>what you feel</h4><p>You collect your coat and phone and step out. On the way you pass back by the pool room, and somewhere in the whispers you might hear your own voice from the line you spoke.</p></div><div><h4>behind the scenes</h4><p>The exit runs past the pool room so the whispers pay off, without crossing the path of people coming in.</p></div></div>
 </div></section>
 
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>札</span></div>
 <h2>How the Card Works</h2>
 <div class="fr">from blank paper to a piece you can play</div>
-<div class="art cardart"><svg viewBox="0 0 900 300" role="img" aria-label="The card's journey: a blank washi card with a hidden chip, tapped on a reader at the door to the dawn, printed at the bar, the printed card with its click count and the shape of the piece, and a phone touching it at home to play the piece">
+<div class="art cardart"><svg viewBox="0 0 900 300" role="img" aria-label="The card's journey: a blank washi card with a hidden chip, tapped on a reader at the dawn room door, a wax seal pressed onto it, the sealed card, and a phone touching it at home to play the piece">
 <defs>
 <pattern id="washi" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#efe6d2"/><path d="M0 4.5 Q2 3 4.5 4.6 T9 4.4" stroke="#d9ccb0" stroke-width=".6" fill="none" opacity=".6"/><path d="M3 0 L3.6 9" stroke="#e2d6bd" stroke-width=".4" opacity=".7"/></pattern>
 <radialGradient id="glo"><stop offset="0" stop-color="#f2c14e" stop-opacity=".8"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
@@ -219,8 +219,8 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 .cardart #arcs path{opacity:0;animation:arc 2.4s infinite}
 .cardart #arcs .a2{animation-delay:.25s}.cardart #arcs .a3{animation-delay:.5s}
 @keyframes arc{0%,60%,100%{opacity:0}15%{opacity:.9}}
-.cardart .slide{animation:slide 5s ease-in-out infinite}
-@keyframes slide{0%,10%{transform:translateY(0)}55%,100%{transform:translateY(-62px)}}
+.cardart .press{animation:press 4s ease-in-out infinite}.cardart .seal{opacity:0;animation:seal 4s ease-in-out infinite}
+@keyframes press{0%,15%{transform:translateY(-20px)}35%,45%{transform:translateY(0)}65%,100%{transform:translateY(-30px);opacity:.0}}@keyframes seal{0%,38%{opacity:0}44%,100%{opacity:1}}
 .cardart .ink{stroke-dasharray:120;stroke-dashoffset:120;animation:ink 5s ease-in-out infinite}
 @keyframes ink{0%,20%{stroke-dashoffset:120}55%,100%{stroke-dashoffset:0}}
 .cardart .glow{animation:breath 3s ease-in-out infinite}
@@ -242,23 +242,20 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 </g>
 <g transform="translate(270 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">2</text><text class="lab" y="26">TAP AT THE DAWN DOOR</text></g>
 
-<!-- 3 printed at the bar -->
+<!-- 3 the wax seal -->
 <g transform="translate(450 150)">
-<clipPath id="slot"><rect x="-50" y="-120" width="100" height="148"/></clipPath>
-<g clip-path="url(#slot)"><g class="slide"><g transform="translate(0 74)"><use href="#blank"/>
-<path class="ink" d="M-28 24 L-22 20 L-18 30 L-12 10 L-6 34 L0 16 L6 28 L12 18 L18 26 L24 22 L28 24" fill="none" stroke="#2a1c12" stroke-width="1.2"/>
-<text y="-4" text-anchor="middle" font-family="Zen Old Mincho,serif" font-size="9" fill="#2a1c12" class="glow">1,203,557</text></g></g></g>
-<rect x="-56" y="26" width="112" height="50" rx="8" fill="#15110e" stroke="rgba(241,234,220,.25)"/><rect x="-42" y="26" width="84" height="4" fill="#000"/><circle cx="40" cy="62" r="3" fill="#f2c14e" class="glow"/>
+<g transform="translate(0 6)"><use href="#blank"/><use href="#chip"/></g>
+<g class="press"><rect x="-9" y="-92" width="18" height="44" rx="6" fill="#3a2a1c"/><rect x="-15" y="-50" width="30" height="10" rx="3" fill="#2a1c12"/></g>
+<g class="seal"><circle cx="0" cy="-12" r="15" fill="#a3261c"/><circle cx="0" cy="-12" r="11" fill="none" stroke="#7a1a12" stroke-width="1.4"/><text x="0" y="-7.5" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="12" fill="#5e140e">夢</text></g>
 </g>
-<g transform="translate(450 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">3</text><text class="lab" y="26">PRINTED AT THE BAR</text></g>
+<g transform="translate(450 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">3</text><text class="lab" y="26">A WAX SEAL AT THE DOOR</text></g>
 
-<!-- 4 the printed card -->
-<g transform="translate(630 136)"><circle r="64" fill="url(#glo)" opacity=".16"/><use href="#blank"/>
-<text y="2" text-anchor="middle" font-family="Zen Old Mincho,serif" font-size="9.5" fill="#2a1c12">1,203,557</text>
-<text y="10" text-anchor="middle" font-family="Zen Kaku Gothic New,sans-serif" font-size="4.5" letter-spacing="1" fill="#8a7a62">CLICKS WHEN YOU WOKE</text>
-<path d="M-28 30 L-24 26 L-20 36 L-16 18 L-11 40 L-6 22 L-1 34 L4 14 L9 38 L14 24 L19 32 L24 27 L28 30" fill="none" stroke="#d23a2a" stroke-width="1.3"/>
+<!-- 4 the sealed card -->
+<g transform="translate(630 136)"><circle r="64" fill="url(#glo)" opacity=".16"/><use href="#blank"/><use href="#chip"/>
+<circle cx="0" cy="-4" r="15" fill="#a3261c"/><circle cx="0" cy="-4" r="11" fill="none" stroke="#7a1a12" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="12" fill="#5e140e">夢</text>
+<circle cy="19" r="14" fill="url(#glo)" class="glow"/>
 </g>
-<g transform="translate(630 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">4</text><text class="lab" y="26">YOUR PIECE, ON PAPER</text></g>
+<g transform="translate(630 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">4</text><text class="lab" y="26">YOUR CARD, SEALED</text></g>
 
 <!-- 5 phone at home -->
 <g transform="translate(810 146)">
@@ -272,15 +269,14 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 
 <div class="text">
 <table>
-<tr><td>made ahead</td><td>Each card is two thin sheets of washi with a tiny chip pressed between them, the same kind of chip that is in a contactless sticker. The chip holds one web link with its own number. Cards are made in batches before the run, blank except for the title.</td></tr>
-<tr><td>at the door</td><td>You are handed a blank card with your ticket.</td></tr>
-<tr><td>into the waking</td><td>At the end of the waiting hall is the door into the third room, the shadow of the dawn. Beside that door is a small reader. As your group walks in to wake, each person taps their card on it. That joins your card to your group's waking. It is one tap, and it can be part of the ritual.</td></tr>
-<tr><td>the waking</td><td>The system records the piece your group hears and notes the all-time click count at that moment.</td></tr>
-<tr><td>at the bar</td><td>Tap the card on a second reader. A small printer behind the bar prints your click count and the shape of your piece onto the card. It takes about a minute, and staff hand it back.</td></tr>
-<tr><td>at home</td><td>Tap your phone to the card. Its link opens a quiet page that plays your piece.</td></tr>
+<tr><td>made ahead</td><td>Each card is two thin sheets of washi with a tiny chip pressed between them, the same kind of chip that is in a contactless sticker. The chip holds one web link with its own number, and nothing is ever written to it after that. Cards are made in batches before the run, blank except for the title.</td></tr>
+<tr><td>at the front door</td><td>The blank card is your ticket. It is handed to you as your coat and phone are taken.</td></tr>
+<tr><td>the dawn door</td><td>At the end of the waiting hall is the door into the shadow of the dawn room. Beside it is a small reader. As your group walks in to wake, each person taps their card on it, which joins your card to your group's waking. Then an usher presses a wax seal onto the card. One tap and one seal, part of the ritual.</td></tr>
+<tr><td>the waking</td><td>The system records the piece your group hears and notes the all-time click count at that moment, both stored online under your card's number.</td></tr>
+<tr><td>at home</td><td>Tap your phone to the card. Its link opens a quiet page that plays your piece and shows your click count. No app, and no printer anywhere.</td></tr>
 </table>
 <p><b>A simpler version:</b> print a code on the card to scan with the phone camera instead of the chip. No chips and no readers, but it loses the magic of just touching the card.</p>
-<p class="open"><b>Open questions.</b> Which printer prints cleanly on washi, to be tested during the studio prototype. Cost per card, and whether a printed card is included in the ticket.</p>
+<p class="open"><b>Open questions.</b> Cost per card for every guest, every night, and the design of the wax seal.</p>
 </div>
 </div></section>
 
@@ -327,10 +323,10 @@ const gauss = () => { let u = 0, v = 0; while (!u) u = Math.random(); while (!v)
 /* ---- the floor ---- */
 const R = {
   door: { x: 18, y: 230, w: 82, h: 110, name: 'door' },
-  pool: { x: 118, y: 50, w: 230, h: 460, name: 'one · the pool' },
-  tree: { x: 366, y: 30, w: 280, h: 500, name: 'two · the tree' },
+  pool: { x: 118, y: 50, w: 230, h: 460, name: 'room 1\nthe pool room' },
+  tree: { x: 366, y: 30, w: 280, h: 500, name: 'room 2\nthe tree room' },
   hall: { x: 662, y: 150, w: 34, h: 300, name: '' },
-  morn: { x: 712, y: 30, w: 172, h: 500, name: 'three\nthe shadow of the dawn' }
+  morn: { x: 712, y: 30, w: 172, h: 500, name: 'room 3A\nthe shadow of the dawn' }
 };
 const poolC = { x: 233, y: 280 }, treeC = { x: 506, y: 282 };
 const lanternA = { x: 233, y: 150 }, lanternB = { x: 798, y: 104 };
@@ -353,7 +349,7 @@ const spotWake = () => ({ x: rand(724, 872), y: rand(140, 250) });
 const spotBar = () => ({ x: rand(724, 872), y: rand(290, 515) });
 
 /* ---- the night ---- */
-const START = 18 * 60, LAST = 21 * 60, CLOSE = 22.5 * 60, RATE = 400 / 60, EVERY = 10, WAKE = 7;
+const START = 17 * 60, LAST = 21 * 60, CLOSE = 22.5 * 60, RATE = 400 / 60, EVERY = 10, WAKE = 7;
 let G, t, nextArr, total, playing = true, speed = 1, wakingUntil, lastWake, pulses = [], flashA = 0, flashB = 0;
 const reset = () => {
   G = []; t = START; total = 0; nextArr = START; wakingUntil = -1; lastWake = -1;
@@ -415,7 +411,7 @@ function draw() {
   const wk = wakingUntil > 0 ? Math.sin(Math.min(1, (WAKE - (wakingUntil - t)) / 3) * Math.PI / 2) : 0;
   Object.values(R).forEach(r => room(r, r === R.morn ? wk : 0));
   cx.fillStyle = 'rgba(241,234,220,.45)'; cx.font = '500 9px "Zen Kaku Gothic New", sans-serif';
-  cx.save(); cx.translate(684, 300); cx.rotate(-Math.PI / 2); cx.textAlign = 'center'; cx.fillText('HALL', 0, 0); cx.restore();
+  cx.save(); cx.translate(684, 300); cx.rotate(-Math.PI / 2); cx.textAlign = 'center'; cx.fillText('WAITING HALL', 0, 0); cx.restore();
   /* pool: one sunken step, water, low couches at the edges */
   cx.strokeStyle = 'rgba(241,234,220,.14)'; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 52, 98, 0, 0, Math.PI * 2); cx.stroke();
   cx.fillStyle = '#0b1416'; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 40, 78, 0, 0, Math.PI * 2); cx.fill();
@@ -438,7 +434,7 @@ function draw() {
   cx.fillStyle = `rgba(242,193,78,${.08 + wk * .3})`; cx.fillRect(d.x + 12, d.y + 70, d.w - 24, 10);
   cx.strokeStyle = 'rgba(241,234,220,.12)'; cx.setLineDash([3, 4]); cx.beginPath(); cx.moveTo(d.x + 8, 270); cx.lineTo(d.x + d.w - 8, 270); cx.stroke(); cx.setLineDash([]);
   cx.fillStyle = 'rgba(241,234,220,.45)'; cx.font = '500 9px "Zen Kaku Gothic New", sans-serif'; cx.textAlign = 'right';
-  cx.fillText('WAKING', d.x + d.w - 10, 264); cx.fillText('BAR', d.x + d.w - 10, 286);
+  cx.fillText('3A · WAKING', d.x + d.w - 10, 264); cx.fillText('3B · THE MORNING BAR', d.x + d.w - 10, 286);
   cx.fillStyle = 'rgba(160,110,60,.45)'; cx.fillRect(d.x + 14, d.y + 470, d.w - 28, 12);
   /* the glass line and its pulses */
   cx.strokeStyle = 'rgba(242,193,78,.16)'; cx.lineWidth = 1.5; cx.beginPath(); LINE.forEach((p, i) => i ? cx.lineTo(p.x, p.y) : cx.moveTo(p.x, p.y)); cx.stroke(); cx.lineWidth = 1;
