@@ -106,6 +106,7 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 .stop h4{margin:0 0 6px;font:500 11px var(--caps);letter-spacing:.26em;color:var(--shu)}
 .stop p{margin:0 0 8px;font-size:16px;line-height:1.75}
 .when{font:500 11px var(--caps);letter-spacing:.24em;color:var(--gold);text-align:center;padding-bottom:12px;text-transform:uppercase}
+.fut{background:#050403;border-top:1px solid rgba(210,58,42,.7)}.fut canvas{display:block;width:100%;height:auto}.fcap{display:flex;gap:12px;align-items:center;justify-content:center;padding:10px 16px 16px;min-height:52px}.fcap #fNum{font:600 13px var(--caps);color:#0a0908;background:var(--gold);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;flex:none}.fcap #fTxt{font-size:16px;color:var(--ink,#f1eadc);text-align:left}
 .open{border-left:2px solid var(--shu);padding-left:12px;margin:10px 0}
 @media(max-width:560px){.stop{grid-template-columns:1fr}.stop>div+div{border-left:0;border-top:1px solid rgba(210,58,42,.35)}.hud{grid-template-columns:repeat(2,1fr)}}
 </style>
@@ -172,7 +173,7 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 <div class="num" lang="ja"><span>樹</span></div>
 <h2>The Tree</h2>
 <div class="when">stop 3 · room two · about twenty minutes</div>
-<div class="stop"><div><h4>what you feel</h4><p>At the doorway, an usher points you to a futon whose little light is glowing gold. As you lie down, the light goes out, and the usher whispers: the tree listens; the stiller you get, the deeper it dreams.</p><p>Above you, the mirror ceiling shows you yourself, lying among the branches. A thin line of glass runs overhead, and with every click a pulse of gold passes silently through it, on its way to the morning.</p></div><div><h4>behind the scenes</h4><p>One in, one out. Every futon has a pressure pad: it switches the light, so the free places show themselves, and it measures stillness for the tree.</p><p>The tree listens to the whole room averaged together, so people coming and going stay under a threshold and do not disturb it.</p><p>The glass line carries the heartbeat: one Geiger tube drives both lanterns, in room one and at the dawn wall, so one universe decides for the whole building. Here it is light only, no sound.</p></div></div>
+<div class="art fut"><canvas id="futon" width="900" height="340" aria-label="Animation: a free futon glows gold, the usher points a guest to it, they lie down and the light goes out, after about twenty minutes a soft vibration and the light glows back, they get up and walk to the hall"></canvas><div class="fcap"><span id="fNum">1</span><span id="fTxt"></span></div></div><div class="stop"><div><h4>what you feel</h4><p>At the doorway, an usher points you to a futon whose little light is glowing gold. As you lie down, the light goes out, and the usher whispers: the tree listens; the stiller you get, the deeper it dreams.</p><p>Above you, the mirror ceiling shows you yourself, lying among the branches. A thin line of glass runs overhead, and with every click a pulse of gold passes silently through it, on its way to the morning.</p></div><div><h4>behind the scenes</h4><p>One in, one out. Every futon has a pressure pad: it switches the light, so the free places show themselves, and it measures stillness for the tree.</p><p>The tree listens to the whole room averaged together, so people coming and going stay under a threshold and do not disturb it.</p><p>The glass line carries the heartbeat: one Geiger tube drives both lanterns, in room one and at the dawn wall, so one universe decides for the whole building. Here it is light only, no sound.</p></div></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>目</span></div>
@@ -184,19 +185,103 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 <div class="num" lang="ja"><span>暁</span></div>
 <h2>The Waking</h2>
 <div class="when">stop 5 · the front of room three · every ten minutes</div>
-<div class="stop"><div><h4>what you feel</h4><p>You wait in a dim hallway, the last moment of sleep. Then the doors open and your group walks in together, to the front of the morning room, facing a great paper wall. The second lantern hangs there, flashing with the same clicks you saw by the pool.</p><p>The dawn begins: the wall glows red, then gold, doubled in the long reflecting pool. Everyone speaks the line together: <em class="t">I am lucid in this dream.</em> And the room answers with music made from the night.</p></div><div><h4>behind the scenes</h4><p>This is the one fixed moment. It repeats about every ten minutes: five to seven minutes of music, plus seating the group and the line. Each group is about 60 to 100 people.</p><p>Every ten minutes is better than fifteen: smaller groups, a shorter wait in the hall, and the choir is still full, because every audience before them sings underneath.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> If people come out of the tree just after a waking starts, do they slip in or wait in the hall for the next one?</p></div>
+<div class="stop"><div><h4>what you feel</h4><p>You wait in a dim hallway, the last moment of sleep. Then the doors open and your group walks in together, to the front of the morning room, facing a great paper wall. The second lantern hangs there, flashing with the same clicks you saw by the pool.</p><p>The dawn begins: the wall glows red, then gold, doubled in the long reflecting pool. Everyone speaks the line together: <em class="t">I am lucid in this dream.</em> And the room answers with music made from every night so far: every drop, every melody from the tree, every audience's voice, with yours now on top.</p></div><div><h4>behind the scenes</h4><p>This is the one fixed moment. It repeats about every ten minutes: five to seven minutes of music, plus seating the group and the line. Each group is about 60 to 100 people.</p><p>Every ten minutes is better than fifteen: smaller groups, a shorter wait in the hall, and the choir is still full, because every audience before them sings underneath.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> If people come out of the tree just after a waking starts, do they slip in or wait in the hall for the next one?</p></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>朝</span></div>
 <h2>The Morning</h2>
 <div class="when">stop 6 · the back of room three · as long as you like</div>
-<div class="stop"><div><h4>what you feel</h4><p>When your piece ends, you drift back with a drink while the next group sits down in front. Warm light, a bar, couches, somewhere to talk about what just happened. Every ten minutes a brand-new piece plays.</p><p>Your card is printed with tonight's click count and the shape of your piece. Tap your phone to it later and it plays your night.</p></div><div><h4>behind the scenes</h4><p>The waking and the bar are one big room: the front by the dawn wall is where each group wakes, the back is the bar. Nobody is cleared out after their piece.</p><p>Because people can stay as long as they like, this is the biggest room: plan for about 300. No one is asked to leave. The light slowly grows brighter and warmer over an hour or so, a real morning, and people drift out on their own.</p><p>This is also where the night earns: drinks, the card, and vinyl pre-orders of your night's piece.</p></div></div>
+<div class="stop"><div><h4>what you feel</h4><p>When your piece ends, you drift back with a drink while the next group sits down in front. Warm light, a bar, couches, somewhere to talk about what just happened. Every ten minutes a brand-new piece plays.</p><p>And you take the night home. Your ticket is a small card of washi paper, blank when you arrive. At the bar it is printed for you: the click count at the moment you woke, out of every click since opening night, and the shape of the piece your group woke to, drawn as a line. Inside the card is a tiny chip. At home, tap your phone to it and it plays that piece again.</p></div><div><h4>behind the scenes</h4><p>The waking and the bar are one big room: the front by the dawn wall is where each group wakes, the back is the bar. Nobody is cleared out after their piece.</p><p>Because people can stay as long as they like, this is the biggest room: plan for about 300. No one is asked to leave. The light slowly grows brighter and warmer over an hour or so, a real morning, and people drift out on their own.</p><p>This is also where the night earns: drinks, extra printed cards for friends, and vinyl pre-orders of your night's piece.</p></div></div>
 </div></section>
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>帰</span></div>
 <h2>Leaving</h2>
 <div class="when">stop 7 · whenever you are ready</div>
 <div class="stop"><div><h4>what you feel</h4><p>You collect your phone and step out. On the way you pass back by the pool, and somewhere in the whispers you might hear your own voice from the line you spoke.</p></div><div><h4>behind the scenes</h4><p>The exit runs past room one so the whispers pay off, without crossing the path of people coming in.</p></div></div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>札</span></div>
+<h2>How the Card Works</h2>
+<div class="fr">from blank paper to a piece you can play</div>
+<div class="art cardart"><svg viewBox="0 0 900 300" role="img" aria-label="The card's journey: a blank washi card with a hidden chip, tapped on a reader at the door to the dawn, printed at the bar, the printed card with its click count and the shape of the piece, and a phone touching it at home to play the piece">
+<defs>
+<pattern id="washi" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#efe6d2"/><path d="M0 4.5 Q2 3 4.5 4.6 T9 4.4" stroke="#d9ccb0" stroke-width=".6" fill="none" opacity=".6"/><path d="M3 0 L3.6 9" stroke="#e2d6bd" stroke-width=".4" opacity=".7"/></pattern>
+<radialGradient id="glo"><stop offset="0" stop-color="#f2c14e" stop-opacity=".8"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<g id="blank"><rect x="-36" y="-52" width="72" height="104" rx="5" fill="url(#washi)"/><text y="-34" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="13" fill="#6b5b45">夢</text><text y="-20" text-anchor="middle" font-family="Zen Kaku Gothic New,sans-serif" font-size="5.5" letter-spacing="1.2" fill="#8a7a62">THE QUANTUM DREAM</text></g>
+<g id="chip"><rect x="-9" y="10" width="18" height="18" rx="2" fill="none" stroke="#c9a24a" stroke-width="1" stroke-dasharray="2 2"/><rect x="-4" y="15" width="8" height="8" rx="1" fill="#c9a24a"/></g>
+<g id="arcs" fill="none" stroke="#f2c14e" stroke-linecap="round"><path class="a1" d="M-14 -8 A18 18 0 0 1 14 -8"/><path class="a2" d="M-22 -16 A30 30 0 0 1 22 -16"/><path class="a3" d="M-30 -24 A42 42 0 0 1 30 -24"/></g>
+</defs>
+<style>
+.cardart svg{display:block;width:100%;height:auto}
+.cardart .lab{font:500 10.5px 'Zen Kaku Gothic New',sans-serif;letter-spacing:.18em;fill:rgba(241,234,220,.75);text-anchor:middle}
+.cardart .n{font:600 12px 'Zen Kaku Gothic New',sans-serif;fill:#0a0908;text-anchor:middle}
+.cardart #arcs path{opacity:0;animation:arc 2.4s infinite}
+.cardart #arcs .a2{animation-delay:.25s}.cardart #arcs .a3{animation-delay:.5s}
+@keyframes arc{0%,60%,100%{opacity:0}15%{opacity:.9}}
+.cardart .slide{animation:slide 5s ease-in-out infinite}
+@keyframes slide{0%,10%{transform:translateY(0)}55%,100%{transform:translateY(-62px)}}
+.cardart .ink{stroke-dasharray:120;stroke-dashoffset:120;animation:ink 5s ease-in-out infinite}
+@keyframes ink{0%,20%{stroke-dashoffset:120}55%,100%{stroke-dashoffset:0}}
+.cardart .glow{animation:breath 3s ease-in-out infinite}
+@keyframes breath{50%{opacity:.35}}
+</style>
+<rect width="900" height="300" fill="#050403"/>
+<!-- connecting dots -->
+<g fill="#d23a2a" opacity=".8"><circle cx="180" cy="140" r="2.5"/><circle cx="360" cy="140" r="2.5"/><circle cx="540" cy="140" r="2.5"/><circle cx="720" cy="140" r="2.5"/></g>
+
+<!-- 1 blank card, chip inside -->
+<g transform="translate(90 140)"><circle r="60" fill="url(#glo)" opacity=".18"/><use href="#blank"/><use href="#chip"/><circle cy="19" r="14" fill="url(#glo)" class="glow"/></g>
+<g transform="translate(90 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">1</text><text class="lab" y="26">BLANK, CHIP INSIDE</text></g>
+
+<!-- 2 tap at the door into the dawn -->
+<g transform="translate(270 150)">
+<rect x="-40" y="34" width="80" height="44" rx="8" fill="#15110e" stroke="rgba(241,234,220,.25)"/><circle cy="56" r="5" fill="#d23a2a"/>
+<g transform="translate(0 2) rotate(-12)"><use href="#blank"/><use href="#chip"/></g>
+<g transform="translate(0 38)"><use href="#arcs"/></g>
+</g>
+<g transform="translate(270 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">2</text><text class="lab" y="26">TAP INTO THE DAWN</text></g>
+
+<!-- 3 printed at the bar -->
+<g transform="translate(450 150)">
+<clipPath id="slot"><rect x="-50" y="-120" width="100" height="148"/></clipPath>
+<g clip-path="url(#slot)"><g class="slide"><g transform="translate(0 74)"><use href="#blank"/>
+<path class="ink" d="M-28 24 L-22 20 L-18 30 L-12 10 L-6 34 L0 16 L6 28 L12 18 L18 26 L24 22 L28 24" fill="none" stroke="#2a1c12" stroke-width="1.2"/>
+<text y="-4" text-anchor="middle" font-family="Zen Old Mincho,serif" font-size="9" fill="#2a1c12" class="glow">1,203,557</text></g></g></g>
+<rect x="-56" y="26" width="112" height="50" rx="8" fill="#15110e" stroke="rgba(241,234,220,.25)"/><rect x="-42" y="26" width="84" height="4" fill="#000"/><circle cx="40" cy="62" r="3" fill="#f2c14e" class="glow"/>
+</g>
+<g transform="translate(450 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">3</text><text class="lab" y="26">PRINTED AT THE BAR</text></g>
+
+<!-- 4 the printed card -->
+<g transform="translate(630 136)"><circle r="64" fill="url(#glo)" opacity=".16"/><use href="#blank"/>
+<text y="2" text-anchor="middle" font-family="Zen Old Mincho,serif" font-size="9.5" fill="#2a1c12">1,203,557</text>
+<text y="10" text-anchor="middle" font-family="Zen Kaku Gothic New,sans-serif" font-size="4.5" letter-spacing="1" fill="#8a7a62">CLICKS WHEN YOU WOKE</text>
+<path d="M-28 30 L-24 26 L-20 36 L-16 18 L-11 40 L-6 22 L-1 34 L4 14 L9 38 L14 24 L19 32 L24 27 L28 30" fill="none" stroke="#d23a2a" stroke-width="1.3"/>
+</g>
+<g transform="translate(630 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">4</text><text class="lab" y="26">YOUR PIECE, ON PAPER</text></g>
+
+<!-- 5 phone at home -->
+<g transform="translate(810 146)">
+<g transform="translate(-14 8) rotate(-8)"><use href="#blank"/></g>
+<g transform="translate(22 -28) rotate(18)"><rect x="-24" y="-46" width="48" height="92" rx="9" fill="#15110e" stroke="rgba(241,234,220,.4)"/><rect x="-19" y="-38" width="38" height="74" rx="3" fill="#0d0b0a"/>
+<polygon points="-5,-8 7,0 -5,8" fill="#f2c14e"/><path d="M-14 22 L-10 18 L-6 26 L-2 14 L2 28 L6 18 L10 24 L14 20" fill="none" stroke="#f2c14e" stroke-width="1"/></g>
+<g transform="translate(0 -4) rotate(18)"><use href="#arcs"/></g>
+</g>
+<g transform="translate(810 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">5</text><text class="lab" y="26">TAP AT HOME, IT PLAYS</text></g>
+</svg></div>
+
+<div class="text">
+<table>
+<tr><td>made ahead</td><td>Each card is two thin sheets of washi with a tiny chip pressed between them, the same kind of chip that is in a contactless sticker. The chip holds one web link with its own number. Cards are made in batches before the run, blank except for the title.</td></tr>
+<tr><td>at the door</td><td>You are handed a blank card with your ticket.</td></tr>
+<tr><td>into the waking</td><td>As you walk from the hall into the dawn, you tap your card on a small reader by the door. That joins your card to your group's waking. It is one tap, and it can be part of the ritual.</td></tr>
+<tr><td>the waking</td><td>The system records the piece your group hears and notes the all-time click count at that moment.</td></tr>
+<tr><td>at the bar</td><td>Tap the card on a second reader. A small printer behind the bar prints your click count and the shape of your piece onto the card. It takes about a minute, and staff hand it back.</td></tr>
+<tr><td>at home</td><td>Tap your phone to the card. Its link opens a quiet page that plays your piece.</td></tr>
+</table>
+<p><b>A simpler version:</b> print a code on the card to scan with the phone camera instead of the chip. No chips and no readers, but it loses the magic of just touching the card.</p>
+<p class="open"><b>Open questions.</b> Which printer prints cleanly on washi, to be tested during the studio prototype. Cost per card, and whether a printed card is included in the ticket.</p>
+</div>
 </div></section>
 
 <section class="plate"><div class="frame">
@@ -409,6 +494,122 @@ $('bPlay').onclick = e => { playing = !playing; e.target.setAttribute('aria-pres
 $('bFast').onclick = e => { speed = speed === 1 ? 4 : 1; e.target.setAttribute('aria-pressed', speed > 1); e.target.textContent = speed > 1 ? 'fast' : 'faster'; };
 $('bReset').onclick = () => reset();
 window.__sim = { step, reset, move, get t() { return t; }, get G() { return G; }, FUT, get total() { return total; } };
+})();
+
+(() => {
+const cv = document.getElementById('futon'); if (!cv) return;
+const cx = cv.getContext('2d'), W = 900, H = 340;
+const cap = document.getElementById('fTxt'), num = document.getElementById('fNum');
+const GOLD = '242,193,78', CREAM = '241,234,220';
+const STEPS = [
+  [0, 'A futon is free, so its little light glows gold.'],
+  [2, 'The usher at the door points the next guest to the glowing futon.'],
+  [5.5, 'They lie down. The pressure pad feels them, and the light goes out.'],
+  [7.5, 'About twenty minutes of dreaming under the tree.'],
+  [10.5, 'A soft vibration under their back, and the light slowly glows back on.'],
+  [12.5, 'They get up and walk to the hall to wait for the dawn. The futon glows gold, free for the next guest.']
+];
+const LOOP = 16;
+const F = [{ x: 300 }, { x: 450 }, { x: 600 }].map(f => ({ ...f, y: 85, w: 96, h: 190 }));
+const B = F[1], DOOR = { x: 40, y: 240 }, USHER = { x: 150, y: 250 }, HALL = { x: 880, y: 240 };
+const ease = k => k < 0 ? 0 : k > 1 ? 1 : k * k * (3 - 2 * k);
+const seg = (t, a, b) => ease((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+function person(x, y, lying, alpha, breathe) {
+  cx.save(); cx.translate(x, y); cx.globalAlpha = alpha;
+  cx.fillStyle = `rgba(${CREAM},.92)`;
+  if (lying > .01) {
+    const len = lerp(0, 62, lying), wid = lerp(22, 26, lying) + breathe;
+    cx.beginPath(); cx.roundRect(-wid / 2, -len / 2 + 6, wid, len + 6, 12); cx.fill();
+    cx.beginPath(); cx.arc(0, -len / 2 - 6, 10, 0, Math.PI * 2); cx.fill();
+  } else {
+    cx.beginPath(); cx.ellipse(0, 0, 14, 9, 0, 0, Math.PI * 2); cx.fill();
+    cx.fillStyle = `rgba(${CREAM},1)`; cx.beginPath(); cx.arc(0, 0, 6.5, 0, Math.PI * 2); cx.fill();
+  }
+  cx.restore();
+}
+function futon(f, light, buzz) {
+  cx.fillStyle = `rgba(${CREAM},.06)`; cx.strokeStyle = `rgba(${CREAM},.28)`; cx.lineWidth = 1.2;
+  cx.beginPath(); cx.roundRect(f.x - f.w / 2, f.y, f.w, f.h, 10); cx.fill(); cx.stroke();
+  cx.strokeStyle = `rgba(${GOLD},${.12 + buzz * .5})`; cx.setLineDash([4, 5]);
+  cx.beginPath(); cx.roundRect(f.x - f.w / 2 + 12, f.y + 40, f.w - 24, f.h - 56, 6); cx.stroke(); cx.setLineDash([]);
+  /* the ember at the head of the futon */
+  const lx = f.x, ly = f.y + 18;
+  cx.fillStyle = `rgba(${CREAM},.12)`; cx.beginPath(); cx.arc(lx, ly, 6, 0, Math.PI * 2); cx.fill();
+  if (light > .01) {
+    const g = cx.createRadialGradient(lx, ly, 0, lx, ly, 46);
+    g.addColorStop(0, `rgba(${GOLD},${.55 * light})`); g.addColorStop(1, `rgba(${GOLD},0)`);
+    cx.fillStyle = g; cx.beginPath(); cx.arc(lx, ly, 46, 0, Math.PI * 2); cx.fill();
+    cx.fillStyle = `rgba(${GOLD},${light})`; cx.shadowColor = `rgba(${GOLD},1)`; cx.shadowBlur = 16 * light;
+    cx.beginPath(); cx.arc(lx, ly, 6, 0, Math.PI * 2); cx.fill(); cx.shadowBlur = 0;
+  }
+}
+function label(txt, x, y, a = .55, align = 'center') {
+  cx.fillStyle = `rgba(${CREAM},${a})`; cx.font = '500 11px "Zen Kaku Gothic New", sans-serif'; cx.textAlign = align; cx.fillText(txt.toUpperCase(), x, y);
+}
+let t0 = performance.now(), visible = true, step = -1;
+new IntersectionObserver(e => { visible = e[0].isIntersecting; if (visible) t0 = performance.now() - 0; }).observe(cv);
+function draw(now) {
+  requestAnimationFrame(draw);
+  if (!visible) return;
+  const t = ((now - t0) / 1000) % LOOP, sec = now / 1000;
+  cx.setTransform(1, 0, 0, 1, 0, 0); cx.fillStyle = '#050403'; cx.fillRect(0, 0, W, H);
+  /* edge of the tree's shadow and the doorways */
+  cx.strokeStyle = 'rgba(160,110,60,.35)'; cx.lineWidth = 2;
+  for (let i = 0; i < 6; i++) { cx.beginPath(); cx.moveTo(450, -40); cx.quadraticCurveTo(450 + (i - 2.5) * 60, 20, 450 + (i - 2.5) * 160, 70); cx.stroke(); }
+  cx.lineWidth = 1;
+  cx.fillStyle = 'rgba(210,58,42,.8)'; cx.fillRect(14, 200, 4, 80); cx.fillRect(W - 18, 200, 4, 80);
+  label('from the pool', 22, 300, .5, 'left'); label('to the hall', W - 22, 300, .5, 'right');
+  /* timeline for the middle futon */
+  const walkIn = seg(t, 3.2, 5.4), lie = seg(t, 5.4, 6.6);
+  const lightOff = seg(t, 5.8, 7), lightOn = seg(t, 10.8, 12.6), rise = seg(t, 12.6, 13.4), walkOut = seg(t, 13.4, 15.4);
+  const light = 1 - lightOff + lightOn;
+  const buzz = t > 10.4 && t < 12.6 ? (Math.sin(sec * 40) * .5 + .5) * (1 - seg(t, 12, 12.6)) : 0;
+  /* neighbours stay asleep, lights out */
+  [F[0], F[2]].forEach((f, i) => { futon(f, 0, 0); person(f.x, f.y + 105, 1, 1, Math.sin(sec * 1.1 + i * 2) * 1.2); });
+  futon(B, Math.min(1, light), buzz);
+  /* vibration ripples */
+  if (buzz > 0 || (t > 10.4 && t < 12.6)) {
+    for (let r = 0; r < 3; r++) {
+      const p = ((sec * 1.4 + r / 3) % 1);
+      cx.strokeStyle = `rgba(${GOLD},${.45 * (1 - p)})`; cx.beginPath(); cx.ellipse(B.x, B.y + 112, 30 + p * 50, 50 + p * 70, 0, 0, Math.PI * 2); cx.stroke();
+    }
+  }
+  /* usher */
+  person(USHER.x, USHER.y, 0, 1, 0);
+  cx.fillStyle = 'rgba(210,58,42,1)'; cx.beginPath(); cx.arc(USHER.x, USHER.y, 6.5, 0, Math.PI * 2); cx.fill();
+  label('usher', USHER.x, USHER.y + 30, .55);
+  const point = seg(t, 2, 2.6) * (1 - seg(t, 5, 5.6));
+  if (point > 0) {
+    cx.strokeStyle = `rgba(${GOLD},${.7 * point})`; cx.setLineDash([3, 6]); cx.lineDashOffset = -sec * 20;
+    cx.beginPath(); cx.moveTo(USHER.x + 12, USHER.y - 8); cx.lineTo(B.x - 6, B.y + 26); cx.stroke(); cx.setLineDash([]);
+  }
+  /* the guest */
+  let gx, gy, lying = 0, alpha = 1;
+  const arrive = seg(t, 1.6, 3.2);
+  /* walk along the aisle below the futons, then up into the free one */
+  const path = (pts, k) => { const n = pts.length - 1, i = Math.min(n - 1, Math.floor(k * n)), f = k * n - i; return [lerp(pts[i][0], pts[i + 1][0], f), lerp(pts[i][1], pts[i + 1][1], f)]; };
+  const AISLE = 312, SPOT = B.y + 112;
+  if (t < 3.2) { gx = lerp(DOOR.x - 20, DOOR.x + 60, arrive); gy = DOOR.y; alpha = arrive; }
+  else if (t < 5.4) { [gx, gy] = path([[DOOR.x + 60, DOOR.y], [200, AISLE], [B.x, AISLE], [B.x, SPOT]], walkIn); }
+  else if (t < 13.4) { gx = B.x; gy = SPOT; lying = lie * (1 - rise); }
+  else { [gx, gy] = path([[B.x, SPOT], [B.x, AISLE], [700, AISLE], [HALL.x + 20, HALL.y]], walkOut); alpha = 1 - seg(t, 15, 15.5); }
+  if (t > 1.6) person(gx, gy, lying, alpha, lying > .9 ? Math.sin(sec * 1.1) * 1.2 : 0);
+  /* the twenty-minute ring */
+  const dream = seg(t, 7, 10.4);
+  if (t > 6.8 && t < 11) {
+    const a = Math.min(1, (t - 6.8) * 2) * (1 - seg(t, 10.4, 11));
+    cx.strokeStyle = `rgba(${CREAM},${.15 * a})`; cx.lineWidth = 3; cx.beginPath(); cx.arc(760, 120, 26, 0, Math.PI * 2); cx.stroke();
+    cx.strokeStyle = `rgba(${GOLD},${.9 * a})`; cx.beginPath(); cx.arc(760, 120, 26, -Math.PI / 2, -Math.PI / 2 + dream * Math.PI * 2); cx.stroke(); cx.lineWidth = 1;
+    cx.globalAlpha = a; label(`${Math.round(dream * 20)} min`, 760, 124, .85); label('dreaming', 760, 168, .5); cx.globalAlpha = 1;
+  }
+  /* pad label */
+  const taken = t > 5.4 && t < 13.4; label(taken ? 'taken' : 'free', B.x, B.y + B.h + 22, taken ? .4 : .85);
+  /* caption */
+  let s = 0; STEPS.forEach((x, i) => { if (t >= x[0]) s = i; });
+  if (s !== step) { step = s; num.textContent = s + 1; cap.textContent = STEPS[s][1]; }
+}
+requestAnimationFrame(draw);
 })();
 
 </script>
