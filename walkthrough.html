@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0908">
+<title>The Quantum Dream · a night, walked through</title>
+<meta name="claude:search" content="An illustrated brief for an immersive installation about one night's sleep, set as a sequence of framed plates on washi-toned paper. Each plate has a dark night panel with moving gold linework: atoms and a lantern, a drop and rings of light, a fractal tree, a dawn score. Reads like a hand-printed booklet, with optional sound.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<style>
+:root{--paper:#0a0908;--ink:#f1eadc;--soft:#a89e8d;--night:#000;--line:#f1eadc;--gold:#f2c14e;--gold2:#c99a2e;--shu:#d23a2a;--head:"Shippori Mincho B1","Zen Old Mincho",serif;--glow:0 0 14px rgba(242,193,78,.28),0 0 2px rgba(255,240,200,.35);--body:"Zen Old Mincho","Hiragino Mincho ProN",serif;--caps:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;--jp:"Shippori Mincho","Hiragino Mincho ProN",serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font:400 17.5px/1.85 var(--body);text-shadow:var(--glow);background:var(--paper) radial-gradient(ellipse at 50% 0,rgba(210,58,42,.16),rgba(210,58,42,0) 60%) no-repeat}
+main{max-width:660px;margin:0 auto;padding:36px 16px 56px}
+p{margin:0 0 14px}
+svg{display:block;width:100%;height:auto}
+.jp{font-family:var(--jp)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ref{margin:0 0 1.4em}.ref img{width:100%;display:block;border-radius:3px;box-shadow:0 0 40px rgba(242,193,78,.15)}.ref figcaption{font-family:"Zen Kaku Gothic New",sans-serif;font-size:.78rem;letter-spacing:.04em;opacity:.75;margin-top:.6em}
+.bubble video,.bubble img{width:min(100%,340px);display:block;margin:0 auto;border-radius:3px;box-shadow:0 0 40px rgba(242,193,78,.15)}.bubble figcaption{text-align:center}
+.insp li.withimg .still{width:100%;max-height:70vh;object-fit:cover;object-position:50% 30%;display:block;border-radius:3px;margin:0 0 .8em;box-shadow:0 0 40px rgba(242,193,78,.18)}
+.trio{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px;margin:.8em 0 .4em}.trio img{width:100%;height:min(46vh,340px);object-fit:cover;border-radius:3px;box-shadow:0 0 30px rgba(242,193,78,.15)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:.8em 0 .4em}.duo img{width:100%;height:min(40vh,300px);object-fit:cover;border-radius:3px;box-shadow:0 0 30px rgba(242,193,78,.15)}
+.mirrorArt{cursor:pointer}.mirrorArt svg{transition:none}
+</style>
+</head>
+<body><main>
+
+<style>
+header{text-align:center;padding:34px 18px 26px;background:var(--shu);color:#0a0908;margin:0 -16px 34px;position:relative}
+header::after{content:"";position:absolute;inset:8px;border:1px solid rgba(10,9,8,.55);pointer-events:none}
+.kicker{font-family:var(--caps);letter-spacing:.32em;font-size:13px;color:#1a0f0c;text-shadow:none}
+.mark{font-family:"Zen Old Mincho",serif;font-weight:900;text-shadow:0 0 30px rgba(255,240,210,.45);font-size:clamp(110px,26vw,170px);line-height:1;color:#f6efe2;margin:16px 0 4px}
+h1{margin:6px 0;font-family:var(--head);font-weight:800;text-shadow:none;font-size:clamp(30px,6.5vw,44px);letter-spacing:.14em;line-height:1.1;text-transform:uppercase;color:#0a0908}
+.sub{font-family:var(--caps);font-size:14px;letter-spacing:.22em;color:#1a0f0c;text-shadow:none}
+.by{font-family:var(--caps);letter-spacing:.24em;font-size:12px;margin-top:12px;text-shadow:none}
+header .orn path{stroke:#0a0908}header .orn circle{stroke:#f6efe2}
+.orn{width:140px;margin:20px auto}
+.lede{font-size:19px;line-height:1.9;text-align:center;margin:0 4px 34px}
+.snd{display:block;margin:0 auto 38px;font:500 13px var(--caps);letter-spacing:.28em;text-shadow:var(--glow);color:var(--gold);background:none;border:1px solid var(--gold);border-radius:0;padding:0 22px;min-height:44px;cursor:pointer}
+.snd[aria-pressed=true]{background:var(--gold);color:#0a0908}
+#snd[aria-pressed=false]{animation:callglow 2.4s ease-in-out infinite}@keyframes callglow{0%,100%{box-shadow:0 0 6px rgba(242,193,78,.25);color:var(--gold)}50%{box-shadow:0 0 22px rgba(242,193,78,.75),inset 0 0 10px rgba(242,193,78,.25);color:#fff4d6}}
+.snd:focus-visible{outline:2px solid var(--shu);outline-offset:3px}
+</style><style>
+.plate{border:2px solid var(--shu);padding:3px;margin:0 0 44px;background:#0d0b0a}
+.frame{border:1px solid rgba(210,58,42,.7)}
+.num{display:flex;justify-content:center;padding:12px 0;border-bottom:1px solid rgba(210,58,42,.7)}
+.num span{display:grid;place-items:center;width:42px;height:42px;background:var(--shu);color:#f6efe2;font:900 24px "Zen Old Mincho",serif;border-radius:3px;text-shadow:none;box-shadow:0 0 18px rgba(210,58,42,.45)}
+.art{background:var(--night);position:relative}
+.art+.art{border-top:1px solid rgba(210,58,42,.7)}
+.room{position:absolute;top:12px;left:12px;z-index:2;background:var(--shu);color:#f6efe2;font:500 10.5px/1 var(--caps);letter-spacing:.24em;padding:7px 10px 6px;text-shadow:none;box-shadow:0 0 14px rgba(210,58,42,.5)}
+
+h2{margin:0;text-align:center;font-family:var(--head);font-weight:800;font-size:27px;text-shadow:0 0 18px rgba(242,193,78,.4),0 0 3px rgba(255,240,200,.5);line-height:1.15;letter-spacing:.2em;text-transform:uppercase;padding:18px 10px 6px;border-top:1px solid rgba(210,58,42,.7)}
+.fr{text-align:center;font-family:var(--caps);letter-spacing:.2em;color:var(--soft);font-size:12.5px;padding-bottom:14px;text-shadow:none}
+.text{padding:4px 26px 24px;font-size:17.5px;line-height:1.85;color:#e9e1d2}
+.text h3{font-family:var(--caps);font-weight:500;letter-spacing:.3em;font-size:12.5px;margin:24px 0 8px;text-align:center;color:var(--ink)}
+.text h3::before,.text h3::after{content:" \25CB ";color:var(--shu);font-size:11px;vertical-align:3px}
+em.t{font-style:normal;color:var(--gold);text-shadow:0 0 12px rgba(242,193,78,.55)}
+.q{font-family:var(--head);font-weight:600;text-align:center;font-size:23px;color:var(--gold);text-shadow:0 0 20px rgba(242,193,78,.5);margin:10px 0 20px;line-height:1.35;color:var(--ink)}
+.cap{font-family:"Zen Kaku Gothic New",sans-serif;font-size:10px;letter-spacing:.3em;fill:#f1eadc;opacity:.7}
+.lbl{font-family:"Zen Old Mincho",serif;font-size:13px;fill:#f1eadc}
+.tw{animation:tw 4s ease-in-out infinite}.t2{animation-delay:1.3s}.t3{animation-delay:2.6s}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.drift{animation:drift 14s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.d2{animation-duration:19s;animation-delay:-6s}.d3{animation-duration:23s;animation-delay:-11s}
+@keyframes drift{from{transform:translate(-14px,4px) scale(.94)}to{transform:translate(14px,-6px) scale(1.06)}}
+.breathe{animation:breathe 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.06)}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 4.6s cubic-bezier(.2,.6,.3,1) forwards}
+@keyframes ring{from{transform:scale(.05);opacity:.95}to{transform:scale(1);opacity:0}}
+.fall{animation:fall .7s cubic-bezier(.5,0,1,1) forwards}
+@keyframes fall{from{transform:translateY(0);opacity:1}to{transform:translateY(var(--dy));opacity:1}}
+.glow{animation:glow .9s ease-out forwards}
+@keyframes glow{from{opacity:1}to{opacity:0}}
+.climb{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:climb 1.3s ease-in forwards, fadeout 3.4s 1.4s ease-in forwards}
+@keyframes climb{to{stroke-dashoffset:0}}
+@keyframes fadeout{to{opacity:0}}
+.rise{animation:rise 26s ease-in-out infinite alternate}
+@keyframes rise{from{transform:translateY(40px)}to{transform:translateY(-6px)}}
+.flow{stroke-dasharray:2 9;animation:flow 2.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-44}}
+.fogLayer{display:none}body.fog .fogLayer{display:inline}.fogd{animation:fogd 28s ease-in-out infinite alternate}@keyframes fogd{from{transform:translateX(-34px)}to{transform:translateX(34px)}}
+.toggles{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 38px}.toggles .snd{margin:0}
+.sway{transform-origin:360px 184px;animation:sway 11s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.4deg)}}
+.pulse{animation:pulse 5s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+.float{animation:float 9s ease-in forwards}@keyframes float{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-150px);opacity:0}}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:17px}
+td{padding:8px 4px;border-bottom:1px solid rgba(241,234,220,.16);vertical-align:top}
+td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white-space:nowrap;padding-right:14px;color:var(--gold)}
+@media(max-width:520px){main{padding:22px 10px 44px}.text{padding:4px 15px 18px;font-size:18px}h2{font-size:23px}.lede{font-size:19px}}
+</style><style>
+.plan{position:relative;background:#050403}
+.plan canvas{display:block;width:100%;height:auto}
+.hud{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(210,58,42,.5);border-top:1px solid rgba(210,58,42,.7)}
+.hud div{background:#0d0b0a;padding:10px 8px;text-align:center}
+.hud b{display:block;font:600 22px var(--head);color:var(--gold);text-shadow:0 0 12px rgba(242,193,78,.45)}
+.hud span{font:500 10px var(--caps);letter-spacing:.2em;color:var(--soft);text-transform:uppercase}
+.ctrl{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px;border-top:1px solid rgba(210,58,42,.7)}
+.ctrl button{font:500 12px var(--caps);letter-spacing:.22em;color:var(--gold);background:none;border:1px solid var(--gold);padding:0 16px;min-height:40px;cursor:pointer}
+.ctrl button[aria-pressed=true]{background:var(--gold);color:#0a0908}
+.stop{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(210,58,42,.7)}
+.stop>div{padding:14px 18px 18px}
+.stop>div+div{border-left:1px solid rgba(210,58,42,.35);background:rgba(242,193,78,.03)}
+.stop h4{margin:0 0 6px;font:500 11px var(--caps);letter-spacing:.26em;color:var(--shu)}
+.stop p{margin:0 0 8px;font-size:16px;line-height:1.75}
+.when{font:500 11px var(--caps);letter-spacing:.24em;color:var(--gold);text-align:center;padding-bottom:12px;text-transform:uppercase}
+.open{border-left:2px solid var(--shu);padding-left:12px;margin:10px 0}
+@media(max-width:560px){.stop{grid-template-columns:1fr}.stop>div+div{border-left:0;border-top:1px solid rgba(210,58,42,.35)}.hud{grid-template-columns:repeat(2,1fr)}}
+</style>
+<header>
+<div class="kicker">a working walkthrough · for refining</div>
+<div class="mark" lang="ja">歩</div>
+<h1>The Quantum Dream</h1>
+<div class="sub">one guest, one night, walked through</div>
+<div class="by">created by the artist Zack Meyers</div>
+</header>
+<p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening of guests flowing through the four rooms.</p>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>図</span></div>
+<div class="art plan"><div class="room">THE WHOLE NIGHT · FROM ABOVE</div><canvas id="plan" width="900" height="600" aria-label="Animated floor plan: guests arrive at the door, sit by the pool, lie under the tree, gather for the waking every fifteen minutes, and linger in the morning room"></canvas></div>
+<div class="hud">
+<div><b id="hClock">6:00 pm</b><span>time tonight</span></div>
+<div><b id="hTotal">0</b><span>guests so far</span></div>
+<div><b id="hNext">&mdash;</b><span>next waking</span></div>
+<div><b id="hPool">0</b><span>at the pool</span></div>
+<div><b id="hTree">0 / 150</b><span>under the tree</span></div>
+<div><b id="hBar">0</b><span>in the morning</span></div>
+</div>
+<div class="ctrl"><button id="bPlay" aria-pressed="true">playing</button><button id="bFast" aria-pressed="false">faster</button><button id="bReset">start the night again</button></div>
+<div class="text">
+<p>Gold dots are guests. Around the tree, the small lights are futons: <em class="t">gold when free</em>, dark when someone is lying there. Every fifteen minutes the dawn wall glows, and the gathered guests move on to the morning.</p>
+<h3>The numbers behind it</h3>
+<table>
+<tr><td>arrivals</td><td>about 400 an hour, from 6 pm, last entry 10:30 pm</td></tr>
+<tr><td>the pool</td><td>tea, at least ten minutes, then wait for a futon</td></tr>
+<tr><td>the tree</td><td>150 futons, about twenty minutes each</td></tr>
+<tr><td>the waking</td><td>every fifteen minutes, about eight minutes long</td></tr>
+<tr><td>the morning</td><td>about thirty minutes on average</td></tr>
+</table>
+<p>Every number here is a placeholder to tune once we know the space. The plan is for seeing where people pile up, not a promise.</p>
+<h3>What a full night showed</h3>
+<p>Running these numbers from 6 pm to closing:</p>
+<table>
+<tr><td>guests</td><td>about 1,850 in one night</td></tr>
+<tr><td>the tree</td><td>full or nearly full from about 7 pm on, so the tree sets the pace of the whole night</td></tr>
+<tr><td>the pool</td><td>holds around 90 to 120 at once, people drinking tea and waiting for a futon</td></tr>
+<tr><td>the waking</td><td>gathers around 100 per dawn, peaking near 180, so room three needs more like 180 places than 150</td></tr>
+<tr><td>the morning</td><td>the fullest room, around 200 at once and peaking near 285, and still busy at closing</td></tr>
+</table>
+<p>The surprise: the bar, not the show rooms, is the biggest space to plan for. That is also where the night earns.</p>
+</div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>券</span></div>
+<h2>The Ticket</h2>
+<div class="when">stop 1 · before you arrive · at the door</div>
+<div class="stop"><div><h4>what you feel</h4><p>You book a time to arrive, not a show time. Inside that window, you come whenever you like.</p><p>At the door it is already dim. Someone takes your coat and your phone.</p></div><div><h4>behind the scenes</h4><p>Tickets are sold in arrival windows, about thirty minutes each, so people arrive spread out rather than all at once.</p><p>Phones go into lockers or pouches, which keeps the rooms dark and the mirror moments unphotographed.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> How long is the arrival window, and how many tickets per window? Phones locked away, or just asked to be put away?</p></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>池</span></div>
+<h2>The Pool</h2>
+<div class="when">stop 2 · room one · stay as long as you like</div>
+<div class="stop"><div><h4>what you feel</h4><p>You walk down the wide steps of the sunken pool and find a cushion. Someone hands you a cup of warm sleepy-time tea.</p><p>The counter clicks overhead. A drop falls, the rings spread. You can stay ten minutes or forty.</p></div><div><h4>behind the scenes</h4><p>This room is open: no start time, nothing to miss. It is also the waiting room for the tree, so it has to hold everyone who is waiting for a futon.</p><p>Tea is served here. A host watches the tree door and invites the next people in as futons free up.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> How many people does the pool need to seat at the busiest moment? The live plan above shows the peak.</p></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>樹</span></div>
+<h2>The Tree</h2>
+<div class="when">stop 3 · room two · about twenty minutes</div>
+<div class="stop"><div><h4>what you feel</h4><p>At the doorway, an usher points you to a futon whose little light is glowing gold. As you lie down, the light goes out, and the usher whispers: the tree listens; the stiller you get, the deeper it dreams.</p><p>Above you, the mirror ceiling shows you yourself, lying among the branches.</p></div><div><h4>behind the scenes</h4><p>One in, one out. Every futon has a pressure pad: it switches the light, so the free places show themselves, and it measures stillness for the tree.</p><p>The tree listens to the whole room averaged together, so people coming and going stay under a threshold and do not disturb it.</p></div></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>目</span></div>
+<h2>The Wake-Up</h2>
+<div class="when">stop 4 · the end of your dream</div>
+<div class="stop"><div><h4>what you feel</h4><p>After about twenty minutes, a soft vibration under your back, and your light slowly glows back on, like dawn arriving early just for you.</p><p>You can get up earlier whenever you like. It is a nudge, never a kick out.</p></div><div><h4>behind the scenes</h4><p>The futon times each person from the moment they lie down. When they stand, their light comes on and the next person comes in from the pool.</p><p>The tree room never empties and never stops.</p></div></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>暁</span></div>
+<h2>The Waking</h2>
+<div class="when">stop 5 · room three · every fifteen minutes</div>
+<div class="stop"><div><h4>what you feel</h4><p>You walk into a dim room facing a great paper wall. People gather on cushions. Then the dawn begins: the wall glows red, then gold, doubled in the long pool.</p><p>Everyone speaks the line together: <em class="t">I am lucid in this dream.</em> And the room answers with music made from the night.</p></div><div><h4>behind the scenes</h4><p>This is the one fixed moment. It repeats about every fifteen minutes for whoever has gathered, like a train that leaves on the quarter hour.</p><p>Each waking is built from that stretch of the night: the drops from the pool, the tree's melodies, and this group's voices.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> If people arrive just after a waking starts, do they slip in or wait for the next one?</p></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>朝</span></div>
+<h2>The Morning</h2>
+<div class="when">stop 6 · room four · as long as you like</div>
+<div class="stop"><div><h4>what you feel</h4><p>Warm light, a bar, tea and drinks. Somewhere to sit and talk about what just happened.</p><p>As you come in, your card is printed with tonight's click count and the shape of your piece. Tap your phone to it later and it plays your night.</p></div><div><h4>behind the scenes</h4><p>This is where people linger, and where the night earns: drinks, the card, and vinyl pre-orders of your night's piece.</p><p>Because the lingering happens here and at the pool, the tree and the waking keep moving.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> Is the morning its own room, or does the dawn wall open straight into it?</p></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>帰</span></div>
+<h2>Leaving</h2>
+<div class="when">stop 7 · whenever you are ready</div>
+<div class="stop"><div><h4>what you feel</h4><p>You collect your phone and step out. On the way you pass back by the pool, and somewhere in the whispers you might hear your own voice from the line you spoke.</p></div><div><h4>behind the scenes</h4><p>The exit runs past room one so the whispers pay off, without crossing the path of people coming in.</p></div></div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>問</span></div>
+<h2>Still Open</h2>
+<div class="fr">to decide before pricing</div>
+<div class="text">
+<table>
+<tr><td>tickets</td><td>Arrival window length, and tickets per window.</td></tr>
+<tr><td>phones</td><td>Locked away, or just asked to be put away.</td></tr>
+<tr><td>rooms</td><td>Real sizes for each room, from an actual stage.</td></tr>
+<tr><td>the waking</td><td>Slip in late, or wait for the next one.</td></tr>
+<tr><td>the morning</td><td>Its own room, or opening off the dawn.</td></tr>
+<tr><td>staff</td><td>Door, tea, tree usher, waking guide, bar, shop: who and how many.</td></tr>
+</table>
+</div>
+</div></section>
+</main>
+<script>
+(() => {
+const cv = document.getElementById('plan'), cx = cv.getContext('2d');
+const W = 900, H = 600, OY = 40;
+const $ = id => document.getElementById(id);
+const rand = (a, b) => a + Math.random() * (b - a);
+const gauss = () => { let u = 0, v = 0; while (!u) u = Math.random(); while (!v) v = Math.random(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+
+/* ---- the floor ---- */
+const R = {
+  door: { x: 18, y: 230, w: 82, h: 110, name: 'door' },
+  pool: { x: 118, y: 50, w: 230, h: 460, name: 'one · the pool' },
+  tree: { x: 366, y: 30, w: 280, h: 500, name: 'two · the tree' },
+  dawn: { x: 664, y: 30, w: 218, h: 250, name: 'three · the waking' },
+  morn: { x: 664, y: 300, w: 218, h: 230, name: 'four · the morning' }
+};
+const poolC = { x: 233, y: 280 }, treeC = { x: 506, y: 282 };
+/* futons: 150 places in rings around the tree */
+const FUT = [];
+[[72, 22], [100, 32], [128, 42], [156, 54]].forEach(([r, n]) => {
+  for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2 + r; FUT.push({ x: treeC.x + Math.cos(a) * r * .86, y: treeC.y + Math.sin(a) * r * 1.42, who: null }); }
+});
+const DOORS = { poolIn: { x: 118, y: 285 }, treeIn: { x: 366, y: 285 }, dawnIn: { x: 664, y: 160 }, mornIn: { x: 760, y: 290 }, out: { x: 882, y: 500 } };
+
+const spotPool = () => { const a = rand(0, Math.PI * 2), r = rand(68, 102); return { x: poolC.x + Math.cos(a) * r, y: poolC.y + Math.sin(a) * r * 1.9 }; };
+const spotDawn = () => ({ x: rand(684, 862), y: rand(120, 262) });
+const spotMorn = () => ({ x: rand(684, 862), y: rand(330, 512) });
+
+/* ---- the night ---- */
+const START = 18 * 60, LAST = 22.5 * 60, RATE = 400 / 60; // guests per minute
+let G, t, nextArr, total, playing = true, speed = 1, wakingUntil, lastWake, peakPool;
+const reset = () => {
+  G = []; t = START; total = 0; nextArr = START; wakingUntil = -1; lastWake = -1; peakPool = 0;
+  FUT.forEach(f => f.who = null);
+};
+reset();
+const queue = () => G.filter(g => g.s === 'pool' && t >= g.readyAt).sort((a, b) => a.readyAt - b.readyAt);
+
+const go = (g, p) => { g.tx = p.x; g.ty = p.y; };
+function step(dt) {
+  t += dt;
+  /* arrivals (Poisson) */
+  while (t < LAST && nextArr <= t) {
+    G.push({ x: 4, y: rand(250, 320), tx: 0, ty: 0, s: 'door', until: t + rand(1, 2.5) });
+    go(G[G.length - 1], { x: rand(34, 86), y: rand(246, 324) });
+    total++; nextArr += -Math.log(Math.random()) / RATE;
+  }
+  /* the waking: every 15 minutes, 8 minutes long */
+  const q = Math.floor(t / 15) * 15;
+  if (q !== lastWake && t >= q) {
+    lastWake = q; wakingUntil = q + 8;
+    G.forEach(g => { if (g.s === 'gather') g.s = 'waking'; });
+  }
+  if (wakingUntil > 0 && t >= wakingUntil) {
+    G.forEach(g => { if (g.s === 'waking') { g.s = 'morn'; g.until = t + Math.max(8, 30 + gauss() * 12); go(g, spotMorn()); } });
+    wakingUntil = -1;
+  }
+  for (const g of G) {
+    if (g.s === 'door' && t >= g.until) { g.s = 'pool'; g.readyAt = t + Math.max(8, 12 + gauss() * 4); go(g, spotPool()); }
+    else if (g.s === 'tree' && t >= g.until) { g.f.who = null; g.f = null; g.s = 'gather'; go(g, spotDawn()); }
+    else if (g.s === 'morn' && t >= g.until) { g.s = 'out'; go(g, { x: 896, y: rand(470, 525) }); }
+  }
+  /* one in, one out at the tree */
+  const free = FUT.filter(f => !f.who);
+  if (free.length) {
+    const qq = queue();
+    for (let i = 0; i < Math.min(free.length, qq.length); i++) {
+      const g = qq[i], f = free[Math.floor(Math.random() * free.length)];
+      if (f.who) continue;
+      f.who = g; g.f = f; g.s = 'tree';
+      g.until = t + (Math.random() < .12 ? rand(6, 15) : Math.max(14, 20 + gauss() * 2.5));
+      go(g, f);
+    }
+  }
+  G = G.filter(g => !(g.s === 'out' && g.x > 890));
+}
+
+/* ---- drawing ---- */
+function room(r, glow) {
+  cx.fillStyle = glow ? `rgba(242,160,60,${.08 + glow * .22})` : 'rgba(241,234,220,.025)';
+  cx.strokeStyle = 'rgba(210,58,42,.75)'; cx.lineWidth = 1.2;
+  cx.beginPath(); cx.roundRect(r.x, r.y, r.w, r.h, 6); cx.fill(); cx.stroke();
+  cx.fillStyle = 'rgba(241,234,220,.6)'; cx.font = '500 11px "Zen Kaku Gothic New", sans-serif';
+  cx.textAlign = 'left'; cx.fillText(r.name.toUpperCase(), r.x + 10, r.y + 18);
+}
+function draw() {
+  cx.setTransform(1, 0, 0, 1, 0, 0);
+  cx.fillStyle = '#050403'; cx.fillRect(0, 0, W, H);
+  cx.translate(0, OY);
+  const wk = wakingUntil > 0 ? Math.sin(Math.min(1, (8 - (wakingUntil - t)) / 4) * Math.PI / 2) : 0;
+  Object.values(R).forEach(r => room(r, r === R.dawn ? wk : 0));
+  /* pool: steps and water */
+  for (let i = 4; i >= 0; i--) { cx.strokeStyle = `rgba(241,234,220,${.06 + i * .02})`; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 62 + i * 12, (62 + i * 12) * 1.9, 0, 0, Math.PI * 2); cx.stroke(); }
+  cx.fillStyle = '#0b1416'; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 34, 64, 0, 0, Math.PI * 2); cx.fill();
+  const rp = (t * 2) % 1; cx.strokeStyle = `rgba(242,193,78,${.5 * (1 - rp)})`; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 6 + rp * 26, (6 + rp * 26) * 1.8, 0, 0, Math.PI * 2); cx.stroke();
+  /* tree: trunk + canopy hint */
+  cx.strokeStyle = 'rgba(160,110,60,.55)'; cx.lineWidth = 2;
+  for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2; cx.beginPath(); cx.moveTo(treeC.x, treeC.y); cx.lineTo(treeC.x + Math.cos(a) * 46, treeC.y + Math.sin(a) * 64); cx.stroke(); }
+  cx.lineWidth = 1; cx.fillStyle = '#2a3a1c'; cx.beginPath(); cx.ellipse(treeC.x, treeC.y, 18, 24, 0, 0, Math.PI * 2); cx.fill();
+  /* futons: gold ember when free */
+  FUT.forEach(f => {
+    cx.fillStyle = f.who ? 'rgba(241,234,220,.10)' : 'rgba(242,193,78,.9)';
+    if (!f.who) { cx.shadowColor = 'rgba(242,193,78,.9)'; cx.shadowBlur = 6; }
+    cx.beginPath(); cx.arc(f.x, f.y, 2.6, 0, Math.PI * 2); cx.fill(); cx.shadowBlur = 0;
+  });
+  /* dawn wall */
+  const g2 = cx.createLinearGradient(0, R.dawn.y + 30, 0, R.dawn.y + 70);
+  g2.addColorStop(0, `rgba(242,193,78,${.15 + wk * .85})`); g2.addColorStop(1, `rgba(210,58,42,${.1 + wk * .5})`);
+  cx.fillStyle = g2; cx.fillRect(R.dawn.x + 12, R.dawn.y + 30, R.dawn.w - 24, 34);
+  cx.fillStyle = `rgba(20,30,34,.9)`; cx.fillRect(R.dawn.x + 12, R.dawn.y + 66, R.dawn.w - 24, 12);
+  cx.fillStyle = `rgba(242,193,78,${.08 + wk * .3})`; cx.fillRect(R.dawn.x + 12, R.dawn.y + 66, R.dawn.w - 24, 12);
+  /* bar */
+  cx.fillStyle = 'rgba(160,110,60,.45)'; cx.fillRect(R.morn.x + 14, R.morn.y + 196, R.morn.w - 28, 12);
+  /* door arrows */
+  cx.fillStyle = 'rgba(210,58,42,.85)';
+  [DOORS.poolIn, DOORS.treeIn, DOORS.dawnIn].forEach(d => { cx.beginPath(); cx.arc(d.x, d.y, 3, 0, Math.PI * 2); cx.fill(); });
+  /* guests */
+  for (const g of G) {
+    cx.fillStyle = g.s === 'tree' ? 'rgba(242,193,78,.55)' : g.s === 'waking' ? 'rgba(255,236,190,1)' : 'rgba(242,193,78,.95)';
+    cx.beginPath(); cx.arc(g.x, g.y, g.s === 'tree' ? 2.2 : 2.4, 0, Math.PI * 2); cx.fill();
+  }
+}
+function move(realDt) {
+  const k = Math.min(1, realDt * 2.2);
+  for (const g of G) {
+    /* walk through doorways: head for the door of the room you're entering first */
+    let tx = g.tx, ty = g.ty;
+    const inX = (r) => g.x >= r.x && g.x <= r.x + r.w;
+    if (g.s === 'pool' && g.x < R.pool.x) { tx = DOORS.poolIn.x + 8; ty = DOORS.poolIn.y; }
+    if (g.s === 'tree' && g.x < R.tree.x) { tx = DOORS.treeIn.x + 8; ty = DOORS.treeIn.y; }
+    if (g.s === 'gather' && g.x < R.dawn.x) { tx = DOORS.dawnIn.x + 8; ty = DOORS.dawnIn.y; }
+    if (g.s === 'morn' && g.y < R.morn.y) { tx = DOORS.mornIn.x; ty = DOORS.mornIn.y + 10; }
+    g.x += (tx - g.x) * k; g.y += (ty - g.y) * k;
+    if (Math.abs(tx - g.x) < 1.5 && Math.abs(ty - g.y) < 1.5 && (tx !== g.tx || ty !== g.ty)) { g.x = tx + 2; }
+  }
+}
+const fmt = m => { m = Math.floor(m); const h = Math.floor(m / 60), mi = m % 60, hh = ((h + 11) % 12) + 1; return `${hh}:${String(mi).padStart(2, '0')} ${h >= 12 && h < 24 ? 'pm' : 'am'}`; };
+function hud() {
+  const c = s => G.filter(g => g.s === s).length;
+  const pool = c('pool') + c('door'); peakPool = Math.max(peakPool, pool);
+  $('hClock').textContent = t >= 24 * 60 ? 'night over' : fmt(t);
+  $('hTotal').textContent = total;
+  $('hPool').textContent = pool;
+  $('hTree').textContent = `${c('tree')} / 150`;
+  $('hBar').textContent = c('morn');
+  $('hNext').textContent = wakingUntil > 0 ? 'now' : `${Math.ceil((Math.floor(t / 15) + 1) * 15 - t)} min`;
+}
+/* one real second = two minutes of the night; faster = eight */
+let last = performance.now(), visible = true;
+new IntersectionObserver(e => { visible = e[0].isIntersecting; }).observe(cv);
+function loop(now) {
+  const real = Math.min(.1, (now - last) / 1000); last = now;
+  if (playing && visible && t < 24 * 60) {
+    const mins = real * (speed === 1 ? 2 : 8), n = Math.ceil(mins / .25);
+    for (let i = 0; i < n; i++) step(mins / n);
+  }
+  if (visible) { move(real); draw(); hud(); }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+$('bPlay').onclick = e => { playing = !playing; e.target.setAttribute('aria-pressed', playing); e.target.textContent = playing ? 'playing' : 'paused'; };
+$('bFast').onclick = e => { speed = speed === 1 ? 4 : 1; e.target.setAttribute('aria-pressed', speed > 1); e.target.textContent = speed > 1 ? 'fast' : 'faster'; };
+$('bReset').onclick = () => reset();
+window.__sim = { step, reset, get t() { return t; }, get G() { return G; }, FUT, get total() { return total; } };
+})();
+
+</script>
+</body></html>
