@@ -33,8 +33,8 @@ const spotWake = () => ({ x: rand(724, 872), y: rand(124, 256) });
 const spotBar = () => ({ x: rand(724, 872), y: rand(318, 430) });
 
 /* ---- the night ---- */
-/* three tree shows: load in for 15 minutes, dream for 30, walk out into the dawn */
-const START = 17 * 60, CLOSE = 22.5 * 60, SHOWS = [18, 19, 20].map(h => h * 60), LOAD = 15, DREAM = 30, OUT = 9, WAKE_AT = 55, WAKE = 10;
+/* four tree shows: load in for 15 minutes, dream for 30, walk out into the dawn */
+const START = 17 * 60, CLOSE = 22.75 * 60, SHOWS = [18, 19, 20, 21].map(h => h * 60), LOAD = 15, DREAM = 30, OUT = 9, WAKE_AT = 55, WAKE = 10;
 let PER = 250, G, t, plan, total, playing = true, speed = 1, pulses = [], flashA = 0, flashB = 0;
 const reset = () => {
   G = []; t = START; total = 0; FUT.forEach(f => f.who = null);

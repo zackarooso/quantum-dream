@@ -22,7 +22,7 @@ Every night you fall asleep and something happens that cannot be predicted. An a
 
 ## How a night works now (decided 22 December, Zack and Cedd by phone)
 
-The tree room is a **fixed show**, once an hour. Working plan: three shows, at 6, 7 and 8 pm. Example, the 6 pm show:
+The tree room is a **fixed show**, once an hour. Four shows, at 6, 7, 8 and 9 pm. Doors open at 5 and close at 11. Example, the 6 pm show:
 
 | time | where |
 |---|---|
@@ -33,10 +33,10 @@ The tree room is a **fixed show**, once an hour. Working plan: three shows, at 6
 | 6:55 | The waking, about 10 minutes, **standing only**. The paper wall goes red to gold over a long reflecting pool. Everyone says "I am lucid in this dream." Then 5 to 7 minutes of music made from every night so far. |
 | 7:05 | Room 3B, the New Awakening Bar (Cedd's name), behind a heavy curtain. Breakfast in the evening: coffee, pastries, Bloody Marys, mimosas. Stay as long as you like. Then the shop, then out past the pool room. |
 
-- **Size:** 250 a show as the estimate, 300 sold out. Three shows is 750 or 900 a night. A fourth at 9 pm would be 1,000 or 1,200, which were Cedd's original numbers.
+- **Size:** 250 a show as the estimate, 300 sold out. Four shows is 1,000 a night, 1,200 sold out: Cedd's numbers.
 - **Futons are just futons.** No lights, vibration or pressure pads. The tree listens for stillness with microphones and motion sensors around the room.
 - **The hum:** binaural beats, low beneath the sound design. Theta in the pool room, delta in the tree room, alpha and theta crossover in the dawn room. Cedd's idea; Zack knows the science wants headphones and wants it in anyway.
-- **Two dawns:** a quick one on the paper wall for each show, and a slow one in the bar, from evening dim to full morning by about 10:30 pm. The bar never dims.
+- **Two dawns:** a quick one on the paper wall for each show, and a slow one in the bar, from evening dim to full morning by about 10:45 pm. The bar never dims.
 - **Two lanterns, one heartbeat:** one Geiger tube drives the lanterns in the pool room and the dawn room, joined by a thin glass line that carries a silent gold pulse over the tree.
 - **Phones:** kept, photos and video welcome, no flash anywhere, none in the tree room.
 - **The card:** the ticket is a blank washi card with a chip holding one web link. It is tied to your show at the front door, gets a wax seal at the bar, and plays your piece when you tap a phone to it at home. No printer.
@@ -45,7 +45,7 @@ The tree room is a **fixed show**, once an hour. Working plan: three shows, at 6
 
 ## Still open
 
-- Three shows or four; how many futons really fit round the tree.
+- How many futons really fit round the tree.
 - Can 300 people be lying down in the dark in 15 minutes? Test early.
 - Room sizes and pool depth, once there is a stage. Concrete stage floors cannot be dug into, so a sunken pool means a raised deck.
 - Bag and coat check, or not.

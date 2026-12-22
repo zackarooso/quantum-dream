@@ -36,8 +36,8 @@ def stop(num,kanji,title,when,feel,behind,openq='',art=''):
 '''
 stops=''.join([
 stop(1,'券','The Ticket','before you arrive · the front door',
- '<p>You book a tree show: six, seven or eight o\'clock. That is the one time that matters. You can arrive up to an hour before it.</p><p>At the door it is already dim. You keep your things with you, your phone too, with two rules: no flash anywhere, and phones away in the tree room. Then you are handed your ticket: a small, blank card of washi paper. Keep it. It becomes your night.</p>',
- '<p>Three tree shows a night, an hour each, including getting people in and out. Everyone on the same ticket time moves through the night together.</p><p>For now, guests keep their coats and bags with them. Whether there is a bag and coat check is still to be decided.</p><p>Phones are welcome, because the photos and videos people post are how the show sells itself. No flash, in any room. The one exception is the tree room, where phones stay away: people are lying still in the dark, and the mirror ceiling would show every lit screen twice. The host at the door explains it.</p><p>Each washi card has a tiny chip hidden inside. How it works is explained further down.</p>'),
+ '<p>You book a tree show: six, seven, eight or nine o\'clock. That is the one time that matters. You can arrive up to an hour before it.</p><p>At the door it is already dim. You keep your things with you, your phone too, with two rules: no flash anywhere, and phones away in the tree room. Then you are handed your ticket: a small, blank card of washi paper. Keep it. It becomes your night.</p>',
+ '<p>Four tree shows a night, an hour each, including getting people in and out. Everyone on the same ticket time moves through the night together.</p><p>For now, guests keep their coats and bags with them. Whether there is a bag and coat check is still to be decided.</p><p>Phones are welcome, because the photos and videos people post are how the show sells itself. No flash, in any room. The one exception is the tree room, where phones stay away: people are lying still in the dark, and the mirror ceiling would show every lit screen twice. The host at the door explains it.</p><p>Each washi card has a tiny chip hidden inside. How it works is explained further down.</p>'),
 stop(2,'池','The Pool','room 1 · the pool room · up to an hour before your show',
  '<p>At the tea counter there is warm sleepy-time tea and water, both free. Nothing is for sale in this room. You wander around the pool, sunk a step or two into the floor. Above it hangs the Geiger counter lantern, glowing with every click.</p><p>Each click releases a single drop of water from above. It falls into the pool, and where it lands, rings of light spread across the surface. There are a few low couches around the edge if you want to sit. Then the hour comes, and the doors to the tree room open.</p>',
  '<p>The pool room is a lounge, not a theatre. Most people are on their feet, wandering, so it can hold a whole show without a seat for everyone. The next show\'s guests start to arrive as this one goes in.</p><p>The free tea and water are a welcome: guests have already paid for a ticket, and the first thing that happens should feel like a gift. Nothing is sold in the pool room, no snacks and no alcohol. Everything that costs money comes at the end, in the bar and the shop, where people want to stay and talk about it. Cups stay in the pool room, so nothing gets spilled on the futons.</p>',
@@ -50,10 +50,10 @@ stop(4,'暁','The Waking','room 3A · the shadow of the dawn room · straight fr
  '<p>One waking for each show, about ten minutes: everyone in, the line, then five to seven minutes of music.</p><p>It is standing only, which is how a whole show fits in the front half of the room. A few seats stay at the side for anyone who cannot stand.</p><p>While this show wakes, the tree room is being made ready for the next one.</p>'),
 stop(5,'朝','The Morning','room 3B · the New Awakening Bar · as long as you like',
  '<p>When the piece ends, you walk through the heavy curtain behind you into the New Awakening Bar. It is evening outside, and in here it is breakfast: coffee, pastries, breakfast bites, Bloody Marys and mimosas, all for sale. Couches, and somewhere to talk about what just happened. If you are still here an hour later, you hear the next show wake up through the curtain.</p><p>At the bar, a wax seal is pressed onto your washi card. You take it home, and when you tap your phone to it, it plays your piece again.</p>',
- '<p>The shadow of the dawn room and the New Awakening Bar are one big room, split in two by a heavy curtain that runs the full width of the room: 3A at the front by the dawn wall, 3B behind the curtain. The curtain blocks light but lets sound through.</p><p>A whole show arrives at the bar at once, and people from the show before may still be there. If people stay forty-five minutes or so, plan for about 340 at the busiest moment, near 400 on a sold-out night.</p><p><b>There are two dawns.</b> One is quick: each show gets its own dawn on the paper wall in 3A, dark to gold. The other is slow: the light in the New Awakening Bar starts at evening dimness when doors open and rises very slowly across the whole night, warmer and brighter, until it is full morning by about 10:30 pm. No one is asked to leave. When it is fully morning, people know it is time to go home, and they drift out on their own.</p><p>The heavy curtain holds back the bar\'s light, so the last show of the night wakes in the same darkness as the first.</p><p>This is where people linger, and where the night starts to earn: breakfast and drinks here, then the shop next door.</p>'),
+ '<p>The shadow of the dawn room and the New Awakening Bar are one big room, split in two by a heavy curtain that runs the full width of the room: 3A at the front by the dawn wall, 3B behind the curtain. The curtain blocks light but lets sound through.</p><p>A whole show arrives at the bar at once, and people from the show before may still be there. If people stay forty-five minutes or so, plan for about 340 at the busiest moment, near 400 on a sold-out night.</p><p><b>There are two dawns.</b> One is quick: each show gets its own dawn on the paper wall in 3A, dark to gold. The other is slow: the light in the New Awakening Bar starts at evening dimness when doors open and rises very slowly across the whole night, warmer and brighter, until it is full morning by about 10:45 pm. No one is asked to leave. When it is fully morning, people know it is time to go home, and they drift out on their own.</p><p>The heavy curtain holds back the bar\'s light, so the last show of the night wakes in the same darkness as the first.</p><p>This is where people linger, and where the night starts to earn: breakfast and drinks here, then the shop next door.</p>'),
 stop(6,'店','The Shop','a connecting room · on the way out',
  '<p>From the bar you step into a small, warm room on the way to the door. This is where you can take something of the night home with you, including a vinyl record of the piece your show woke to, ordered here and pressed for you afterwards.</p>',
- '<p>Its own room, not a table in the corner of the bar, so browsing never crowds the people sitting and talking. Everyone passes through it on the way out, and nobody has to stop.</p><p>Three shows a night means three pieces a night, so each record is pressed for a whole audience rather than for a handful of people.</p><p>It looks like the rest of the night: washi paper, black and vermilion, lantern light.</p>',
+ '<p>Its own room, not a table in the corner of the bar, so browsing never crowds the people sitting and talking. Everyone passes through it on the way out, and nobody has to stop.</p><p>Four shows a night means four pieces a night, so each record is pressed for a whole audience rather than for a handful of people.</p><p>It looks like the rest of the night: washi paper, black and vermilion, lantern light.</p>',
  'What else do we sell? The vinyl is the start of the list.'),
 stop(7,'帰','Leaving','whenever you are ready',
  '<p>You step out of the shop. On the way you pass back by the pool room, and somewhere in the whispers you might hear your own voice from the line you spoke.</p>',
@@ -67,11 +67,11 @@ body='<body><main>'+hdr_css+plate_css+extra_css+'''
 <div class="sub">one guest, one night, walked through</div>
 <div class="by">created by the artist Zack Meyers</div>
 </header>
-<p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening, three tree shows, moving through the rooms: room 1, the pool room; room 2, the tree room; and room 3, the shadow of the dawn room. Smaller spaces join them up: the ticket area at the front door, the New Awakening Bar, behind a heavy curtain at the back of room 3, and the shop on the way out.</p>
+<p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening, four tree shows, moving through the rooms: room 1, the pool room; room 2, the tree room; and room 3, the shadow of the dawn room. Smaller spaces join them up: the ticket area at the front door, the New Awakening Bar, behind a heavy curtain at the back of room 3, and the shop on the way out.</p>
 
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>図</span></div>
-<div class="art plan"><div class="room">THE WHOLE NIGHT · FROM ABOVE</div><canvas id="plan" width="900" height="600" aria-label="Animated floor plan: guests arrive at the door, wander in the pool room, lie under the tree in three shows, wake together in the shadow of the dawn room, and linger at the New Awakening Bar, and leave through the shop"></canvas></div>
+<div class="art plan"><div class="room">THE WHOLE NIGHT · FROM ABOVE</div><canvas id="plan" width="900" height="600" aria-label="Animated floor plan: guests arrive at the door, wander in the pool room, lie under the tree in four shows, wake together in the shadow of the dawn room, and linger at the New Awakening Bar, and leave through the shop"></canvas></div>
 <div class="hud">
 <div><b id="hClock">5:00 pm</b><span>time tonight</span></div>
 <div><b id="hTotal">0</b><span>guests so far</span></div>
@@ -88,7 +88,7 @@ body='<body><main>'+hdr_css+plate_css+extra_css+'''
 
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>時</span></div>
-<h2>Three Shows a Night</h2>
+<h2>Four Shows a Night</h2>
 <div class="fr">how one show follows another</div>
 '''+open('src/timetable.html').read()+'''
 <div class="text">
@@ -104,12 +104,12 @@ body='<body><main>'+hdr_css+plate_css+extra_css+'''
 <p>The seven o\'clock guests have been arriving since six, and go in to the tree at seven. By the time they wake, the dawn room has been empty for most of an hour, so no show ever meets another one until the bar.</p>
 <h3>The numbers</h3>
 <table>
-<tr><td>guests</td><td>about 750 a night at 250 a show; 900 when sold out at 300 a show</td></tr>
+<tr><td>guests</td><td>about 1,000 a night at 250 a show; 1,200 when sold out at 300 a show</td></tr>
 <tr><td>the pool room</td><td>a whole show: 250, up to 300</td></tr>
 <tr><td>the tree room</td><td>a futon for everyone: up to 300</td></tr>
 <tr><td>the dawn room (3A)</td><td>a whole show, standing: up to 300</td></tr>
 <tr><td>new awakening bar (3B)</td><td>up to about 340 at once, near 400 when sold out, if people stay forty-five minutes or so</td></tr>
-<tr><td>closing</td><td>the last waking ends just after nine; the bar is full morning by 10:30 pm, last guests out by about 11</td></tr>
+<tr><td>closing</td><td>the last waking ends just after ten; the bar is full morning by about 10:45, and the doors close at 11</td></tr>
 </table>
 <p>Every number here is a placeholder to tune once we know the space.</p>
 </div>
@@ -155,7 +155,7 @@ body='<body><main>'+hdr_css+plate_css+extra_css+'''
 <div class="fr">to decide before pricing</div>
 <div class="text">
 <table>
-<tr><td>shows a night</td><td>Three for now, at six, seven and eight. A fourth at nine would bring the night back to 1,000 guests, 1,200 sold out.</td></tr>
+<tr><td>shows a night</td><td>Decided: four, at six, seven, eight and nine. Doors open at five and close at eleven. The nine o'clock guests get a little under an hour at the bar.</td></tr>
 <tr><td>guests a show</td><td>250 as the estimate, 300 sold out. To settle: how many futons really fit around the tree.</td></tr>
 <tr><td>loading in</td><td>Can 300 people be lying down, in the dark, in fifteen minutes? Something to test early.</td></tr>
 <tr><td>phones</td><td>Decided: guests keep their phones and can take photos and videos. No flash in any room, and no phones in the tree room.</td></tr>

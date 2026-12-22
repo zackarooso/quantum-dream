@@ -1,8 +1,8 @@
-"""Draws src/timetable.html (three shows a night) and src/hum.html (the binaural hum). Run from the repo root."""
+"""Draws src/timetable.html (four shows a night) and src/hum.html (the binaural hum). Run from the repo root."""
 import math
 X=lambda m: 118+(m-300)*(762/360)  # minutes from noon; 300 = 5 pm, 660 = 11 pm
-SHOWS=(360,420,480)                # 6, 7, 8 pm
-o=['<div class="art timetable"><svg viewBox="0 0 900 372" role="img" aria-label="Timetable: three tree shows at 6, 7 and 8 pm. Each show has an hour in the pool room, an hour in the tree room, a waking in the shadow of the dawn room, then as long as they like in the New Awakening Bar">',
+SHOWS=(360,420,480,540)            # 6, 7, 8, 9 pm
+o=['<div class="art timetable"><svg viewBox="0 0 900 372" role="img" aria-label="Timetable: four tree shows at 6, 7, 8 and 9 pm. Each show has an hour in the pool room, an hour in the tree room, a waking in the shadow of the dawn room, then as long as they like in the New Awakening Bar">',
 '<style>.timetable svg{display:block;width:100%;height:auto}.timetable text{font-family:"Zen Kaku Gothic New",sans-serif;fill:#f1eadc}.timetable .nowl{animation:tt 18s linear infinite}@keyframes tt{from{transform:translateX(0)}to{transform:translateX(762px)}}@media(prefers-reduced-motion:reduce){.timetable .nowl{animation:none}}</style><rect width="900" height="372" fill="#050403"/>']
 for h in range(5,12):
     x=X(h*60); o.append(f'<line x1="{x:.0f}" y1="42" x2="{x:.0f}" y2="352" stroke="#f1eadc" stroke-opacity=".12"/><text x="{min(x,874):.0f}" y="28" text-anchor="middle" font-size="15" opacity=".7">{h} pm</text>')
@@ -13,7 +13,7 @@ def blk(a,b,y,h,c,op,txt='',fs=15):
     return r
 for k,S in enumerate(SHOWS):
     c=('#f2c14e','#d9583f','#d8c9a6','#b98a5a')[k]
-    o+=[blk(S-60,S,58,48,c,.22,f'{S//60} pm show'),blk(S,S+15,122,48,c,.12,'in',13),blk(S+15,S+45,122,48,c,.42,'dream',14),blk(S+45,S+55,122,48,c,.12),blk(S+55,S+65,186,48,c,.75),blk(S+65,630,250+k*32,26,c,.22,'as long as they like' if k==0 else '')]
+    o+=[blk(S-60,S,58,48,c,.22,f'{S//60} pm show'),blk(S,S+15,122,48,c,.12,'in',13),blk(S+15,S+45,122,48,c,.42,'dream',14),blk(S+45,S+55,122,48,c,.12),blk(S+55,S+65,186,48,c,.75),blk(S+65,660,246+k*27,23,c,.22,'as long as they like' if k==0 else '')]
 o.append('<line class="nowl" x1="118" y1="42" x2="118" y2="352" stroke="#ffe2a0" stroke-width="2"/></svg></div>')
 open('src/timetable.html','w').write('\n'.join(o))
 def wave(beat,y,amp=20):
