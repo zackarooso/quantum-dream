@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0908">
+<title>The Quantum Dream</title>
+<meta name="claude:search" content="An illustrated brief for an immersive installation about one night's sleep, set as a sequence of framed plates on washi-toned paper. Each plate has a dark night panel with moving gold linework: atoms and a lantern, a drop and rings of light, a fractal tree, a dawn score. Reads like a hand-printed booklet, with optional sound.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<style>
+:root{--paper:#0a0908;--ink:#f1eadc;--soft:#a89e8d;--night:#000;--line:#f1eadc;--gold:#f2c14e;--gold2:#c99a2e;--shu:#d23a2a;--head:"Shippori Mincho B1","Zen Old Mincho",serif;--glow:0 0 14px rgba(242,193,78,.28),0 0 2px rgba(255,240,200,.35);--body:"Zen Old Mincho","Hiragino Mincho ProN",serif;--caps:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;--jp:"Shippori Mincho","Hiragino Mincho ProN",serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font:400 17.5px/1.85 var(--body);text-shadow:var(--glow);background:var(--paper) radial-gradient(ellipse at 50% 0,rgba(210,58,42,.16),rgba(210,58,42,0) 60%) no-repeat}
+main{max-width:660px;margin:0 auto;padding:36px 16px 56px}
+p{margin:0 0 14px}
+svg{display:block;width:100%;height:auto}
+.jp{font-family:var(--jp)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+header{text-align:center;padding:34px 18px 26px;background:var(--shu);color:#0a0908;margin:0 -16px 34px;position:relative}
+header::after{content:"";position:absolute;inset:8px;border:1px solid rgba(10,9,8,.55);pointer-events:none}
+.kicker{font-family:var(--caps);letter-spacing:.32em;font-size:13px;color:#1a0f0c;text-shadow:none}
+.mark{font-family:"Zen Old Mincho",serif;font-weight:900;text-shadow:0 0 30px rgba(255,240,210,.45);font-size:clamp(110px,26vw,170px);line-height:1;color:#f6efe2;margin:16px 0 4px}
+h1{margin:6px 0;font-family:var(--head);font-weight:800;text-shadow:none;font-size:clamp(30px,6.5vw,44px);letter-spacing:.14em;line-height:1.1;text-transform:uppercase;color:#0a0908}
+.sub{font-family:var(--caps);font-size:14px;letter-spacing:.22em;color:#1a0f0c;text-shadow:none}
+.by{font-family:var(--caps);letter-spacing:.24em;font-size:12px;margin-top:12px;text-shadow:none}
+header .orn path{stroke:#0a0908}header .orn circle{stroke:#f6efe2}
+.orn{width:140px;margin:20px auto}
+.lede{font-size:19px;line-height:1.9;text-align:center;margin:0 4px 34px}
+.snd{display:block;margin:0 auto 38px;font:500 13px var(--caps);letter-spacing:.28em;text-shadow:var(--glow);color:var(--gold);background:none;border:1px solid var(--gold);border-radius:0;padding:0 22px;min-height:44px;cursor:pointer}
+.snd[aria-pressed=true]{background:var(--gold);color:#0a0908}
+.snd:focus-visible{outline:2px solid var(--shu);outline-offset:3px}
+</style>
+<header>
+<div class="kicker">an installation in three rooms</div>
+<div class="mark" lang="ja">夢</div>
+<h1>The Quantum Dream</h1>
+<div class="sub">one night's sleep, decided by the universe</div>
+<div class="by">created by the artist Zack Meyers</div>
+<svg class="orn" viewBox="0 0 140 16" aria-hidden="true"><path d="M0 8H54M86 8H140" stroke="#c99a2e"/><circle cx="70" cy="8" r="6" fill="none" stroke="#b8432d" stroke-width="1.4" stroke-dasharray="30 8"/></svg>
+</header>
+<p class="lede">Every night you fall asleep and something happens that no one can predict, not even you. For one hour, two hundred people will fall asleep together, and the night they dream will be chosen by the oldest dice in the universe: atoms breaking apart at moments nothing decides.</p>
+<div class="toggles"><button class="snd" id="snd" aria-pressed="false">listen, with sound</button><button class="snd" id="fogBtn" aria-pressed="false">add fog</button></div>
+
+<style>
+.plate{border:2px solid var(--shu);padding:3px;margin:0 0 44px;background:#0d0b0a}
+.frame{border:1px solid rgba(210,58,42,.7)}
+.num{display:flex;justify-content:center;padding:12px 0;border-bottom:1px solid rgba(210,58,42,.7)}
+.num span{display:grid;place-items:center;width:42px;height:42px;background:var(--shu);color:#f6efe2;font:900 24px "Zen Old Mincho",serif;border-radius:3px;text-shadow:none;box-shadow:0 0 18px rgba(210,58,42,.45)}
+.art{background:var(--night);position:relative}
+.art+.art{border-top:1px solid rgba(210,58,42,.7)}
+.room{position:absolute;top:12px;left:12px;z-index:2;background:var(--shu);color:#f6efe2;font:500 10.5px/1 var(--caps);letter-spacing:.24em;padding:7px 10px 6px;text-shadow:none;box-shadow:0 0 14px rgba(210,58,42,.5)}
+
+h2{margin:0;text-align:center;font-family:var(--head);font-weight:800;font-size:27px;text-shadow:0 0 18px rgba(242,193,78,.4),0 0 3px rgba(255,240,200,.5);line-height:1.15;letter-spacing:.2em;text-transform:uppercase;padding:18px 10px 6px;border-top:1px solid rgba(210,58,42,.7)}
+.fr{text-align:center;font-family:var(--caps);letter-spacing:.2em;color:var(--soft);font-size:12.5px;padding-bottom:14px;text-shadow:none}
+.text{padding:4px 26px 24px;font-size:17.5px;line-height:1.85;color:#e9e1d2}
+.text h3{font-family:var(--caps);font-weight:500;letter-spacing:.3em;font-size:12.5px;margin:24px 0 8px;text-align:center;color:var(--ink)}
+.text h3::before,.text h3::after{content:" \25CB ";color:var(--shu);font-size:11px;vertical-align:3px}
+em.t{font-style:normal;color:var(--gold);text-shadow:0 0 12px rgba(242,193,78,.55)}
+.q{font-family:var(--head);font-weight:600;text-align:center;font-size:23px;color:var(--gold);text-shadow:0 0 20px rgba(242,193,78,.5);margin:10px 0 20px;line-height:1.35;color:var(--ink)}
+.cap{font-family:"Zen Kaku Gothic New",sans-serif;font-size:10px;letter-spacing:.3em;fill:#f1eadc;opacity:.7}
+.lbl{font-family:"Zen Old Mincho",serif;font-size:13px;fill:#f1eadc}
+.tw{animation:tw 4s ease-in-out infinite}.t2{animation-delay:1.3s}.t3{animation-delay:2.6s}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.drift{animation:drift 14s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.d2{animation-duration:19s;animation-delay:-6s}.d3{animation-duration:23s;animation-delay:-11s}
+@keyframes drift{from{transform:translate(-14px,4px) scale(.94)}to{transform:translate(14px,-6px) scale(1.06)}}
+.breathe{animation:breathe 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.06)}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 4.6s cubic-bezier(.2,.6,.3,1) forwards}
+@keyframes ring{from{transform:scale(.05);opacity:.95}to{transform:scale(1);opacity:0}}
+.fall{animation:fall .7s cubic-bezier(.5,0,1,1) forwards}
+@keyframes fall{from{transform:translateY(0);opacity:1}to{transform:translateY(var(--dy));opacity:1}}
+.glow{animation:glow .9s ease-out forwards}
+@keyframes glow{from{opacity:1}to{opacity:0}}
+.climb{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:climb 1.3s ease-in forwards, fadeout 3.4s 1.4s ease-in forwards}
+@keyframes climb{to{stroke-dashoffset:0}}
+@keyframes fadeout{to{opacity:0}}
+.rise{animation:rise 26s ease-in-out infinite alternate}
+@keyframes rise{from{transform:translateY(40px)}to{transform:translateY(-6px)}}
+.flow{stroke-dasharray:2 9;animation:flow 2.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-44}}
+.fogLayer{display:none}body.fog .fogLayer{display:inline}.fogd{animation:fogd 28s ease-in-out infinite alternate}@keyframes fogd{from{transform:translateX(-34px)}to{transform:translateX(34px)}}
+.toggles{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 38px}.toggles .snd{margin:0}
+.sway{transform-origin:360px 184px;animation:sway 11s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.4deg)}}
+.pulse{animation:pulse 5s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+.float{animation:float 9s ease-in forwards}@keyframes float{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-150px);opacity:0}}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:17px}
+td{padding:8px 4px;border-bottom:1px solid rgba(241,234,220,.16);vertical-align:top}
+td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white-space:nowrap;padding-right:14px;color:var(--gold)}
+@media(max-width:520px){main{padding:22px 10px 44px}.text{padding:4px 15px 18px;font-size:18px}h2{font-size:23px}.lede{font-size:19px}}
+</style>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>序</span></div>
+<div class="art"><div class="room">PROLOGUE · BEFORE SLEEP</div>
+<svg viewBox="0 0 360 260" role="img" aria-label="A sleeper beneath a great glowing moon, golden dream lights rising from them into drifting clouds">
+<defs>
+<radialGradient id="mglow"><stop offset="0" stop-color="#f6e7c4" stop-opacity=".55"/><stop offset=".35" stop-color="#d23a2a" stop-opacity=".22"/><stop offset="1" stop-color="#d23a2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="moon" cx=".4" cy=".35"><stop offset="0" stop-color="#fff6e0"/><stop offset=".7" stop-color="#efd9a8"/><stop offset="1" stop-color="#d9b471"/></radialGradient>
+<radialGradient id="orb"><stop offset="0" stop-color="#fff3c4"/><stop offset=".4" stop-color="#f2c14e" stop-opacity=".8"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f0b"/><stop offset="1" stop-color="#000"/></linearGradient>
+</defs>
+<rect width="360" height="260" fill="#000"/>
+<g id="dStars"></g>
+<circle cx="236" cy="92" r="130" fill="url(#mglow)" class="pulse"/>
+<circle cx="236" cy="92" r="46" fill="url(#moon)"/>
+<g fill="none" stroke-linecap="round">
+<path class="drift" d="M120 70h90a12 12 0 0 0 0-24h-30" stroke="#f2c14e" stroke-width="1.2" opacity=".8"/>
+<path class="drift d2" d="M200 120h110a10 10 0 0 1 0 20h-60" stroke="#f1eadc" stroke-width="1" opacity=".55"/>
+<path class="drift d3" d="M40 104h96a9 9 0 0 0 0-18" stroke="#f2c14e" stroke-width="1" opacity=".6"/>
+<path class="drift" d="M262 150h70" stroke="#d23a2a" stroke-width="1.4" opacity=".7"/>
+</g>
+<g id="dOrbs"></g>
+<rect y="200" width="360" height="60" fill="url(#floor)"/>
+<path d="M60 202c2-10 14-15 24-10c8 4 10 10 10 12h150c10 0 18 2 22 6H60z" fill="#0a0908" stroke="#f1eadc" stroke-width=".9" class="breathe"/>
+<path d="M44 214H320" stroke="#d23a2a" stroke-width="1.2"/>
+<text class="cap" x="180" y="246" text-anchor="middle">everyone dreams · no one knows what</text>
+</svg>
+</div>
+<h2>The Dream</h2>
+<div class="fr">why the whole night is one long sleep</div>
+<div class="text">
+<p>Dreams are the most quantum thing we all live through. Every night, without fail, we dream, and every night it is impossible to know what will come. Everyone has felt that in the body. Nothing needs explaining.</p>
+<p>So the hour is one night. You arrive awake. You <em class="t">fall asleep</em> by a dark pool, you <em class="t">dream deep</em> beneath a tree of light, and you <em class="t">wake</em> to music made from the night you just lived.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>一</span></div>
+<div class="art"><div class="room">ROOM ONE · THE COUNTER</div>
+<svg id="atomArt" viewBox="0 0 360 270" role="img" aria-label="Atoms drift in the dark; at a random moment one breaks, a streak of gold flies into the hanging glass counter, and it blooms with light">
+<defs>
+<radialGradient id="haze" cx=".68" cy=".42" r=".7"><stop offset="0" stop-color="#d23a2a" stop-opacity=".35"/><stop offset=".5" stop-color="#5a130c" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<radialGradient id="fogG"><stop offset="0" stop-color="#f1eadc" stop-opacity=".55"/><stop offset=".6" stop-color="#f1eadc" stop-opacity=".2"/><stop offset="1" stop-color="#f1eadc" stop-opacity="0"/></radialGradient><radialGradient id="fogWarm"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".5"/><stop offset=".6" stop-color="#f2c14e" stop-opacity=".12"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c0" stop-opacity=".55"/><stop offset="1" stop-color="#f2c14e" stop-opacity=".08"/></linearGradient><radialGradient id="bloom"><stop offset="0" stop-color="#fff3c4" stop-opacity=".95"/><stop offset=".25" stop-color="#f2c14e" stop-opacity=".55"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f1eadc" stop-opacity=".22"/><stop offset=".45" stop-color="#f1eadc" stop-opacity=".04"/><stop offset=".8" stop-color="#f1eadc" stop-opacity=".14"/><stop offset="1" stop-color="#f1eadc" stop-opacity=".02"/></linearGradient>
+<linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c14e" stop-opacity=".2"/><stop offset=".5" stop-color="#ffe7a0"/><stop offset="1" stop-color="#f2c14e" stop-opacity=".2"/></linearGradient>
+</defs>
+<rect width="360" height="270" fill="#000"/>
+<rect width="360" height="270" fill="url(#haze)"/>
+<g id="aStars"></g>
+<g stroke="#f2c14e" stroke-width=".8" opacity=".45" fill="none">
+<path class="flow" d="M-10 -20L262 128"/><path class="flow" style="animation-duration:3.4s" d="M60 -30L262 128"/><path class="flow" style="animation-duration:4.1s" d="M370 -10L262 128"/>
+</g>
+<g id="atoms"></g>
+<g id="shots"></g>
+<g id="cRings" fill="none"></g>
+<circle id="lanternGlow" cx="262" cy="128" r="150" fill="url(#bloom)" opacity="0"/>
+<circle cx="262" cy="128" r="70" fill="url(#bloom)" opacity=".28" class="pulse"/>
+<line x1="262" y1="0" x2="262" y2="74" stroke="#f1eadc" stroke-width=".8" opacity=".7"/>
+<rect x="250" y="70" width="24" height="7" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".8"/>
+<path d="M262 77c-30 0-40 22-40 51s10 51 40 51s40-22 40-51s-10-51-40-51z" fill="url(#glass)" stroke="#f2c14e" stroke-width="1.2"/>
+<path d="M232 102c6-14 14-18 22-20" stroke="#fff" stroke-opacity=".5" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<rect x="256" y="98" width="12" height="60" rx="6" fill="url(#tube)" class="pulse"/>
+<line x1="262" y1="102" x2="262" y2="154" stroke="#fff6dc" stroke-width=".9"/>
+<rect x="250" y="179" width="24" height="7" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".8"/>
+<text class="lbl" x="262" y="208" text-anchor="middle">the counter</text>
+<text class="cap" x="180" y="256" text-anchor="middle">click · the universe chooses</text>
+</svg>
+</div>
+<h2>The Click</h2>
+<div class="fr">room one · what makes it quantum</div>
+<div class="text">
+<p>Everything around us, the air, the walls, even a banana, holds a few <em class="t">unstable atoms</em>. Sooner or later each one breaks and throws off a tiny particle.</p>
+<p>When it breaks is truly random. Not hard to predict: as far as physics can tell, nothing decides it at all. A Geiger counter clicks each time a particle passes through.</p>
+<p class="q">God doesn't play dice.</p>
+<p>The guide says only that, the room goes silent, and two hundred people hear the clicks for the first time. Every click is the universe making a choice, live. Those clicks run the whole night.</p>
+<h3>The counter</h3>
+<p>Zack builds it by hand as a lantern of washi paper and glass, the tube floating inside, glowing with each click. It is the object everyone points at, the way they pointed at the plant.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>一</span></div>
+<div class="art"><div class="room">ROOM ONE · CLOSE-UP</div>
+<svg id="poolClose" viewBox="0 0 360 300" role="img" aria-label="Close-up: the glass counter glows, a drop falls, and gold rings bloom on the black pool and across the ceiling">
+<defs>
+<linearGradient id="ceilGC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0e09"/><stop offset="1" stop-color="#000"/></linearGradient>
+<radialGradient id="poolGC" cx=".5" cy=".45"><stop offset="0" stop-color="#1b1410"/><stop offset=".7" stop-color="#070605"/><stop offset="1" stop-color="#000"/></radialGradient>
+<linearGradient id="shaftC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c14e" stop-opacity=".22"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></linearGradient>
+<pattern id="seigC" width="24" height="12" patternUnits="userSpaceOnUse"><g fill="none" stroke="#f2c14e" stroke-width=".6" opacity=".22"><path d="M0 12a12 12 0 0 1 24 0M4 12a8 8 0 0 1 16 0M8 12a4 4 0 0 1 8 0M-12 6a12 12 0 0 1 24 0M12 6a12 12 0 0 1 24 0"/></g></pattern>
+<clipPath id="poolClipC"><ellipse cx="180" cy="246" rx="160" ry="34"/></clipPath>
+</defs>
+<rect width="360" height="300" fill="#000"/>
+<rect width="360" height="70" fill="url(#ceilGC)"/>
+<g id="ceilC" fill="none"></g>
+<polygon points="168,150 192,150 330,246 30,246" fill="url(#shaftC)" class="pulse"/>
+<circle id="poolGlowC" cx="180" cy="112" r="120" fill="url(#bloom)" opacity="0"/>
+<circle cx="180" cy="112" r="54" fill="url(#bloom)" opacity=".3" class="pulse"/>
+<line x1="180" y1="0" x2="180" y2="72" stroke="#f1eadc" stroke-width=".8" opacity=".7"/>
+<rect x="171" y="70" width="18" height="5" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".7"/>
+<path d="M180 75c-22 0-29 16-29 37s7 37 29 37s29-16 29-37s-7-37-29-37z" fill="url(#glass)" stroke="#f2c14e" stroke-width="1.1"/>
+<rect x="175.5" y="92" width="9" height="42" rx="4.5" fill="url(#tube)" class="pulse"/>
+<rect x="171" y="149" width="18" height="5" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".7"/>
+<g id="dropC"></g>
+<ellipse cx="180" cy="246" rx="160" ry="34" fill="url(#poolGC)"/>
+<ellipse cx="180" cy="246" rx="160" ry="34" fill="url(#seigC)"/>
+<g clip-path="url(#poolClipC)"><ellipse cx="180" cy="246" rx="40" ry="9" fill="url(#refl)" class="breathe"/><g id="ripplesC" fill="none"></g></g>
+<ellipse cx="180" cy="246" rx="160" ry="34" fill="none" stroke="#d23a2a" stroke-width="1"/><g class="fogLayer"><polygon points="171,150 189,150 250,246 110,246" fill="url(#beam)"/><ellipse class="fogd" style="animation-duration:24s;animation-delay:-3s" cx="120" cy="238" rx="150" ry="26" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:30s;animation-delay:-11s" cx="250" cy="250" rx="160" ry="24" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:20s;animation-delay:-6s" cx="180" cy="226" rx="120" ry="18" fill="url(#fogWarm)"/><ellipse class="fogd" style="animation-duration:27s;animation-delay:-15s" cx="60" cy="262" rx="120" ry="20" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:33s;animation-delay:-8s" cx="300" cy="232" rx="110" ry="18" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:40s;animation-delay:-20s" cx="180" cy="180" rx="170" ry="40" fill="url(#fogG)"/></g>
+<text class="cap" x="180" y="292" text-anchor="middle">the lantern and the pool</text>
+</svg>
+</div>
+<div class="art"><div class="room">ROOM ONE · IN THE ROOM · ABOUT 150 PEOPLE</div>
+<svg id="poolArt" viewBox="0 0 360 320" role="img" aria-label="A sunken conversation pit: four tiers of linen seating step down around a ring of raked white gravel and a black pool; a glowing glass counter hangs above, and each click drops a drop that sends gold rings across the water and the ceiling">
+<defs>
+<linearGradient id="ceilG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0e09"/><stop offset="1" stop-color="#000"/></linearGradient>
+<radialGradient id="poolG" cx=".5" cy=".45"><stop offset="0" stop-color="#1b1410"/><stop offset=".7" stop-color="#070605"/><stop offset="1" stop-color="#000"/></radialGradient>
+<radialGradient id="refl"><stop offset="0" stop-color="#ffe7a0" stop-opacity=".8"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c14e" stop-opacity=".2"/><stop offset="1" stop-color="#f2c14e" stop-opacity=".02"/></linearGradient>
+<radialGradient id="pitLight" cx=".5" cy=".6" r=".6"><stop offset="0" stop-color="#f2c14e" stop-opacity=".16"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<pattern id="seig" width="16" height="8" patternUnits="userSpaceOnUse"><g fill="none" stroke="#f2c14e" stroke-width=".5" opacity=".25"><path d="M0 8a8 8 0 0 1 16 0M3 8a5 5 0 0 1 10 0M-8 4a8 8 0 0 1 16 0M8 4a8 8 0 0 1 16 0"/></g></pattern>
+<clipPath id="poolClip"><ellipse cx="180" cy="232" rx="68" ry="14"/></clipPath>
+</defs>
+<rect width="360" height="320" fill="#000"/>
+<rect width="360" height="64" fill="url(#ceilG)"/>
+<g id="ceil" fill="none"></g>
+<g id="tiers"></g>
+<ellipse cx="180" cy="230" rx="100" ry="22" fill="#d9d1c2"/>
+<g id="rake" fill="none" stroke="#a89f8e" stroke-width=".45"></g>
+<ellipse cx="180" cy="232" rx="74" ry="16" fill="#1a1714" stroke="#3a332c" stroke-width=".8"/>
+<ellipse cx="180" cy="232" rx="68" ry="14" fill="url(#poolG)"/>
+<ellipse cx="180" cy="232" rx="68" ry="14" fill="url(#seig)"/>
+<g clip-path="url(#poolClip)"><ellipse cx="180" cy="232" rx="24" ry="5" fill="url(#refl)" class="breathe"/><g id="ripples" fill="none"></g></g>
+<g id="people"></g><g class="fogLayer"><polygon points="174,139 186,139 214,232 146,232" fill="url(#beam)"/><ellipse class="fogd" style="animation-duration:22s;animation-delay:-4s" cx="180" cy="232" rx="110" ry="18" fill="url(#fogWarm)"/><ellipse class="fogd" style="animation-duration:28s;animation-delay:-9s" cx="120" cy="240" rx="120" ry="20" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:31s;animation-delay:-14s" cx="250" cy="236" rx="120" ry="20" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:36s;animation-delay:-2s" cx="180" cy="214" rx="160" ry="30" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:26s;animation-delay:-18s" cx="80" cy="226" rx="90" ry="18" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:29s;animation-delay:-7s" cx="290" cy="222" rx="90" ry="18" fill="url(#fogG)"/></g>
+<ellipse cx="180" cy="215" rx="180" ry="90" fill="url(#pitLight)" class="pulse"/>
+<polygon points="173,136 187,136 236,232 124,232" fill="url(#shaft)" class="pulse"/>
+<circle id="poolGlow" cx="180" cy="106" r="110" fill="url(#bloom)" opacity="0"/>
+<circle cx="180" cy="106" r="46" fill="url(#bloom)" opacity=".3" class="pulse"/>
+<line x1="180" y1="0" x2="180" y2="76" stroke="#f1eadc" stroke-width=".8" opacity=".7"/>
+<rect x="172" y="74" width="16" height="4" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".7"/>
+<path d="M180 78c-18 0-24 13-24 29s6 29 24 29s24-13 24-29s-6-29-24-29z" fill="url(#glass)" stroke="#f2c14e" stroke-width="1.1"/>
+<rect x="176.5" y="91" width="7" height="32" rx="3.5" fill="url(#tube)" class="pulse"/>
+<rect x="172" y="135" width="16" height="4" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".7"/>
+<g id="drop"></g>
+<text x="346" y="86" text-anchor="end" class="cap">since opening night</text>
+<text id="tally" x="346" y="106" text-anchor="end" font-family="Shippori Mincho B1, serif" font-size="17" fill="#f2c14e">1,204,881</text>
+<text class="cap" x="180" y="308" text-anchor="middle">the conversation pit · to scale</text>
+</svg>
+</div>
+<h2>The Pool</h2>
+<div class="fr">room one · falling asleep · fifteen minutes</div>
+<div class="text">
+<p>You walk in at the top of a great <em class="t">conversation pit</em>: wide steps cushioned in undyed linen, sinking down in rings like the old sunken hearth, the irori, that a household gathers round. Only here, the hearth is water.</p>
+<p>At the bottom, a ring of raked white gravel that no one crosses, and inside it a <em class="t">still black pool</em>. Above it hangs the lantern counter. The room is dim and half asleep, whispering with voices left behind by every audience before you.</p>
+<p>The counter never stops. It was clicking before you arrived and will be clicking after you leave. Each click, it glows, and one drop of water falls. The ripple throws rings of light across the ceiling. Then nothing. Then two at once. Then a long hush, and the whole pit leans in, waiting.</p>
+<p>A single number on the wall counts every drop <em class="t">since opening night</em>, and it never resets. On the eightieth night it is enormous: every choice the universe has made in this room.</p>
+<h3>What it teaches</h3>
+<p>The rule of the night, without a word: this place runs on chance. Every drop is remembered, and becomes the rhythm of the last room.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>二</span></div>
+<div class="art"><div class="room">ROOM TWO · CLOSE-UP</div>
+<svg id="treeArt" viewBox="0 0 360 340" role="img" aria-label="A great fractal tree in silhouette against a red moon, its tips glowing gold; at random a spark climbs one path from the roots to a single tip, above rows of people lying on futons">
+<defs>
+<radialGradient id="sunT" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f0a27a"/><stop offset=".45" stop-color="#d23a2a"/><stop offset=".62" stop-color="#9a1f14" stop-opacity=".55"/><stop offset="1" stop-color="#d23a2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="spark"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#ffe7a0"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#160806"/><stop offset="1" stop-color="#000"/></linearGradient>
+</defs>
+<rect width="360" height="340" fill="#000"/>
+<circle cx="180" cy="128" r="150" fill="url(#sunT)" opacity=".55" class="pulse"/>
+<circle cx="180" cy="128" r="74" fill="#d23a2a"/>
+<circle cx="180" cy="128" r="74" fill="url(#sunT)" opacity=".6"/>
+<g id="branches" stroke-linecap="round" fill="none"></g>
+<g id="tips"></g>
+<g id="paths" stroke-linecap="round" fill="none"></g>
+<circle id="sparkDot" r="12" fill="url(#spark)" opacity="0"/>
+<rect y="282" width="360" height="58" fill="url(#ground)"/>
+<g id="futons"></g>
+<path d="M14 300H346" stroke="#d23a2a" stroke-width="1"/>
+<text class="cap" x="180" y="330" text-anchor="middle">infinite branches · one route lit</text>
+</svg>
+</div>
+<div class="art"><div class="room">ROOM TWO · IN THE ROOM · ABOUT 150 PEOPLE</div>
+<svg id="treeRoom" viewBox="0 0 360 330" role="img" aria-label="The tree room from above at an angle: the great tree rises from a mossy island in the centre, its canopy spreading overhead, and about 150 people lie on futons radiating out from it like spokes, heads toward the trunk">
+<defs>
+<radialGradient id="floorT" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2a1a12"/><stop offset=".7" stop-color="#120b08"/><stop offset="1" stop-color="#000"/></radialGradient>
+<radialGradient id="underGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2c14e" stop-opacity=".22"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<radialGradient id="mossG" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#3b4a26"/><stop offset="1" stop-color="#151a0d"/></radialGradient>
+</defs>
+<rect width="360" height="330" fill="#000"/>
+<ellipse cx="180" cy="236" rx="190" ry="70" fill="url(#floorT)"/>
+<ellipse cx="180" cy="236" rx="186" ry="66" fill="none" stroke="#4a3624" stroke-width=".6"/>
+<ellipse cx="180" cy="236" rx="160" ry="62" fill="url(#underGlow)" class="pulse"/>
+<g id="crowdTBack"></g>
+<ellipse cx="180" cy="236" rx="34" ry="11" fill="url(#mossG)" stroke="#6a7a3a" stroke-width=".6"/>
+<g id="branchesR" stroke-linecap="round" fill="none"></g>
+<g id="tipsR"></g>
+<g id="pathsR" stroke-linecap="round" fill="none"></g>
+<circle id="sparkR" r="9" fill="url(#spark)" opacity="0"/>
+<g id="crowdT"></g><g class="fogLayer"><ellipse class="fogd" style="animation-duration:30s;animation-delay:-5s" cx="180" cy="236" rx="190" ry="40" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:26s;animation-delay:-12s" cx="90" cy="250" rx="140" ry="26" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:34s;animation-delay:-3s" cx="280" cy="244" rx="140" ry="26" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:40s;animation-delay:-16s" cx="180" cy="180" rx="170" ry="50" fill="url(#fogWarm)"/><ellipse class="fogd" style="animation-duration:24s;animation-delay:-9s" cx="180" cy="262" rx="170" ry="24" fill="url(#fogG)"/></g>
+<text class="cap" x="180" y="322" text-anchor="middle">lying in a ring beneath the canopy · to scale</text>
+</svg>
+</div>
+
+<h2>The Tree</h2>
+<div class="fr">room two · deep in the dream · fifteen minutes</div>
+<div class="text">
+<p>Everyone lies back on low futons of undyed linen and looks up into a great tree of light. A tree is a <em class="t">fractal</em>: trunk, branch, twig, vein, the same shape again and again, all the way down.</p>
+<p>Each click enters at the roots and climbs. At every fork, chance picks left or right. Infinite branches, one route lit, and every route plays as its own small melody.</p>
+<h3>No one touches it</h3>
+<p>The room listens for stillness. The quieter two hundred people become, the deeper and brighter the tree dreams. Falling asleep together is how you play it.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>三</span></div>
+<div class="art"><div class="room">ROOM THREE · THE SCORE</div>
+<svg viewBox="0 0 360 260" role="img" aria-label="Dawn rising behind three lines of a score: drops, a melody and waves of voices, stitched together by clicks">
+<defs><radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e9a07a"/><stop offset=".55" stop-color="#b8432d"/><stop offset="1" stop-color="#b8432d" stop-opacity="0"/></radialGradient></defs>
+<g class="rise"><circle cx="180" cy="150" r="80" fill="url(#sun)" opacity=".55"/><circle cx="180" cy="150" r="34" fill="#b8432d"/></g>
+<g fill="none" stroke="#f1eadc" stroke-linecap="round">
+<path class="flow" d="M20 80H340" stroke-width="1" opacity=".5"/>
+<g fill="#f1eadc" stroke="none"><circle class="tw" cx="46" cy="80" r="3"/><circle class="tw t2" cx="98" cy="80" r="3"/><circle class="tw t3" cx="126" cy="80" r="3"/><circle class="tw" cx="214" cy="80" r="3"/><circle class="tw t2" cx="300" cy="80" r="3"/></g>
+<path d="M20 124l20-8 20 4 20-12 20 6 20-10 20 14 20-6 20 8 20-14 20 4 20-8 20 10 20-4 20 6 20-8" stroke="#f2c14e" stroke-width="1.4"/>
+<path class="breathe" d="M20 176c30-18 60 18 90 0s60 18 90 0 60 18 90 0 30-8 50 0" stroke-width="1.2" opacity=".8"/>
+<path class="breathe" style="animation-delay:-3s" d="M20 190c30-14 60 14 90 0s60 14 90 0 60 14 90 0 30-6 50 0" stroke-width=".8" opacity=".5"/>
+</g>
+<g stroke="#b8432d" stroke-width="1" stroke-dasharray="2 4"><path d="M70 60V206M162 60V206M248 60V206"/></g>
+<text class="lbl" x="22" y="70">drops</text><text class="lbl" x="22" y="110">tree paths</text><text class="lbl" x="22" y="212">voices</text>
+<text class="cap" x="180" y="246" text-anchor="middle">tonight's piece · heard once</text>
+</svg>
+</div>
+<div class="art"><div class="room">ROOM THREE · IN THE ROOM · 150 PEOPLE</div>
+<svg id="wakeRoom" viewBox="0 0 360 370" role="img" aria-label="Room three from behind the audience: about 150 people sit on cushions in curved tiers, silhouetted against a huge glowing paper wall where dawn rises; the lantern hangs before it, and three strands of light, drops, tree paths and voices, braid across the paper">
+<defs>
+<linearGradient id="wallDawn" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f0a060"/><stop offset=".45" stop-color="#c8402c"/><stop offset="1" stop-color="#3a0c08"/></linearGradient>
+<radialGradient id="sunWall" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#ffe2a8" stop-opacity=".9"/><stop offset=".5" stop-color="#f2a050" stop-opacity=".35"/><stop offset="1" stop-color="#f2a050" stop-opacity="0"/></radialGradient>
+<linearGradient id="floorW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1a10"/><stop offset="1" stop-color="#000"/></linearGradient>
+<clipPath id="wallClip"><rect x="16" y="24" width="328" height="160"/></clipPath>
+</defs>
+<rect width="360" height="370" fill="#000"/>
+<g id="wallGroup"><rect x="16" y="24" width="328" height="160" fill="url(#wallDawn)"/>
+<g clip-path="url(#wallClip)"><ellipse class="rise" cx="180" cy="190" rx="200" ry="120" fill="url(#sunWall)"/><g id="shadowBranch" class="sway" stroke="#2a0a06" stroke-linecap="round" fill="none" opacity=".5"></g><g id="wallBlooms" fill="none"></g></g>
+<g stroke="#1a0806" stroke-width="1.1" opacity=".55" fill="none"><path id="kumiko"/></g>
+<rect x="16" y="24" width="328" height="160" fill="none" stroke="#0a0908" stroke-width="5"/></g>
+<text class="lbl" x="28" y="44" fill="#fff1dc">the dawn wall</text>
+<text class="lbl" x="332" y="44" text-anchor="end" fill="#fff1dc">light through paper</text>
+<rect x="0" y="184" width="360" height="186" fill="url(#floorW)"/>
+<clipPath id="reflClip"><rect x="16" y="186" width="328" height="40"/></clipPath>
+<linearGradient id="reflFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+<g clip-path="url(#reflClip)"><g id="reflection" opacity=".9"><use href="#wallGroup" transform="matrix(1 0 0 -1 0 372)"/></g><rect x="16" y="186" width="328" height="40" fill="url(#reflFade)"/><g id="wallPool" fill="none"></g></g>
+<rect x="14" y="185" width="332" height="42" fill="none" stroke="#3a2418" stroke-width="1.2"/>
+<g id="wakeDrop"></g><g class="fogLayer"><polygon points="176,98 184,98 200,206 160,206" fill="url(#beam)" opacity=".6"/><ellipse class="fogd" style="animation-duration:26s;animation-delay:-6s" cx="120" cy="200" rx="140" ry="16" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:30s;animation-delay:-13s" cx="250" cy="206" rx="140" ry="16" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:34s;animation-delay:-2s" cx="180" cy="196" rx="170" ry="20" fill="url(#fogWarm)"/></g>
+<line x1="180" y1="0" x2="180" y2="62" stroke="#f1eadc" stroke-width=".8" opacity=".75"/>
+<circle id="wakeGlow" cx="180" cy="80" r="60" fill="url(#bloom)" opacity=".3"/>
+<path d="M180 62c-12 0-16 8-16 18s4 18 16 18s16-8 16-18s-4-18-16-18z" fill="#140c08" fill-opacity=".85" stroke="#f2c14e" stroke-width="1"/>
+<rect x="177.5" y="70" width="5" height="20" rx="2.5" fill="url(#tube)" class="pulse"/>
+<g id="crowdW"></g>
+<text class="lbl" x="22" y="240" fill="#e0b088">a still pool doubles the dawn</text>
+<text class="cap" x="180" y="362" text-anchor="middle">sitting up at dawn · to scale</text>
+</svg>
+</div>
+
+<h2>The Waking</h2>
+<div class="fr">room three · morning · fifteen minutes</div>
+<div class="text">
+<p>Light turns to dawn, soft as paper. Everyone sits facing a great paper wall glowing red to gold, with a long still pool at its foot that doubles the sunrise. A guide brings everyone upright, and the whole room speaks <em class="t">one line together</em>.</p>
+<p>Then the room answers. For five to seven minutes it plays a piece made from the night they just lived: the drops of the pool become the rhythm, the paths of the tree become the melody, and their own voices, woven with every audience before them, become the choir.</p>
+<p>The lantern hangs here too. With every click a drop falls into the pool and the reflected dawn trembles, the echo of the first room. The counter decides how the piece is stitched, click by click. So every audience hears music that has never existed before and never will again, like the one dream you still remember in the morning.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>美</span></div>
+<div class="art"><div class="room">THE LOOK</div>
+<svg viewBox="0 0 360 170" role="img" aria-label="Five swatches of the materials: washi, hinoki, sumi, indigo and vermilion">
+<g>
+<rect x="22" y="30" width="56" height="86" fill="#f1eadc"/><rect x="86" y="30" width="56" height="86" fill="#c9b48f"/><rect x="150" y="30" width="56" height="86" fill="#2b2925" stroke="#f1eadc" stroke-width=".6"/><rect x="214" y="30" width="56" height="86" fill="#1f2b46" stroke="#f1eadc" stroke-width=".6"/><rect x="278" y="30" width="56" height="86" fill="#b8432d"/>
+</g>
+<text class="lbl" x="50" y="138" text-anchor="middle">washi</text><text class="lbl" x="114" y="138" text-anchor="middle">hinoki</text><text class="lbl" x="178" y="138" text-anchor="middle">sumi</text><text class="lbl" x="242" y="138" text-anchor="middle">ai</text><text class="lbl" x="306" y="138" text-anchor="middle">shu</text>
+<text class="cap" x="180" y="162" text-anchor="middle">paper · wood · ink · night · one red</text>
+</svg>
+</div>
+<h2>The Look</h2>
+<div class="fr">a ryokan at midnight</div>
+<div class="text">
+<p>Wonder, but elegant. Heirlooms, not toys. Japanese restraint keeps every surface quiet, so that when chance happens, it lands.</p>
+<p>Paper light. Pale wood. Dark stone and black water. Futons of undyed linen. One vermilion accent, used like a seal. Everything the audience touches or sees, the sheets, the lights, even the choice of tree, speaks this one language.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>百</span></div>
+<h2>A Hundred Nights</h2>
+<div class="fr">built to be repeated, never the same</div>
+<div class="text">
+<table>
+<tr><td>audience</td><td>100 to 200 a show, taking part with their voice and their stillness, never their hands</td></tr>
+<tr><td>length</td><td>one hour or more, three rooms of at least fifteen minutes, ushered like a concert</td></tr>
+<tr><td>the guide</td><td>a conductor who tells the crowd when to quiet, when to lie back, when to speak</td></tr>
+<tr><td>the run</td><td>dozens to a hundred shows; the same machinery every night, a different night every time</td></tr>
+</table>
+<p class="q">The machinery never changes.<br>What it dreams never repeats.</p>
+</div>
+</div></section>
+
+<style>
+.insp{list-style:none;margin:0;padding:0}
+.insp li{padding:14px 0;border-bottom:1px solid rgba(241,234,220,.14)}
+.insp li:last-child{border-bottom:0}
+.insp a{font-family:var(--head);font-weight:800;font-size:17px;letter-spacing:.04em;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(242,193,78,.4);text-shadow:0 0 12px rgba(242,193,78,.4)}
+.insp .for{display:block;font-family:var(--caps);font-size:11.5px;letter-spacing:.22em;color:var(--shu);margin:4px 0 2px;text-shadow:none}
+.insp p{margin:2px 0 0;font-size:16px;line-height:1.7}
+</style>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>光</span></div>
+<h2>Inspiration</h2>
+<div class="fr">the work this grows from · every link opens</div>
+<div class="text">
+<ul class="insp">
+<li><a href="https://www.fujishiro-seiji-museum.jp/">Seiji Fujishiro Museum, Nasu</a><span class="for">room three · the dawn wall and pool</span><p>Fujishiro's shadow paintings glow from behind and float above still water, doubled in the reflection. The image behind room three. A permanent museum in Nasu, Tochigi: 9:30 to 16:30, last entry 16:00, closed Tuesdays.</p></li>
+<li><a href="https://thelightweleavebehind.com/">The Light We Leave Behind</a> · <a href="https://www.noproscenium.com/slip-out-of-linear-time-inside-l-a-s-the-light-we-leave-behind/">review</a><span class="for">the benchmark · scale and pacing</span><p>Emmit Fenn's water, sound and light experience in LA's Arts District: three soundstages, ushered rooms, a crowd held in one spell.</p></li>
+<li><a href="https://www.teamlab.art/e/planets/">teamLab Planets, Tokyo</a><span class="for">room one · water and light at crowd scale</span><p>A museum you walk through in water, with light that answers the people in it.</p></li>
+<li><a href="https://www.tate.org.uk/whats-on/tate-modern/unilever-series/unilever-series-olafur-eliasson-weather-project">Olafur Eliasson, The Weather Project</a><span class="for">room three · one sun for a whole crowd</span><p>A single artificial sun in Tate Modern's Turbine Hall, 2003 to 2004. Proof that one light can hold thousands of people still.</p></li>
+<li><a href="https://www.lozano-hemmer.com/pulse_room.php">Rafael Lozano-Hemmer, Pulse Room</a><span class="for">room two · the crowd as the instrument</span><p>Hundreds of bulbs that flash in time with visitors' heartbeats. The body made visible as light.</p></li>
+<li><a href="https://www.moma.org/calendar/exhibitions/1352">Random International, Rain Room</a><span class="for">room one · water that knows you are there</span><p>A field of falling water that stops wherever a person stands.</p></li>
+<li><a href="https://jamesturrell.com/">James Turrell</a><span class="for">all rooms · light as the material</span><p>Skyspaces and rooms of pure light: the discipline of letting light alone do the work.</p></li>
+<li><a href="https://discovernewfields.org/miller-house-and-garden">Miller House and Garden</a><span class="for">room one · the conversation pit</span><p>The mid-century home in Columbus, Indiana, famous for its sunken conversation pit. The seating of the dreaming pool.</p></li>
+<li><a href="https://zackarooso.github.io/biophonie-machine/rouages.html">Zack Meyers, La Machine à Biophonie</a> · <a href="https://www.zackiscurious.com/light-and-sound.html">the cymatic bubble</a><span class="for">the artist · where this comes from</span><p>The plant that makes music, and light shaped by sound. The Quantum Dream is the next step: chance, water and light at the scale of a room.</p></li>
+</ul>
+</div>
+</div></section>
+
+<style>
+footer{text-align:center;font-size:16px;color:var(--soft);line-height:1.6}
+footer .by{color:var(--ink)}
+footer .orn path{stroke:#d23a2a}
+</style>
+<footer>
+<svg class="orn" viewBox="0 0 140 16" aria-hidden="true"><path d="M0 8H54M86 8H140" stroke="#c99a2e"/><circle cx="70" cy="8" r="6" fill="none" stroke="#b8432d" stroke-width="1.4" stroke-dasharray="30 8"/></svg>
+<div class="by">The Quantum Dream · Zack Meyers</div>
+<p>A concept for a large-scale immersive installation. The clicks on this page are simulated at the gentle pace of a real counter; in the room they come from the atoms themselves.</p>
+</footer>
+</main>
+
+<script>
+{
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const NS = 'http://www.w3.org/2000/svg';
+const $ = id => document.getElementById(id);
+const el = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); return e; };
+const wait = m => -Math.log(1 - Math.random()) * m;
+const later = (node, ms) => setTimeout(() => node.remove(), ms);
+let sd = 7; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const GOLD = '#f2c14e';
+
+/* ---------- sound ---------- */
+let ac = null, on = false, rev = null, verb = null, master = null;
+const buildGraph = ctx => {
+  master = ctx.createGain(); master.gain.value = .9;
+  const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3;
+  master.connect(comp); comp.connect(ctx.destination);
+  /* short echo, as before */
+  const d = ctx.createDelay(1), fb = ctx.createGain(), lp = ctx.createBiquadFilter();
+  d.delayTime.value = .29; fb.gain.value = .32; lp.type = 'lowpass'; lp.frequency.value = 2200;
+  d.connect(lp); lp.connect(fb); fb.connect(d); lp.connect(master); rev = d;
+  /* a long dark stone-room reverb, synthesized: about 5 seconds */
+  const sr = ctx.sampleRate, len = Math.floor(sr * 3.9), pre = Math.floor(sr * .025), ir = ctx.createBuffer(2, len, sr);
+  for (let ch = 0; ch < 2; ch++) {
+    const data = ir.getChannelData(ch); let lpv = 0;
+    for (let i = 0; i < len; i++) {
+      const k = i / len, white = Math.random() * 2 - 1, damp = .35 + .6 * k;
+      lpv += (white - lpv) * (1 - damp);
+      data[i] = i < pre ? 0 : lpv * Math.pow(1 - k, 3.2) * (1 + .15 * Math.sin(i * .0007 + ch));
+    }
+  }
+  const conv = ctx.createConvolver(); conv.buffer = ir;
+  const wet = ctx.createGain(); wet.gain.value = .55;
+  const hpv = ctx.createBiquadFilter(); hpv.type = 'highpass'; hpv.frequency.value = 160;
+  const shelf = ctx.createBiquadFilter(); shelf.type = 'lowshelf'; shelf.frequency.value = 120; shelf.gain.value = -6;
+  hpv.connect(conv); conv.connect(shelf); shelf.connect(wet); wet.connect(master); verb = hpv;
+};
+const sb = $('snd');
+sb.addEventListener('click', () => {
+  try {
+    if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); buildGraph(ac); }
+    ac.resume(); on = !on;
+    sb.setAttribute('aria-pressed', on); sb.textContent = on ? 'sound on' : 'listen, with sound';
+  } catch (e) { sb.textContent = 'sound unavailable'; }
+});
+const send = (node, dry, wetAmt) => {
+  const g1 = ac.createGain(), g2 = ac.createGain(); g1.gain.value = dry; g2.gain.value = wetAmt;
+  node.connect(g1); node.connect(g2); g1.connect(master); g2.connect(verb);
+};
+/* the Geiger click: a sharp tick that rings out into the big room */
+const tick = (v, t0 = 0) => {
+  if (!on) return;
+  const t = ac.currentTime + t0;
+  const n = ac.createBufferSource(), b = ac.createBuffer(1, 180, ac.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 2);
+  const hp = ac.createBiquadFilter(), bp = ac.createBiquadFilter(), g = ac.createGain();
+  hp.type = 'highpass'; hp.frequency.value = 1800; bp.type = 'peaking'; bp.frequency.value = 3200; bp.gain.value = 6; bp.Q.value = 1.4;
+  g.gain.value = v * .9;
+  n.buffer = b; n.connect(hp); hp.connect(bp); bp.connect(g); send(g, .8, 2.2); n.start(t);
+};
+/* each drop is a soft glass bell: a sine and its octave, filtered warm, walking a pentatonic, blooming in the big room */
+const BELLS = [62, 64, 67, 69, 71, 74, 76, 79, 81, 83, 86];
+let bellAt = 4;
+const waterDrop = (vol = 1, t0 = 0) => {
+  if (!on) return;
+  bellAt = Math.max(0, Math.min(BELLS.length - 1, bellAt + (Math.random() < .5 ? -1 : 1) * (Math.random() < .7 ? 1 : 2)));
+  const hz = 440 * Math.pow(2, (BELLS[bellAt] - 69) / 12), t = ac.currentTime + t0;
+  const g = ac.createGain(), f = ac.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 2400; f.Q.value = .2;
+  const o1 = ac.createOscillator(), o2 = ac.createOscillator(), g2 = ac.createGain();
+  o1.type = 'sine'; o1.frequency.value = hz; o2.type = 'sine'; o2.frequency.value = hz * 2; g2.gain.value = .18;
+  o1.connect(f); o2.connect(g2); g2.connect(f); f.connect(g);
+  let out = g; if (ac.createStereoPanner) { const pn = ac.createStereoPanner(); pn.pan.value = (Math.random() - .5) * .8; g.connect(pn); out = pn; }
+  send(out, .55, 1.3);
+  const lvl = .16 * vol * (.75 + Math.random() * .4);
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(lvl, t + .02); g.gain.exponentialRampToValueAtTime(.0005, t + 5.5);
+  o1.start(t); o2.start(t); o1.stop(t + 5.6); o2.stop(t + 5.6);
+  /* a faint shimmer a fifth above, breathing in late */
+  const sh = ac.createOscillator(), sg = ac.createGain(); sh.type = 'sine'; sh.frequency.value = hz * 3;
+  sg.gain.setValueAtTime(0, t); sg.gain.linearRampToValueAtTime(lvl * .07, t + .9); sg.gain.exponentialRampToValueAtTime(.0003, t + 4.5);
+  sh.connect(sg); sg.connect(verb); sh.start(t); sh.stop(t + 4.6);
+};
+const tone = (f, t0, dur, vol, slide) => {
+  if (!on) return;
+  const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + t0;
+  o.frequency.setValueAtTime(f, t);
+  if (slide) o.frequency.exponentialRampToValueAtTime(f * slide, t + dur);
+  g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + .012); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+  o.connect(g); g.connect(master); g.connect(rev);
+  o.start(t); o.stop(t + dur + .05);
+};
+const scale = [293.7, 349.2, 392, 440, 523.3, 587.3, 698.5, 784, 880, 1046.5];
+
+/* fog switch: clean by default */
+const fb = $('fogBtn');
+fb.addEventListener('click', () => { const f = document.body.classList.toggle('fog'); fb.setAttribute('aria-pressed', f); fb.textContent = f ? 'fog on' : 'add fog'; });
+/* starfields */
+const stars = (g, n, w, h) => { for (let i = 0; i < n; i++) { const c = el('circle', { cx: r() * w, cy: r() * h, r: .4 + r() * .9, fill: '#f1eadc' }); c.setAttribute('class', 'tw'); c.style.animationDelay = (-r() * 4) + 's'; g.appendChild(c); } };
+stars($('dStars'), 50, 360, 190);
+stars($('aStars'), 60, 360, 270);
+
+/* ---------- plate: the dream, orbs rising from the sleeper ---------- */
+const orbs = $('dOrbs');
+const rise = () => {
+  const x = 90 + Math.random() * 120, rr = 3 + Math.random() * 5;
+  const c = el('circle', { cx: x, cy: 196, r: rr * 3, fill: 'url(#orb)' });
+  c.setAttribute('class', 'float'); c.style.animationDuration = (7 + Math.random() * 4) + 's';
+  orbs.appendChild(c); later(c, 11500);
+};
+
+/* ---------- plate: the click ---------- */
+const atomsG = $('atoms'), shotsG = $('shots'), lg = $('lanternGlow'), cr = $('cRings');
+const atoms = Array.from({ length: 30 }, () => {
+  const x = 22 + r() * 180, y = 30 + r() * 190, g = el('g', {});
+  const o = el('ellipse', { cx: x, cy: y, rx: 7, ry: 2.6, fill: 'none', stroke: '#f1eadc', 'stroke-width': .5, opacity: .45, transform: `rotate(${r() * 180} ${x} ${y})` });
+  const c = el('circle', { cx: x, cy: y, r: 1.9, fill: '#f6efe2' });
+  c.setAttribute('class', 'tw'); c.style.animationDelay = (-r() * 4) + 's';
+  g.appendChild(o); g.appendChild(c); atomsG.appendChild(g); return { x, y, g, dead: 0 };
+});
+const pop = () => {
+  const live = atoms.filter(a => !a.dead); if (!live.length) return;
+  const a = live[Math.floor(Math.random() * live.length)];
+  a.dead = 1; a.g.style.opacity = .1; setTimeout(() => { a.dead = 0; a.g.style.opacity = ''; }, 9000);
+  const f = el('circle', { cx: a.x, cy: a.y, r: 26, fill: 'url(#bloom)', class: 'glow' }); shotsG.appendChild(f); later(f, 1000);
+  const len = Math.hypot(262 - a.x, 128 - a.y);
+  for (const [w, o, d] of [[7, .25, 26], [1.8, 1, 18]]) {
+    const l = el('line', { x1: a.x, y1: a.y, x2: 262, y2: 128, stroke: '#fff0b8', 'stroke-width': w, 'stroke-linecap': 'round', opacity: o });
+    l.style.strokeDasharray = `${d} ${len + 40}`;
+    l.animate([{ strokeDashoffset: d }, { strokeDashoffset: -len }], { duration: 380, easing: 'cubic-bezier(.4,0,1,1)', fill: 'forwards' });
+    shotsG.appendChild(l); later(l, 420);
+  }
+  setTimeout(() => {
+    lg.animate([{ opacity: .95 }, { opacity: 0 }], { duration: 1300, easing: 'cubic-bezier(.1,.7,.3,1)' });
+    for (let k = 0; k < 3; k++) {
+      const c = el('circle', { cx: 262, cy: 128, r: 130, stroke: GOLD, 'stroke-width': 1.2 - k * .3, fill: 'none', class: 'ring' });
+      c.style.animationDelay = (k * .18) + 's'; c.style.opacity = 0; cr.appendChild(c); later(c, 5200);
+    }
+    tick(.4);
+  }, 380);
+};
+
+/* ---------- plate: the pool ---------- */
+/* room one: the conversation pit, drawn once */
+const tiersG = $('tiers'), peopleG = $('people'), rakeG = $('rake');
+const T = [[176, 70, 196], [158, 60, 204], [140, 50, 212], [121, 40, 220]];
+T.forEach(([rx, ry, cy], i) => {
+  tiersG.appendChild(el('ellipse', { cx: 180, cy: cy + 12, rx, ry, fill: '#0c0a09' }));
+  tiersG.appendChild(el('ellipse', { cx: 180, cy, rx, ry, fill: i % 2 ? '#2a231d' : '#231d18', stroke: '#8a7458', 'stroke-width': .7 }));
+});
+for (let k = 1; k < 5; k++) rakeG.appendChild(el('ellipse', { cx: 180, cy: 230.5, rx: 74 + k * 5.2, ry: 16 + k * 1.3 }));
+const seats = [];
+T.forEach(([rx, ry, cy], i) => {
+  const n = 26 + i * 6;
+  for (let k = 0; k < n; k++) {
+    const a = (k + (i % 2) * .5) / n * Math.PI * 2, x = 180 + Math.cos(a) * rx * .9, y = cy + Math.sin(a) * ry * .78 - 3;
+    if (Math.abs(x - 180) < 18 && y < 200) continue;
+    seats.push({ x, y, sc: .75 + (y - 130) / 260 });
+  }
+});
+seats.sort((a, b) => a.y - b.y).forEach(({ x, y, sc }) => {
+  peopleG.appendChild(el('path', { d: `M${x - 3.6 * sc} ${y + 4 * sc}q${3.6 * sc} ${-7 * sc} ${7.2 * sc} 0z`, fill: '#0a0908', stroke: '#6a5a48', 'stroke-width': .35 }));
+  peopleG.appendChild(el('circle', { cx: x, cy: y - 3.4 * sc, r: 2.1 * sc, fill: '#0a0908', stroke: '#6a5a48', 'stroke-width': .35 }));
+});
+let tally = 1204881;
+const tallyEl = $('tally');
+
+const pools = [
+  { rip: $('ripples'), ceil: $('ceil'), drop: $('drop'), glow: $('poolGlow'), y0: 141, dy: 80, tr: [138, 154], p: [232, 68, 14], c: [30, 230, 26], sp: 14 },
+  { rip: $('ripplesC'), ceil: $('ceilC'), drop: $('dropC'), glow: $('poolGlowC'), y0: 160, dy: 74, tr: [156, 176], p: [246, 158, 33], c: [34, 230, 26], sp: 18 }
+];
+const dripOne = P => {
+  P.glow.animate([{ opacity: .9 }, { opacity: 0 }], { duration: 1100, easing: 'cubic-bezier(.1,.7,.3,1)' });
+  const g = el('g', {}); P.drop.appendChild(g); later(g, 760);
+  g.appendChild(el('line', { x1: 180, y1: P.tr[0], x2: 180, y2: P.tr[1], stroke: '#ffe7a0', 'stroke-width': 1.2, opacity: .5, 'stroke-linecap': 'round' }));
+  g.appendChild(el('path', { d: `M180 ${P.y0}c-4.5 8-4.5 13 0 14c4.5-1 4.5-6 0-14z`, fill: '#fff6dc' }));
+  g.animate([{ transform: 'translateY(0)' }, { transform: `translateY(${P.dy}px)` }], { duration: 720, easing: 'cubic-bezier(.55,0,1,.6)', fill: 'forwards' });
+  setTimeout(() => {
+    const splash = el('circle', { cx: 180, cy: P.p[0], r: P.sp, fill: 'url(#bloom)', class: 'glow' }); P.rip.appendChild(splash); later(splash, 1000);
+    for (let k = 0; k < 4; k++) {
+      const w = el('ellipse', { cx: 180, cy: P.p[0], rx: P.p[1], ry: P.p[2], fill: 'none', stroke: GOLD, 'stroke-width': 1.6 - k * .3, class: 'ring' });
+      w.style.animationDelay = (k * .32) + 's'; w.style.opacity = 0; P.rip.appendChild(w); later(w, 6000);
+      const c = el('ellipse', { cx: 180, cy: P.c[0], rx: P.c[1], ry: P.c[2], fill: 'none', stroke: '#ffe7a0', 'stroke-width': 2.2 - k * .4, class: 'ring' });
+      c.style.animationDelay = (.12 + k * .32) + 's'; c.style.opacity = 0; P.ceil.appendChild(c); later(c, 6000);
+    }
+  }, 720);
+};
+const drip = () => {
+  tick(.4); tally++; tallyEl.textContent = tally.toLocaleString('en-US');
+  waterDrop(1, .72);
+  pools.forEach(dripOne);
+};
+
+/* ---------- plate: the tree ---------- */
+const DEPTH = 9, segs = new Map(), br = $('branches'), tipsG = $('tips'), pathsG = $('paths'), spark = $('sparkDot');
+const h = p => { let v = 7; for (const ch of p) v = (v * 31 + ch.charCodeAt(0)) % 1009; return v / 1009 - .5; };
+const shade = d => { const k = d / DEPTH; return `rgb(${Math.round(22 + 120 * k)},${Math.round(14 + 90 * k)},${Math.round(12 + 40 * k)})`; };
+const grow = (x0, y0, a, len, d, p) => {
+  if (d > DEPTH) return;
+  const rad = a * Math.PI / 180, x1 = x0 + len * Math.cos(rad), y1 = y0 + len * Math.sin(rad);
+  segs.set(p, { x0, y0, x1, y1, d });
+  br.appendChild(el('line', { x1: x0, y1: y0, x2: x1, y2: y1, stroke: shade(d), 'stroke-width': Math.max(.45, (DEPTH + 1 - d) ** 1.25 * .42) }));
+  if (d === DEPTH && r() < .5) { const t = el('circle', { cx: x1, cy: y1, r: .9 + r() * 1.2, fill: GOLD }); t.setAttribute('class', 'tw'); t.style.animationDelay = (-r() * 4) + 's'; tipsG.appendChild(t); }
+  const sp = 20 + h(p) * 12;
+  grow(x1, y1, a - sp + h(p + 'a') * 9, len * .77, d + 1, p + 'L');
+  grow(x1, y1, a + sp + h(p + 'b') * 9, len * .77, d + 1, p + 'R');
+};
+grow(180, 296, -90, 54, 0, '');
+/* room two, to scale: the same tree, huge, at the far end of the room */
+const segsR = new Map(), brR = $('branchesR'), tipsR = $('tipsR'), pathsR = $('pathsR'), sparkR = $('sparkR');
+const growR = (x0, y0, a, len, d, p) => {
+  if (d > DEPTH) return;
+  const rad = a * Math.PI / 180, x1 = x0 + len * Math.cos(rad), y1 = y0 + len * Math.sin(rad);
+  segsR.set(p, { x0, y0, x1, y1, d });
+  brR.appendChild(el('line', { x1: x0, y1: y0, x2: x1, y2: y1, stroke: shade(d), 'stroke-width': Math.max(.4, (DEPTH + 1 - d) ** 1.2 * .45) }));
+  if (d === DEPTH && r() < .45) { const t = el('circle', { cx: x1, cy: y1, r: .7 + r(), fill: GOLD }); t.setAttribute('class', 'tw'); t.style.animationDelay = (-r() * 4) + 's'; tipsR.appendChild(t); }
+  const sp = 27 + h(p) * 12;
+  growR(x1, y1, a - sp + h(p + 'a') * 9, len * .8, d + 1, p + 'L');
+  growR(x1, y1, a + sp + h(p + 'b') * 9, len * .8, d + 1, p + 'R');
+};
+growR(180, 234, -90, 46, 0, '');
+/* about 150 people lying like spokes around the trunk, heads in */
+const crowdT = $('crowdT'), crowdTBack = $('crowdTBack');
+const KY = 66 / 186;
+[[52, 20], [86, 32], [120, 44], [154, 54]].forEach(([rx, n], ring) => {
+  for (let k = 0; k < n; k++) {
+    const a = (k + ring * .37) / n * Math.PI * 2, ca = Math.cos(a), sa = Math.sin(a);
+    const P = (rr, off) => [180 + ca * rr - sa * off, 236 + (sa * rr + ca * off) * KY];
+    const inner = rx - 9, outer = rx + 18, wd = 6.6;
+    const q = [P(inner, -wd), P(outer, -wd), P(outer, wd), P(inner, wd)];
+    const g = sa < -.05 ? crowdTBack : crowdT;
+    g.appendChild(el('path', { d: 'M' + q.map(v => v.map(n => n.toFixed(1)).join(' ')).join('L') + 'Z', fill: '#2c241c', stroke: '#7a6650', 'stroke-width': .4 }));
+    const [hx, hy] = P(inner + 4, 0), [bx, by] = P(inner + 14, 0);
+    g.appendChild(el('line', { x1: hx, y1: hy, x2: bx, y2: by, stroke: '#0a0908', 'stroke-width': 5.2 * (.75 + .25 * (sa + 1)), 'stroke-linecap': 'round' }));
+    g.appendChild(el('circle', { cx: hx, cy: hy, r: 2.5 * (.8 + .2 * (sa + 1)), fill: '#0a0908', stroke: '#e0b878', 'stroke-width': .45 }));
+  }
+});
+const fut = $('futons');
+for (let i = 0; i < 6; i++) {
+  const x = 22 + i * 55;
+  fut.appendChild(el('rect', { x, y: 288, width: 46, height: 9, rx: 2, fill: '#0d0b0a', stroke: '#6a4a2a', 'stroke-width': .6 }));
+  fut.appendChild(el('ellipse', { cx: x + 7, cy: 286, rx: 4, ry: 3.2, fill: '#0d0b0a', stroke: '#6a4a2a', 'stroke-width': .6 }));
+}
+let sparkRun = null, sparkRunR = null;
+const climb = () => {
+  tick(.25);
+  let p = '', pts = [], idx = 3;
+  const s0 = segs.get(''); pts.push(`M${s0.x0} ${s0.y0}L${s0.x1} ${s0.y1}`);
+  for (let i = 0; i < DEPTH; i++) {
+    const right = Math.random() < .5; p += right ? 'R' : 'L';
+    const sg = segs.get(p); pts.push(`L${sg.x1} ${sg.y1}`);
+    idx = Math.max(0, Math.min(scale.length - 1, idx + (right ? 1 : -1)));
+    tone(scale[idx], .14 + i * .13, .6, .07);
+  }
+  const halo = el('path', { d: pts.join(''), stroke: GOLD, 'stroke-width': 10, 'stroke-opacity': .18 });
+  const path = el('path', { d: pts.join(''), stroke: '#ffe7a0', 'stroke-width': 2 });
+  pathsG.appendChild(halo); pathsG.appendChild(path);
+  const len = path.getTotalLength();
+  for (const q of [halo, path]) { q.style.setProperty('--len', len); q.setAttribute('class', 'climb'); }
+  later(path, 5000); later(halo, 5000);
+  sparkRun = { path, len, t0: performance.now() };
+  const pr = [], s0r = segsR.get(''); pr.push(`M${s0r.x0} ${s0r.y0}L${s0r.x1} ${s0r.y1}`);
+  for (let i = 1; i <= DEPTH; i++) { const sg = segsR.get(p.slice(0, i)); pr.push(`L${sg.x1} ${sg.y1}`); }
+  const haloR = el('path', { d: pr.join(''), stroke: GOLD, 'stroke-width': 8, 'stroke-opacity': .2 });
+  const pathR = el('path', { d: pr.join(''), stroke: '#ffe7a0', 'stroke-width': 1.7 });
+  pathsR.appendChild(haloR); pathsR.appendChild(pathR);
+  const lenR = pathR.getTotalLength();
+  for (const q of [haloR, pathR]) { q.style.setProperty('--len', lenR); q.setAttribute('class', 'climb'); }
+  later(pathR, 5000); later(haloR, 5000);
+  sparkRunR = { path: pathR, len: lenR, t0: performance.now() };
+};
+const moveOne = (run, dot, r0) => {
+  if (!run) return null;
+  const k = (performance.now() - run.t0) / 1300;
+  if (k >= 1.6) { dot.setAttribute('opacity', 0); return null; }
+  const kk = Math.min(1, k), pt = run.path.getPointAtLength(kk * kk * run.len);
+  dot.setAttribute('cx', pt.x); dot.setAttribute('cy', pt.y);
+  dot.setAttribute('r', k < 1 ? r0 : r0 + (k - 1) * 30);
+  dot.setAttribute('opacity', k < 1 ? 1 : Math.max(0, 1 - (k - 1) / .6));
+  return run;
+};
+const moveSpark = () => { sparkRun = moveOne(sparkRun, spark, 12); sparkRunR = moveOne(sparkRunR, sparkR, 9); };
+
+/* ---------- room three, to scale ---------- */
+const crowdW = $('crowdW');
+(() => {
+  let d = '';
+  for (let x = 16; x <= 344; x += 20.5) d += `M${x} 24V184`;
+  for (let y = 24; y <= 184; y += 26.7) d += `M16 ${y}H344`;
+  $('kumiko').setAttribute('d', d);
+})();
+[[252, 24, .6], [268, 27, .7], [286, 30, .82], [306, 33, .94], [329, 36, 1.06]].forEach(([y, n, sc], i) => {
+  crowdW.appendChild(el('path', { d: `M-10 ${y + 9 * sc}Q180 ${y - 4 + 9 * sc} 370 ${y + 9 * sc}V${y + 16 * sc}Q180 ${y + 3 + 16 * sc} -10 ${y + 16 * sc}Z`, fill: '#1a100b', stroke: '#5a3a26', 'stroke-width': .5 }));
+  const wRow = 170 + i * 10, step = wRow * 2 / n;
+  for (let k = 0; k < n; k++) {
+    const x = 180 - wRow + step * (k + .5) + (i % 2 ? step * .3 : 0), dx = (x - 180) / wRow, yy = y - dx * dx * 8;
+    crowdW.appendChild(el('path', { d: `M${x - 5 * sc} ${yy + 7 * sc}q${5 * sc} ${-11 * sc} ${10 * sc} 0z`, fill: '#050403', stroke: '#e09a5a', 'stroke-width': .45 }));
+    crowdW.appendChild(el('circle', { cx: x, cy: yy - 3.2 * sc, r: 2.8 * sc, fill: '#050403', stroke: '#e09a5a', 'stroke-width': .45 }));
+  }
+});
+const sb2 = $('shadowBranch'), blooms = $('wallBlooms'), wg = $('wakeGlow');
+const shadowGrow = (x0, y0, a, len, d) => {
+  if (d > 7) return;
+  const rad = a * Math.PI / 180, x1 = x0 + len * Math.cos(rad), y1 = y0 + len * Math.sin(rad);
+  sb2.appendChild(el('line', { x1: x0, y1: y0, x2: x1, y2: y1, 'stroke-width': Math.max(.6, (8 - d) * 1.1) }));
+  const k = 18 + r() * 14;
+  shadowGrow(x1, y1, a - k, len * (.72 + r() * .1), d + 1);
+  shadowGrow(x1, y1, a + k * .8, len * (.7 + r() * .1), d + 1);
+};
+shadowGrow(372, 190, -148, 66, 0);
+const turn = () => {
+  tick(.3); waterDrop(.8, .65); padTurn();
+  wg.animate([{ opacity: .95 }, { opacity: .3 }], { duration: 1100, easing: 'cubic-bezier(.1,.7,.3,1)' });
+  const dg = el('g', {}); $('wakeDrop').appendChild(dg); later(dg, 700);
+  dg.appendChild(el('path', { d: 'M180 100c-3.5 6-3.5 10 0 11c3.5-1 3.5-5 0-11z', fill: '#fff6dc' }));
+  dg.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(98px)' }], { duration: 650, easing: 'cubic-bezier(.55,0,1,.6)', fill: 'forwards' });
+  setTimeout(() => {
+    for (let k = 0; k < 3; k++) {
+      const c = el('ellipse', { cx: 180, cy: 206, rx: 150, ry: 16, stroke: '#ffe7a0', 'stroke-width': 1.3 - k * .3, class: 'ring' });
+      c.style.animationDelay = (k * .3) + 's'; c.style.opacity = 0; $('wallPool').appendChild(c); later(c, 6000);
+    }
+    $('reflection').animate([{ transform: 'translateX(0)' }, { transform: 'translateX(2px) scaleY(.98)' }, { transform: 'translateX(-2px)' }, { transform: 'translateX(1px) scaleY(1.01)' }, { transform: 'translateX(0)' }], { duration: 1600, easing: 'ease-out' });
+  }, 650);
+  const x = 50 + Math.random() * 260, y = 60 + Math.random() * 100;
+  const glow = el('circle', { cx: x, cy: y, r: 46, fill: 'url(#bloom)', class: 'glow' }); blooms.appendChild(glow); later(glow, 1000);
+  for (let k = 0; k < 3; k++) {
+    const c = el('ellipse', { cx: x, cy: y, rx: 90, ry: 60, stroke: '#fff1c8', 'stroke-width': 1.4 - k * .3, class: 'ring' });
+    c.style.animationDelay = (k * .3) + 's'; c.style.opacity = 0; blooms.appendChild(c); later(c, 6000);
+  }
+};
+const drawBraid = () => {};
+
+
+/* room three: a few little notes on every click */
+const padTurn = () => {
+  const mel = [0, 2, 1, 3, 2, 4].map(() => scale[3 + Math.floor(Math.random() * 6)]);
+  mel.slice(0, 3 + Math.floor(Math.random() * 3)).forEach((f, i) => tone(f * 2, .7 + i * .32, .9, .05));
+};
+/* ---------- run each plate only while it is on screen ---------- */
+const jobs = [
+  { node: orbs.ownerSVGElement, fire: rise, rate: 1600 },
+  { node: $('atomArt'), fire: pop, rate: 2200 },
+  { node: $('poolArt'), fire: drip, rate: 2600 },
+  { node: $('treeArt'), fire: climb, rate: 2600 },
+  { node: $('treeRoom'), fire: climb, rate: 2600, shared: 'tree' },
+  { node: $('poolClose'), fire: drip, rate: 2600, shared: 'pool' },
+  { node: $('wakeRoom'), fire: turn, rate: 3000 }
+];
+window.__fire = () => { pop(); drip(); climb(); rise(); rise(); turn(); drawBraid(performance.now()); };
+const plateIO = new IntersectionObserver(es => es.forEach(e => { const j = jobs.find(q => q.node === e.target); if (j) j.vis = e.isIntersecting; }));
+jobs.forEach(j => { plateIO.observe(j.node); j.next = performance.now() + 400 + Math.random() * 1200; });
+const loop = now => {
+  const visTree = jobs[3].vis || jobs[4].vis, visPool = jobs[2].vis || jobs[5].vis;
+  for (const j of jobs) if (now > j.next) {
+    const ok = j.fire === climb ? visTree : j.fire === drip ? visPool : j.vis;
+    if (ok && !reduce && !document.hidden && !j.shared) j.fire();
+    j.next = now + Math.max(500, wait(j.rate));
+  }
+  moveSpark(now);
+
+  requestAnimationFrame(loop);
+};
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

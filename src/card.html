@@ -1,0 +1,62 @@
+<div class="art cardart"><svg viewBox="0 0 900 300" role="img" aria-label="The card's journey: a blank washi card with a hidden chip, tapped on a reader at the front door to tie it to your show, a wax seal pressed onto it at the bar, the sealed card, and a phone touching it at home to play the piece">
+<defs>
+<pattern id="washi" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#efe6d2"/><path d="M0 4.5 Q2 3 4.5 4.6 T9 4.4" stroke="#d9ccb0" stroke-width=".6" fill="none" opacity=".6"/><path d="M3 0 L3.6 9" stroke="#e2d6bd" stroke-width=".4" opacity=".7"/></pattern>
+<radialGradient id="glo"><stop offset="0" stop-color="#f2c14e" stop-opacity=".8"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<g id="blank"><rect x="-36" y="-52" width="72" height="104" rx="5" fill="url(#washi)"/><text y="-34" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="13" fill="#6b5b45">夢</text><text y="-20" text-anchor="middle" font-family="Zen Kaku Gothic New,sans-serif" font-size="5.5" letter-spacing="1.2" fill="#8a7a62">THE QUANTUM DREAM</text></g>
+<g id="chip"><rect x="-9" y="10" width="18" height="18" rx="2" fill="none" stroke="#c9a24a" stroke-width="1" stroke-dasharray="2 2"/><rect x="-4" y="15" width="8" height="8" rx="1" fill="#c9a24a"/></g>
+<g id="arcs" fill="none" stroke="#f2c14e" stroke-linecap="round"><path class="a1" d="M-14 -8 A18 18 0 0 1 14 -8"/><path class="a2" d="M-22 -16 A30 30 0 0 1 22 -16"/><path class="a3" d="M-30 -24 A42 42 0 0 1 30 -24"/></g>
+</defs>
+<style>
+.cardart svg{display:block;width:100%;height:auto}
+.cardart .lab{font:500 10.5px 'Zen Kaku Gothic New',sans-serif;letter-spacing:.18em;fill:rgba(241,234,220,.75);text-anchor:middle}
+.cardart .n{font:600 12px 'Zen Kaku Gothic New',sans-serif;fill:#0a0908;text-anchor:middle}
+.cardart #arcs path{opacity:0;animation:arc 2.4s infinite}
+.cardart #arcs .a2{animation-delay:.25s}.cardart #arcs .a3{animation-delay:.5s}
+@keyframes arc{0%,60%,100%{opacity:0}15%{opacity:.9}}
+.cardart .press{animation:press 4s ease-in-out infinite}.cardart .seal{opacity:0;animation:seal 4s ease-in-out infinite}
+@keyframes press{0%,15%{transform:translateY(-20px)}35%,45%{transform:translateY(0)}65%,100%{transform:translateY(-30px);opacity:.0}}@keyframes seal{0%,38%{opacity:0}44%,100%{opacity:1}}
+.cardart .ink{stroke-dasharray:120;stroke-dashoffset:120;animation:ink 5s ease-in-out infinite}
+@keyframes ink{0%,20%{stroke-dashoffset:120}55%,100%{stroke-dashoffset:0}}
+.cardart .glow{animation:breath 3s ease-in-out infinite}
+@keyframes breath{50%{opacity:.35}}
+</style>
+<rect width="900" height="300" fill="#050403"/>
+<!-- connecting dots -->
+<g fill="#d23a2a" opacity=".8"><circle cx="180" cy="140" r="2.5"/><circle cx="360" cy="140" r="2.5"/><circle cx="540" cy="140" r="2.5"/><circle cx="720" cy="140" r="2.5"/></g>
+
+<!-- 1 blank card, chip inside -->
+<g transform="translate(90 140)"><circle r="60" fill="url(#glo)" opacity=".18"/><use href="#blank"/><use href="#chip"/><circle cy="19" r="14" fill="url(#glo)" class="glow"/></g>
+<g transform="translate(90 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">1</text><text class="lab" y="26">BLANK, CHIP INSIDE</text></g>
+
+<!-- 2 tap at the door into the dawn -->
+<g transform="translate(270 150)">
+<rect x="-40" y="34" width="80" height="44" rx="8" fill="#15110e" stroke="rgba(241,234,220,.25)"/><circle cy="56" r="5" fill="#d23a2a"/>
+<g transform="translate(0 2) rotate(-12)"><use href="#blank"/><use href="#chip"/></g>
+<g transform="translate(0 38)"><use href="#arcs"/></g>
+</g>
+<g transform="translate(270 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">2</text><text class="lab" y="26">TIED TO YOUR SHOW</text></g>
+
+<!-- 3 the wax seal -->
+<g transform="translate(450 150)">
+<g transform="translate(0 6)"><use href="#blank"/><use href="#chip"/></g>
+<g class="press"><rect x="-9" y="-92" width="18" height="44" rx="6" fill="#3a2a1c"/><rect x="-15" y="-50" width="30" height="10" rx="3" fill="#2a1c12"/></g>
+<g class="seal"><circle cx="0" cy="-12" r="15" fill="#a3261c"/><circle cx="0" cy="-12" r="11" fill="none" stroke="#7a1a12" stroke-width="1.4"/><text x="0" y="-7.5" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="12" fill="#5e140e">夢</text></g>
+</g>
+<g transform="translate(450 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">3</text><text class="lab" y="26">A WAX SEAL AT THE BAR</text></g>
+
+<!-- 4 the sealed card -->
+<g transform="translate(630 136)"><circle r="64" fill="url(#glo)" opacity=".16"/><use href="#blank"/><use href="#chip"/>
+<circle cx="0" cy="-4" r="15" fill="#a3261c"/><circle cx="0" cy="-4" r="11" fill="none" stroke="#7a1a12" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="12" fill="#5e140e">夢</text>
+<circle cy="19" r="14" fill="url(#glo)" class="glow"/>
+</g>
+<g transform="translate(630 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">4</text><text class="lab" y="26">YOUR CARD, SEALED</text></g>
+
+<!-- 5 phone at home -->
+<g transform="translate(810 146)">
+<g transform="translate(-14 8) rotate(-8)"><use href="#blank"/></g>
+<g transform="translate(22 -28) rotate(18)"><rect x="-24" y="-46" width="48" height="92" rx="9" fill="#15110e" stroke="rgba(241,234,220,.4)"/><rect x="-19" y="-38" width="38" height="74" rx="3" fill="#0d0b0a"/>
+<polygon points="-5,-8 7,0 -5,8" fill="#f2c14e"/><path d="M-14 22 L-10 18 L-6 26 L-2 14 L2 28 L6 18 L10 24 L14 20" fill="none" stroke="#f2c14e" stroke-width="1"/></g>
+<g transform="translate(0 -4) rotate(18)"><use href="#arcs"/></g>
+</g>
+<g transform="translate(810 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">5</text><text class="lab" y="26">TAP AT HOME, IT PLAYS</text></g>
+</svg></div>

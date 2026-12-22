@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0908">
+<title>The Quantum Dream · ideas in progress</title>
+<meta name="claude:search" content="An illustrated brief for an immersive installation about one night's sleep, set as a sequence of framed plates on washi-toned paper. Each plate has a dark night panel with moving gold linework: atoms and a lantern, a drop and rings of light, a fractal tree, a dawn score. Reads like a hand-printed booklet, with optional sound.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<style>
+:root{--paper:#0a0908;--ink:#f1eadc;--soft:#a89e8d;--night:#000;--line:#f1eadc;--gold:#f2c14e;--gold2:#c99a2e;--shu:#d23a2a;--head:"Shippori Mincho B1","Zen Old Mincho",serif;--glow:0 0 14px rgba(242,193,78,.28),0 0 2px rgba(255,240,200,.35);--body:"Zen Old Mincho","Hiragino Mincho ProN",serif;--caps:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;--jp:"Shippori Mincho","Hiragino Mincho ProN",serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font:400 17.5px/1.85 var(--body);text-shadow:var(--glow);background:var(--paper) radial-gradient(ellipse at 50% 0,rgba(210,58,42,.16),rgba(210,58,42,0) 60%) no-repeat}
+main{max-width:660px;margin:0 auto;padding:36px 16px 56px}
+p{margin:0 0 14px}
+svg{display:block;width:100%;height:auto}
+.jp{font-family:var(--jp)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ref{margin:0 0 1.4em}.ref img{width:100%;display:block;border-radius:3px;box-shadow:0 0 40px rgba(242,193,78,.15)}.ref figcaption{font-family:"Zen Kaku Gothic New",sans-serif;font-size:.78rem;letter-spacing:.04em;opacity:.75;margin-top:.6em}
+.bubble video,.bubble img{width:min(100%,340px);display:block;margin:0 auto;border-radius:3px;box-shadow:0 0 40px rgba(242,193,78,.15)}.bubble figcaption{text-align:center}
+.insp li.withimg .still{width:100%;max-height:70vh;object-fit:cover;object-position:50% 30%;display:block;border-radius:3px;margin:0 0 .8em;box-shadow:0 0 40px rgba(242,193,78,.18)}
+.trio{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px;margin:.8em 0 .4em}.trio img{width:100%;height:min(46vh,340px);object-fit:cover;border-radius:3px;box-shadow:0 0 30px rgba(242,193,78,.15)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:.8em 0 .4em}.duo img{width:100%;height:min(40vh,300px);object-fit:cover;border-radius:3px;box-shadow:0 0 30px rgba(242,193,78,.15)}
+.mirrorArt{cursor:pointer}.mirrorArt svg{transition:none}
+</style>
+</head>
+<body><main>
+
+<style>
+header{text-align:center;padding:34px 18px 26px;background:var(--shu);color:#0a0908;margin:0 -16px 34px;position:relative}
+header::after{content:"";position:absolute;inset:8px;border:1px solid rgba(10,9,8,.55);pointer-events:none}
+.kicker{font-family:var(--caps);letter-spacing:.32em;font-size:13px;color:#1a0f0c;text-shadow:none}
+.mark{font-family:"Zen Old Mincho",serif;font-weight:900;text-shadow:0 0 30px rgba(255,240,210,.45);font-size:clamp(110px,26vw,170px);line-height:1;color:#f6efe2;margin:16px 0 4px}
+h1{margin:6px 0;font-family:var(--head);font-weight:800;text-shadow:none;font-size:clamp(30px,6.5vw,44px);letter-spacing:.14em;line-height:1.1;text-transform:uppercase;color:#0a0908}
+.sub{font-family:var(--caps);font-size:14px;letter-spacing:.22em;color:#1a0f0c;text-shadow:none}
+.by{font-family:var(--caps);letter-spacing:.24em;font-size:12px;margin-top:12px;text-shadow:none}
+header .orn path{stroke:#0a0908}header .orn circle{stroke:#f6efe2}
+.orn{width:140px;margin:20px auto}
+.lede{font-size:19px;line-height:1.9;text-align:center;margin:0 4px 34px}
+.snd{display:block;margin:0 auto 38px;font:500 13px var(--caps);letter-spacing:.28em;text-shadow:var(--glow);color:var(--gold);background:none;border:1px solid var(--gold);border-radius:0;padding:0 22px;min-height:44px;cursor:pointer}
+.snd[aria-pressed=true]{background:var(--gold);color:#0a0908}
+#snd[aria-pressed=false]{animation:callglow 2.4s ease-in-out infinite}@keyframes callglow{0%,100%{box-shadow:0 0 6px rgba(242,193,78,.25);color:var(--gold)}50%{box-shadow:0 0 22px rgba(242,193,78,.75),inset 0 0 10px rgba(242,193,78,.25);color:#fff4d6}}
+.snd:focus-visible{outline:2px solid var(--shu);outline-offset:3px}
+</style><style>
+.plate{border:2px solid var(--shu);padding:3px;margin:0 0 44px;background:#0d0b0a}
+.frame{border:1px solid rgba(210,58,42,.7)}
+.num{display:flex;justify-content:center;padding:12px 0;border-bottom:1px solid rgba(210,58,42,.7)}
+.num span{display:grid;place-items:center;width:42px;height:42px;background:var(--shu);color:#f6efe2;font:900 24px "Zen Old Mincho",serif;border-radius:3px;text-shadow:none;box-shadow:0 0 18px rgba(210,58,42,.45)}
+.art{background:var(--night);position:relative}
+.art+.art{border-top:1px solid rgba(210,58,42,.7)}
+.room{position:absolute;top:12px;left:12px;z-index:2;background:var(--shu);color:#f6efe2;font:500 10.5px/1 var(--caps);letter-spacing:.24em;padding:7px 10px 6px;text-shadow:none;box-shadow:0 0 14px rgba(210,58,42,.5)}
+
+h2{margin:0;text-align:center;font-family:var(--head);font-weight:800;font-size:27px;text-shadow:0 0 18px rgba(242,193,78,.4),0 0 3px rgba(255,240,200,.5);line-height:1.15;letter-spacing:.2em;text-transform:uppercase;padding:18px 10px 6px;border-top:1px solid rgba(210,58,42,.7)}
+.fr{text-align:center;font-family:var(--caps);letter-spacing:.2em;color:var(--soft);font-size:12.5px;padding-bottom:14px;text-shadow:none}
+.text{padding:4px 26px 24px;font-size:17.5px;line-height:1.85;color:#e9e1d2}
+.text h3{font-family:var(--caps);font-weight:500;letter-spacing:.3em;font-size:12.5px;margin:24px 0 8px;text-align:center;color:var(--ink)}
+.text h3::before,.text h3::after{content:" \25CB ";color:var(--shu);font-size:11px;vertical-align:3px}
+em.t{font-style:normal;color:var(--gold);text-shadow:0 0 12px rgba(242,193,78,.55)}
+.q{font-family:var(--head);font-weight:600;text-align:center;font-size:23px;color:var(--gold);text-shadow:0 0 20px rgba(242,193,78,.5);margin:10px 0 20px;line-height:1.35;color:var(--ink)}
+.cap{font-family:"Zen Kaku Gothic New",sans-serif;font-size:10px;letter-spacing:.3em;fill:#f1eadc;opacity:.7}
+.lbl{font-family:"Zen Old Mincho",serif;font-size:13px;fill:#f1eadc}
+.tw{animation:tw 4s ease-in-out infinite}.t2{animation-delay:1.3s}.t3{animation-delay:2.6s}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.drift{animation:drift 14s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.d2{animation-duration:19s;animation-delay:-6s}.d3{animation-duration:23s;animation-delay:-11s}
+@keyframes drift{from{transform:translate(-14px,4px) scale(.94)}to{transform:translate(14px,-6px) scale(1.06)}}
+.breathe{animation:breathe 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.06)}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 4.6s cubic-bezier(.2,.6,.3,1) forwards}
+@keyframes ring{from{transform:scale(.05);opacity:.95}to{transform:scale(1);opacity:0}}
+.fall{animation:fall .7s cubic-bezier(.5,0,1,1) forwards}
+@keyframes fall{from{transform:translateY(0);opacity:1}to{transform:translateY(var(--dy));opacity:1}}
+.glow{animation:glow .9s ease-out forwards}
+@keyframes glow{from{opacity:1}to{opacity:0}}
+.climb{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:climb 1.3s ease-in forwards, fadeout 3.4s 1.4s ease-in forwards}
+@keyframes climb{to{stroke-dashoffset:0}}
+@keyframes fadeout{to{opacity:0}}
+.rise{animation:rise 26s ease-in-out infinite alternate}
+@keyframes rise{from{transform:translateY(40px)}to{transform:translateY(-6px)}}
+.flow{stroke-dasharray:2 9;animation:flow 2.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-44}}
+.fogLayer{display:none}body.fog .fogLayer{display:inline}.fogd{animation:fogd 28s ease-in-out infinite alternate}@keyframes fogd{from{transform:translateX(-34px)}to{transform:translateX(34px)}}
+.toggles{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 38px}.toggles .snd{margin:0}
+.sway{transform-origin:360px 184px;animation:sway 11s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.4deg)}}
+.pulse{animation:pulse 5s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+.float{animation:float 9s ease-in forwards}@keyframes float{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-150px);opacity:0}}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:17px}
+td{padding:8px 4px;border-bottom:1px solid rgba(241,234,220,.16);vertical-align:top}
+td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white-space:nowrap;padding-right:14px;color:var(--gold)}
+@media(max-width:520px){main{padding:22px 10px 44px}.text{padding:4px 15px 18px;font-size:18px}h2{font-size:23px}.lede{font-size:19px}}
+</style>
+<header>
+<div class="kicker">ideas in progress · not yet in the brief</div>
+<div class="mark" lang="ja">案</div>
+<h1>The Quantum Dream</h1>
+<div class="sub">notes after the first dinner</div>
+<div class="by">Zack Meyers · December 2026</div>
+</header>
+<p class="lede">The brief stays as it is. This is the working sheet for what comes next: how people actually move through the night, what they take home, and where it lives. Everything here is open.</p>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>流</span></div>
+<h2>The Flow</h2>
+<div class="fr">a timed ticket · one fixed moment</div>
+<div class="text">
+<p>The first note from dinner: not rigid, not everyone in one room at one time. More like a museum. You buy a ticket for a window of time and move through at your own pace. That also sells more tickets in a night than fixed shows of 150.</p>
+<p>The rule that makes it work: any room that locks people in caps the night at its size times how often it turns over. So keep the locked part as short as possible, and the open parts long.</p>
+<table>
+<tr><td>room one</td><td><b>Open.</b> Drift in any time in your window and sit by the pool as long as you like. The counter never stops, so there is no start to miss.</td></tr>
+<tr><td>room two</td><td><b>Open, one in, one out.</b> The tree never stops either, so it needs no group start. An usher at the door sends you to any free futon. Stay as long as you like, then drift on.</td></tr>
+<tr><td>room three</td><td><b>The one fixed moment.</b> The waking runs on a loop, about every fifteen minutes, for whoever is there: dawn rises, everyone speaks the line, five minutes of music made from that stretch of the night, then out to the bar. Less a show with a start time, more a train that leaves every quarter hour.</td></tr>
+<tr><td>room four</td><td><b>Open.</b> The morning. A bar, tea, somewhere to sit and talk about what just happened, and the shop. This is where people linger, and where the venue earns.</td></tr>
+</table>
+<p>The ceiling on the night becomes how long people linger, and lingering happens in room one and the bar, where it costs nothing or makes money.</p>
+<h3>Still to work out</h3>
+<p>How big each room needs to be. How long people stay under the tree on average, which sets how many futons are needed. Whether room four is its own room or opens straight off the dawn.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>灯</span></div>
+<h2>The Futons</h2>
+<div class="fr">one sensor, two jobs</div>
+<div class="text">
+<p>The tree room holds 150 people lying down. Nobody wants ushers walking around in the dark, so the room shows its own empty places.</p>
+<h3>The ember</h3>
+<p>Each futon has a small soft-gold light at its head. Lie down and it goes out. Get up and it glows again. From the door, the free places look like little lanterns waiting for someone, and the usher just points.</p>
+<h3>The pressure pad</h3>
+<p>A pressure pad under each futon (or a simple button) does double duty. It tells the room which futons are taken, and it feels how still the person lying on it is. One cheap part runs both the seating and the tree.</p>
+<h3>Stillness, with people coming and going</h3>
+<p>The tree answers the stillness of the whole room, not of any one person: the quiet from the microphones plus the stillness from all the pads, averaged together. A few people getting up or lying down stays below a threshold and does not disturb it, so the tree keeps dreaming while the room slowly refills. Zack will work out that math.</p>
+<h3>The wake-up</h3>
+<p>The tree never ends, so the futon tells you when your dream is over. After about twenty minutes, a soft vibration under your back and your little light slowly glowing back on, like dawn arriving early just for you. Then you drift through to the next waking in room three. Anyone can get up earlier whenever they like; the futon simply lights up for the next person. It is a nudge, never a kick out.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>言</span></div>
+<h2>The Line</h2>
+<div class="fr">what the whole room says together · working version</div>
+<div class="text">
+<p class="q">I am lucid in this dream.</p>
+<p>A lucid dream is one where you know you are dreaming while you are still inside it. That is the mirror idea said out loud: everyone sees themselves in the dream, and then says so, together. Each group's voices become part of the choir for every group after them.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>記</span></div>
+<h2>The Keepsake</h2>
+<div class="fr">a souvenir that is part of the art</div>
+<div class="text">
+<p>Every night's piece of music happens once and never again. So the thing to take home is your night itself.</p>
+<h3>The card</h3>
+<p>A ticket stub on washi paper, printed as you walk into room four: that night's click count and the shape of your piece drawn as a small waveform. Tap a phone to it, and a chip inside plays your night's recording, forever. Cheap, instant, and it works for 150 people at once.</p>
+<h3>The record</h3>
+<p>Zack's friend owns a vinyl pressing plant. Pressing pays off in runs, not one-offs, so: pre-orders sold at the bar for your night's piece, pressed and shipped a few weeks later. At the end of the run, an album of the best nights. The plant becomes part of the story.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>場</span></div>
+<h2>The Space</h2>
+<div class="fr">probably a soundstage</div>
+<div class="text">
+<p>Zack thinks this needs a soundstage. It fits: tall ceilings for the mirror over the tree, full blackout, sound isolation so the clicks and whispers carry, and an empty floor that can be built into four rooms.</p>
+<p>One thing to check on every visit: stage floors are usually solid concrete that can't be dug into, so the sunken pool would be built up as a raised deck with the steps going down inside it. That makes ceiling height matter even more, for the deck, the tree and the mirror above it.</p>
+<p>Next: Zack goes to look at stages. The floor plan for the flow comes from what is actually available.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>人</span></div>
+<h2>The Producer</h2>
+<div class="fr">someone with us from the beginning</div>
+<div class="text">
+<p>Zack does the creative. A producer runs the people, the budget and the build, from day one.</p>
+<p>First lead: whoever ran The Light We Leave Behind. No producer is named in what we found, and it was described as self-funded by Emmit Fenn himself, so he likely produced it with a small crew. He has said they are working on bringing it to more cities, so that team may still be together. Reach out to Fenn directly and ask who ran it day to day.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>次</span></div>
+<h2>Next Steps</h2>
+<div class="fr">in order</div>
+<div class="text">
+<table>
+<tr><td>one</td><td>Keep refining the experience itself.</td></tr>
+<tr><td>two</td><td>Find the real logistical flow: room sizes, group timing, where people wait and linger.</td></tr>
+<tr><td>three</td><td>Look at soundstages.</td></tr>
+<tr><td>four</td><td>Find a producer, starting with Emmit Fenn.</td></tr>
+<tr><td>five</td><td>Start pricing it out.</td></tr>
+<tr><td>six</td><td>Build the pitch deck.</td></tr>
+</table>
+</div>
+</div></section>
+</main></body></html>
