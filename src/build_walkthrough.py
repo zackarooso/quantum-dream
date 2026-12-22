@@ -82,7 +82,7 @@ body='<body><main>'+hdr_css+plate_css+extra_css+'''
 </div>
 <div class="ctrl"><button id="bPlay" aria-pressed="true">playing</button><button id="bFast" aria-pressed="false">faster</button><button id="bReset">start the night again</button></div>
 <div class="text">
-<p>Gold dots are guests. The pool room fills over an hour, then everyone goes in to the tree together. After the dream they walk straight into room 3A, the shadow of the dawn room, wake together, and go through the curtain into room 3B, the New Awakening Bar. Watch the line of glass: each click sends a pulse from the pool lantern, over the tree, to the dawn lantern.</p>
+<p>Gold dots are guests. The pool room fills over an hour, then everyone goes in to the tree together. After the dream they walk straight into room 3A, the shadow of the dawn room, wake together, and go through the curtain into room 3B, the New Awakening Bar. The red is the Geiger counter: each click sends a red pulse along the line of glass, from the pool lantern, over the tree, to the dawn lantern.</p>
 </div>
 </div></section>
 

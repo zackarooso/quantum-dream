@@ -132,7 +132,7 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 </div>
 <div class="ctrl"><button id="bPlay" aria-pressed="true">playing</button><button id="bFast" aria-pressed="false">faster</button><button id="bReset">start the night again</button></div>
 <div class="text">
-<p>Gold dots are guests. The pool room fills over an hour, then everyone goes in to the tree together. After the dream they walk straight into room 3A, the shadow of the dawn room, wake together, and go through the curtain into room 3B, the New Awakening Bar. Watch the line of glass: each click sends a pulse from the pool lantern, over the tree, to the dawn lantern.</p>
+<p>Gold dots are guests. The pool room fills over an hour, then everyone goes in to the tree together. After the dream they walk straight into room 3A, the shadow of the dawn room, wake together, and go through the curtain into room 3B, the New Awakening Bar. The red is the Geiger counter: each click sends a red pulse along the line of glass, from the pool lantern, over the tree, to the dawn lantern.</p>
 </div>
 </div></section>
 
@@ -456,7 +456,7 @@ function draw() {
   /* pool: one sunken step, water, low couches at the edges */
   cx.strokeStyle = 'rgba(241,234,220,.14)'; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 52, 98, 0, 0, Math.PI * 2); cx.stroke();
   cx.fillStyle = '#0b1416'; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 40, 78, 0, 0, Math.PI * 2); cx.fill();
-  const rp = (t * 2) % 1; cx.strokeStyle = `rgba(242,193,78,${.5 * (1 - rp)})`; cx.beginPath(); cx.ellipse(poolC.x, poolC.y + 20, 6 + rp * 30, (6 + rp * 30) * 1.8, 0, 0, Math.PI * 2); cx.stroke();
+  const rp = (t * 2) % 1; cx.strokeStyle = `rgba(255,74,51,${.6 * (1 - rp)})`; cx.beginPath(); cx.ellipse(poolC.x, poolC.y + 20, 6 + rp * 30, (6 + rp * 30) * 1.8, 0, 0, Math.PI * 2); cx.stroke();
   cx.fillStyle = 'rgba(160,110,60,.4)'; COUCH.forEach(c => { cx.beginPath(); cx.roundRect(c[0], c[1], c[2], c[3], 4); cx.fill(); });
   /* tree */
   cx.strokeStyle = 'rgba(160,110,60,.55)'; cx.lineWidth = 2;
@@ -474,10 +474,12 @@ function draw() {
   cx.fillText('3A · WAKING', d.x + d.w - 10, 262); cx.textAlign = 'center'; cx.fillStyle = 'rgba(210,58,42,.95)'; cx.fillText('CURTAIN', d.x + d.w / 2, 290); cx.textAlign = 'right'; cx.fillStyle = 'rgba(241,234,220,.45)'; cx.fillText('3B · NEW AWAKENING BAR', d.x + d.w - 10, 304);
   cx.fillStyle = 'rgba(160,110,60,.45)'; cx.fillRect(d.x + 14, d.y + 418, d.w - 28, 12);
   /* the glass line and its pulses */
-  cx.strokeStyle = 'rgba(242,193,78,.16)'; cx.lineWidth = 1.5; cx.beginPath(); LINE.forEach((p, i) => i ? cx.lineTo(p.x, p.y) : cx.moveTo(p.x, p.y)); cx.stroke(); cx.lineWidth = 1;
-  pulses.forEach(p => { const q = along(p * lineLen); cx.fillStyle = 'rgba(255,220,140,1)'; cx.shadowColor = 'rgba(242,193,78,1)'; cx.shadowBlur = 12; cx.beginPath(); cx.arc(q.x, q.y, 3, 0, Math.PI * 2); cx.fill(); cx.shadowBlur = 0; });
+  cx.strokeStyle = 'rgba(255,74,51,.38)'; cx.lineWidth = 1.5; cx.beginPath(); LINE.forEach((p, i) => i ? cx.lineTo(p.x, p.y) : cx.moveTo(p.x, p.y)); cx.stroke(); cx.lineWidth = 1;
+  pulses.forEach(p => { /* a red streak with a tail, so it never reads as a guest */
+    for (let k = 9; k >= 0; k--) { const q = along(Math.max(0, p * lineLen - k * 6)); cx.fillStyle = `rgba(255,74,51,${1 - k * .1})`; if (!k) { cx.shadowColor = 'rgba(255,74,51,1)'; cx.shadowBlur = 16; } cx.beginPath(); cx.arc(q.x, q.y, k ? 3.2 - k * .22 : 4.6, 0, Math.PI * 2); cx.fill(); cx.shadowBlur = 0; }
+  });
   [[lanternA, flashA], [lanternB, flashB]].forEach(([l, f]) => {
-    cx.fillStyle = `rgba(242,193,78,${.45 + f * .55})`; cx.shadowColor = 'rgba(242,193,78,1)'; cx.shadowBlur = 6 + f * 22;
+    cx.fillStyle = `rgba(255,74,51,${.6 + f * .4})`; cx.shadowColor = 'rgba(255,74,51,1)'; cx.shadowBlur = 6 + f * 22;
     cx.beginPath(); cx.roundRect(l.x - 6, l.y - 9, 12, 18, 4); cx.fill(); cx.shadowBlur = 0;
   });
   for (const g of G) {

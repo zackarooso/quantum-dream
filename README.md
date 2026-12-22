@@ -54,7 +54,7 @@ The tree room is a **fixed show**, once an hour. Working plan: three shows, at 6
 
 ## Next steps
 
-1. Visit East End Studios, Mission Campus, in the Arts District (where The Light We Leave Behind ran). Their main line answers as the Glendale campus; ask for Mission.
+1. Tour of East End Studios (The Light We Leave Behind ran at their Mission Campus, Arts District) booked for 23 December 2026, 10:30 am. Zack told them the earliest dates would be the end of 2027 or early 2028.
 2. Find a producer. First lead: ask Emmit Fenn who ran The Light We Leave Behind day to day.
 3. Artist studio, about 1,000 to 1,500 sq ft, for a working miniature: small pool, Geiger lantern, smaller tree, a few futons, all the sound.
 4. Price it, then build the pitch deck, in the same look as these pages. Money is meant to be raised in milestones: prototype, soundstage build, opening night.
@@ -86,6 +86,7 @@ python3 src/make_drawings.py
 python3 src/build_walkthrough.py
 ```
 
+- On the moving plan, gold dots are people and red is the Geiger counter.
 - `tools/simulate_night.py` runs 20 nights and prints the busiest moment in each room. `tools/brief_pdf.py` makes the PDF. It needs the fonts first: `mkdir -p /tmp/fonts && cd /tmp/fonts && npm i @fontsource/shippori-mincho-b1 @fontsource/zen-kaku-gothic-new @fontsource/zen-old-mincho`.
 - This repo is public, so nothing private about people or money goes in it.
 - Push to `main` and the site updates itself in a minute or two.
