@@ -86,6 +86,7 @@ python3 src/make_drawings.py
 python3 src/build_walkthrough.py
 ```
 
-- `tools/simulate_night.py` runs 20 nights and prints the busiest moment in each room. `tools/brief_pdf.py` makes the PDF.
+- `tools/simulate_night.py` runs 20 nights and prints the busiest moment in each room. `tools/brief_pdf.py` makes the PDF. It needs the fonts first: `mkdir -p /tmp/fonts && cd /tmp/fonts && npm i @fontsource/shippori-mincho-b1 @fontsource/zen-kaku-gothic-new @fontsource/zen-old-mincho`.
+- This repo is public, so nothing private about people or money goes in it.
 - Push to `main` and the site updates itself in a minute or two.
 - `archive/` holds every earlier version of the pages, the ideas sheet from after the first dinner, and a sound sample.
