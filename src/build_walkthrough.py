@@ -24,15 +24,7 @@ extra_css='''<style>
 .open{border-left:2px solid var(--shu);padding-left:12px;margin:10px 0}
 @media(max-width:560px){.stop{grid-template-columns:1fr}.stop>div+div{border-left:0;border-top:1px solid rgba(210,58,42,.35)}.hud{grid-template-columns:repeat(2,1fr)}}
 </style>'''
-# the room drawings, the sound and the animation code are read from the brief (index.html), so the two pages always match
-def art(svg_id):
-    k=s.index('id="'+svg_id+'"'); a=max(s.rfind('<div class="art">',0,k),s.rfind('<div class="art mirrorArt"',0,k)); e=s.index('</svg>',k)
-    t=s[a:s.index('</div>',e)+6]
-    for o,n in (('ROOM ONE','ROOM 1'),('ROOM TWO','ROOM 2'),('ROOM THREE','ROOM 3A')): t=t.replace(o,n)
-    return t
-k=s.index('id="atomArt"'); SHARED='<svg width="0" height="0" style="position:absolute" aria-hidden="true">'+s[s.index('<defs>',k):s.index('</defs>',k)+7]+'</svg>'
-ROOM_JS=re.findall(r'(?s)<script>(.*?)</script>',s)[-1]
-k=s.index('<div class="toggles">'); TOGGLES=s[k:s.index('</div>',k)+6]
+FUTON_ART='''<div class="art fut"><canvas id="futon" width="900" height="340" aria-label="Animation: a free futon glows gold, the usher points a guest to it, they lie down and the light goes out, after about twenty minutes a soft vibration and the light glows back, they get up and walk to the hall"></canvas><div class="fcap"><span id="fNum">1</span><span id="fTxt"></span></div></div>'''
 def stop(num,kanji,title,when,feel,behind,openq='',art=''):
     oq=f'<div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> {openq}</p></div>' if openq else ''
     return f'''<section class="plate"><div class="frame">
@@ -49,13 +41,13 @@ stop(1,'券','The Ticket','before you arrive · the front door',
 stop(2,'池','The Pool','room 1 · the pool room · up to an hour before your show',
  '<p>At the tea counter there is warm sleepy-time tea and water, both free. Nothing is for sale in this room. You wander around the pool, sunk a step or two into the floor. Above it hangs the Geiger counter lantern, glowing with every click.</p><p>Each click releases a single drop of water from above. It falls into the pool, and where it lands, rings of light spread across the surface. There are a few low couches around the edge if you want to sit. Then the hour comes, and the doors to the tree room open.</p>',
  '<p>The pool room is a lounge, not a theatre. Most people are on their feet, wandering, so it can hold a whole show without a seat for everyone. The next show\'s guests start to arrive as this one goes in.</p><p>The free tea and water are a welcome: guests have already paid for a ticket, and the first thing that happens should feel like a gift. Nothing is sold in the pool room, no snacks and no alcohol. Everything that costs money comes at the end, in the bar and the shop, where people want to stay and talk about it. Cups stay in the pool room, so nothing gets spilled on the futons.</p>',
- 'How deep is the pool sunk? That gets settled with the floor plan of a real space.',art=art('poolClose')+art('poolArt')),
+ 'How deep is the pool sunk? That gets settled with the floor plan of a real space.'),
 stop(3,'樹','The Tree','room 2 · the tree room · a fixed show, thirty minutes',
  '<p>Everyone goes in together. Ushers lead you to a futon, one of hundreds laid out in rings around a great tree. You put your phone away and lie down. When the last person is settled, the guide tells you the secret of the room: the tree listens; the stiller you all get, the deeper it dreams.</p><p>Above you, the mirror ceiling shows you lying among the branches, and everyone else too: every sleeper, the whole tree, the room. You see how small you are in the whole of it. A thin line of glass runs overhead, and with every click a pulse of gold passes silently through it, on its way to the dawn.</p><p>After thirty minutes the light under the tree slowly warms, and the whole room gets up together.</p>',
- '<p>One hour for each show: about fifteen minutes to bring everyone in, thirty minutes of dreaming, then about ten to walk out and a few to straighten the room for the next show.</p><p>The futons are just futons, with nothing to power, wire or repair. Because everyone lies down at the same time, the tree can listen to the whole room at once, through microphones and motion sensors around the edges, and the audience hears itself settle.</p><p>The glass line carries the heartbeat: one Geiger tube drives both lanterns, in the pool room and at the dawn wall, so one universe decides for the whole building. In the tree room it is light only, no sound.</p>',art=art('treeArt')+art('treeRoom')),
+ '<p>One hour for each show: about fifteen minutes to bring everyone in, thirty minutes of dreaming, then about ten to walk out and a few to straighten the room for the next show.</p><p>The futons are just futons, with nothing to power, wire or repair. Because everyone lies down at the same time, the tree can listen to the whole room at once, through microphones and motion sensors around the edges, and the audience hears itself settle.</p><p>The glass line carries the heartbeat: one Geiger tube drives both lanterns, in the pool room and at the dawn wall, so one universe decides for the whole building. In the tree room it is light only, no sound.</p>'),
 stop(4,'暁','The Waking','room 3A · the shadow of the dawn room · straight from the tree',
  '<p>You walk straight from the tree into the shadow of the dawn room, still half asleep, with everyone you dreamed with. Nobody waits. You stand together in the dark, facing a great paper wall.</p><p>The second lantern hangs there, flashing with the same clicks you saw by the pool. The dawn begins: the wall glows red, then gold, doubled in the long reflecting pool. Everyone speaks the line together: <em class="t">I am lucid in this dream.</em> And the room answers with music made from every night so far: every drop, every melody from the tree, every audience\'s voice, with yours now on top.</p>',
- '<p>One waking for each show, about ten minutes: everyone in, the line, then five to seven minutes of music.</p><p>It is standing only, which is how a whole show fits in the front half of the room. A few seats stay at the side for anyone who cannot stand.</p><p>While this show wakes, the tree room is being made ready for the next one.</p>',art=art('wakeRoom')),
+ '<p>One waking for each show, about ten minutes: everyone in, the line, then five to seven minutes of music.</p><p>It is standing only, which is how a whole show fits in the front half of the room. A few seats stay at the side for anyone who cannot stand.</p><p>While this show wakes, the tree room is being made ready for the next one.</p>'),
 stop(5,'朝','The Morning','room 3B · the New Awakening Bar · as long as you like',
  '<p>When the piece ends, you walk through the heavy curtain behind you into the New Awakening Bar. It is evening outside, and in here it is breakfast: coffee, pastries, breakfast bites, Bloody Marys and mimosas, all for sale. Couches, and somewhere to talk about what just happened. If you are still here an hour later, you hear the next show wake up through the curtain.</p><p>At the bar, a wax seal is pressed onto your washi card. You take it home, and when you tap your phone to it, it plays your piece again.</p>',
  '<p>The shadow of the dawn room and the New Awakening Bar are one big room, split in two by a heavy curtain that runs the full width of the room: 3A at the front by the dawn wall, 3B behind the curtain. The curtain blocks light but lets sound through.</p><p>A whole show arrives at the bar at once, and people from the show before may still be there. If people stay forty-five minutes or so, plan for about 340 at the busiest moment, near 400 on a sold-out night.</p><p><b>There are two dawns.</b> One is quick: each show gets its own dawn on the paper wall in 3A, dark to gold. The other is slow: the light in the New Awakening Bar starts at evening dimness when doors open and rises very slowly across the whole night, warmer and brighter, until it is full morning by about 10:45 pm. No one is asked to leave. When it is fully morning, people know it is time to go home, and they drift out on their own.</p><p>The heavy curtain holds back the bar\'s light, so the last show of the night wakes in the same darkness as the first.</p><p>This is where people linger, and where the night starts to earn: breakfast and drinks here, then the shop next door.</p>'),
@@ -76,7 +68,6 @@ body='<body><main>'+hdr_css+plate_css+extra_css+'''
 <div class="by">created by the artist Zack Meyers</div>
 </header>
 <p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening, four tree shows, moving through the rooms: room 1, the pool room; room 2, the tree room; and room 3, the shadow of the dawn room. Smaller spaces join them up: the ticket area at the front door, the New Awakening Bar, behind a heavy curtain at the back of room 3, and the shop on the way out.</p>
-'''+TOGGLES+SHARED+'''
 
 <section class="plate"><div class="frame">
 <div class="num" lang="ja"><span>図</span></div>
@@ -193,7 +184,7 @@ body='<body><main>'+hdr_css+plate_css+extra_css+'''
 </div></section>
 </main>
 <script>
-'''+open('src/floorplan.js').read()+ROOM_JS+'''
+'''+open('src/floorplan.js').read()+'''
 </script>
 </body></html>'''
 open('walkthrough.html','w').write(head+body)

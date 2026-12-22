@@ -77,7 +77,7 @@ The tree room is a **fixed show**, once an hour. Four shows, at 6, 7, 8 and 9 pm
 
 ## Working on it
 
-- `index.html` is edited by hand. It is the source, and it matches the walkthrough as of 22 December (300 a show, everyone standing in the pool and dawn rooms). The walkthrough reads its room drawings, sound and animation code from this file when it is built, so change a drawing here, then rebuild.
+- `index.html` is edited by hand. It is the source, and it matches the walkthrough as of 22 December (300 a show, everyone standing in the pool and dawn rooms). Zack chose to keep the room animations and sound in the brief only (22 December). A walkthrough that had them is saved as `archive/walkthrough_with_room_animations.html`, with its build script.
 - `walkthrough.html` is **built**. Edit `src/build_walkthrough.py` (all the words), `src/floorplan.js` (the moving plan), `src/card.html`, or `src/make_drawings.py` (timetable and hum), then from the repo root:
 
 ```

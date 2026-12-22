@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0908">
+<title>The Quantum Dream · a night, walked through</title>
+<meta name="claude:search" content="An illustrated brief for an immersive installation about one night's sleep, set as a sequence of framed plates on washi-toned paper. Each plate has a dark night panel with moving gold linework: atoms and a lantern, a drop and rings of light, a fractal tree, a dawn score. Reads like a hand-printed booklet, with optional sound.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<style>
+:root{--paper:#0a0908;--ink:#f1eadc;--soft:#a89e8d;--night:#000;--line:#f1eadc;--gold:#f2c14e;--gold2:#c99a2e;--shu:#d23a2a;--head:"Shippori Mincho B1","Zen Old Mincho",serif;--glow:0 0 14px rgba(242,193,78,.28),0 0 2px rgba(255,240,200,.35);--body:"Zen Old Mincho","Hiragino Mincho ProN",serif;--caps:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;--jp:"Shippori Mincho","Hiragino Mincho ProN",serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper);overflow-x:clip}
+body{margin:0;color:var(--ink);font:400 17.5px/1.85 var(--body);text-shadow:var(--glow);background:var(--paper) radial-gradient(ellipse at 50% 0,rgba(210,58,42,.16),rgba(210,58,42,0) 60%) no-repeat}
+main{max-width:660px;margin:0 auto;padding:36px 16px 56px}
+p{margin:0 0 14px}
+svg{display:block;width:100%;height:auto}
+.jp{font-family:var(--jp)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ref{margin:0 0 1.4em}.ref img{width:100%;display:block;border-radius:3px;box-shadow:0 0 40px rgba(242,193,78,.15)}.ref figcaption{font-family:"Zen Kaku Gothic New",sans-serif;font-size:.78rem;letter-spacing:.04em;opacity:.75;margin-top:.6em}
+.bubble video,.bubble img{width:min(100%,340px);display:block;margin:0 auto;border-radius:3px;box-shadow:0 0 40px rgba(242,193,78,.15)}.bubble figcaption{text-align:center}
+.insp li.withimg .still{width:100%;max-height:70vh;object-fit:cover;object-position:50% 30%;display:block;border-radius:3px;margin:0 0 .8em;box-shadow:0 0 40px rgba(242,193,78,.18)}
+.trio{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px;margin:.8em 0 .4em}.trio img{width:100%;height:min(46vh,340px);object-fit:cover;border-radius:3px;box-shadow:0 0 30px rgba(242,193,78,.15)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:.8em 0 .4em}.duo img{width:100%;height:min(40vh,300px);object-fit:cover;border-radius:3px;box-shadow:0 0 30px rgba(242,193,78,.15)}
+.mirrorArt{cursor:pointer}.mirrorArt svg{transition:none}
+</style>
+</head>
+<body><main>
+
+<style>
+header{text-align:center;padding:34px 18px 26px;background:var(--shu);color:#0a0908;margin:0 -16px 34px;position:relative}
+header::after{content:"";position:absolute;inset:8px;border:1px solid rgba(10,9,8,.55);pointer-events:none}
+.kicker{font-family:var(--caps);letter-spacing:.32em;font-size:13px;color:#1a0f0c;text-shadow:none}
+.mark{font-family:"Zen Old Mincho",serif;font-weight:900;text-shadow:0 0 30px rgba(255,240,210,.45);font-size:clamp(110px,26vw,170px);line-height:1;color:#f6efe2;margin:16px 0 4px}
+h1{margin:6px 0;font-family:var(--head);font-weight:800;text-shadow:none;font-size:clamp(30px,6.5vw,44px);letter-spacing:.14em;line-height:1.1;text-transform:uppercase;color:#0a0908}
+.sub{font-family:var(--caps);font-size:14px;letter-spacing:.22em;color:#1a0f0c;text-shadow:none}
+.by{font-family:var(--caps);letter-spacing:.24em;font-size:12px;margin-top:12px;text-shadow:none}
+header .orn path{stroke:#0a0908}header .orn circle{stroke:#f6efe2}
+.orn{width:140px;margin:20px auto}
+.lede{font-size:19px;line-height:1.9;text-align:center;margin:0 4px 34px}
+.snd{display:block;margin:0 auto 38px;font:500 13px var(--caps);letter-spacing:.28em;text-shadow:var(--glow);color:var(--gold);background:none;border:1px solid var(--gold);border-radius:0;padding:0 22px;min-height:44px;cursor:pointer}
+.snd[aria-pressed=true]{background:var(--gold);color:#0a0908}
+#snd[aria-pressed=false]{animation:callglow 2.4s ease-in-out infinite}@keyframes callglow{0%,100%{box-shadow:0 0 6px rgba(242,193,78,.25);color:var(--gold)}50%{box-shadow:0 0 22px rgba(242,193,78,.75),inset 0 0 10px rgba(242,193,78,.25);color:#fff4d6}}
+.snd:focus-visible{outline:2px solid var(--shu);outline-offset:3px}
+</style><style>
+.plate{border:2px solid var(--shu);padding:3px;margin:0 0 44px;background:#0d0b0a}
+.frame{border:1px solid rgba(210,58,42,.7)}
+.num{display:flex;justify-content:center;padding:12px 0;border-bottom:1px solid rgba(210,58,42,.7)}
+.num span{display:grid;place-items:center;width:42px;height:42px;background:var(--shu);color:#f6efe2;font:900 24px "Zen Old Mincho",serif;border-radius:3px;text-shadow:none;box-shadow:0 0 18px rgba(210,58,42,.45)}
+.art{background:var(--night);position:relative}
+.art+.art{border-top:1px solid rgba(210,58,42,.7)}
+.room{position:absolute;top:12px;left:12px;z-index:2;background:var(--shu);color:#f6efe2;font:500 10.5px/1 var(--caps);letter-spacing:.24em;padding:7px 10px 6px;text-shadow:none;box-shadow:0 0 14px rgba(210,58,42,.5)}
+
+h2{margin:0;text-align:center;font-family:var(--head);font-weight:800;font-size:27px;text-shadow:0 0 18px rgba(242,193,78,.4),0 0 3px rgba(255,240,200,.5);line-height:1.15;letter-spacing:.2em;text-transform:uppercase;padding:18px 10px 6px;border-top:1px solid rgba(210,58,42,.7)}
+.fr{text-align:center;font-family:var(--caps);letter-spacing:.2em;color:var(--soft);font-size:12.5px;padding-bottom:14px;text-shadow:none}
+.text{padding:4px 26px 24px;font-size:17.5px;line-height:1.85;color:#e9e1d2}
+.text h3{font-family:var(--caps);font-weight:500;letter-spacing:.3em;font-size:12.5px;margin:24px 0 8px;text-align:center;color:var(--ink)}
+.text h3::before,.text h3::after{content:" \25CB ";color:var(--shu);font-size:11px;vertical-align:3px}
+em.t{font-style:normal;color:var(--gold);text-shadow:0 0 12px rgba(242,193,78,.55)}
+.q{font-family:var(--head);font-weight:600;text-align:center;font-size:23px;color:var(--gold);text-shadow:0 0 20px rgba(242,193,78,.5);margin:10px 0 20px;line-height:1.35;color:var(--ink)}
+.cap{font-family:"Zen Kaku Gothic New",sans-serif;font-size:10px;letter-spacing:.3em;fill:#f1eadc;opacity:.7}
+.lbl{font-family:"Zen Old Mincho",serif;font-size:13px;fill:#f1eadc}
+.tw{animation:tw 4s ease-in-out infinite}.t2{animation-delay:1.3s}.t3{animation-delay:2.6s}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.drift{animation:drift 14s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.d2{animation-duration:19s;animation-delay:-6s}.d3{animation-duration:23s;animation-delay:-11s}
+@keyframes drift{from{transform:translate(-14px,4px) scale(.94)}to{transform:translate(14px,-6px) scale(1.06)}}
+.breathe{animation:breathe 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.06)}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 4.6s cubic-bezier(.2,.6,.3,1) forwards}
+@keyframes ring{from{transform:scale(.05);opacity:.95}to{transform:scale(1);opacity:0}}
+.fall{animation:fall .7s cubic-bezier(.5,0,1,1) forwards}
+@keyframes fall{from{transform:translateY(0);opacity:1}to{transform:translateY(var(--dy));opacity:1}}
+.glow{animation:glow .9s ease-out forwards}
+@keyframes glow{from{opacity:1}to{opacity:0}}
+.climb{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:climb 1.3s ease-in forwards, fadeout 3.4s 1.4s ease-in forwards}
+@keyframes climb{to{stroke-dashoffset:0}}
+@keyframes fadeout{to{opacity:0}}
+.rise{animation:rise 26s ease-in-out infinite alternate}
+@keyframes rise{from{transform:translateY(40px)}to{transform:translateY(-6px)}}
+.flow{stroke-dasharray:2 9;animation:flow 2.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-44}}
+.fogLayer{display:none}body.fog .fogLayer{display:inline}.fogd{animation:fogd 28s ease-in-out infinite alternate}@keyframes fogd{from{transform:translateX(-34px)}to{transform:translateX(34px)}}
+.toggles{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 38px}.toggles .snd{margin:0}
+.sway{transform-origin:360px 184px;animation:sway 11s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.4deg)}}
+.pulse{animation:pulse 5s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+.float{animation:float 9s ease-in forwards}@keyframes float{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-150px);opacity:0}}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:17px}
+td{padding:8px 4px;border-bottom:1px solid rgba(241,234,220,.16);vertical-align:top}
+td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white-space:nowrap;padding-right:14px;color:var(--gold)}
+@media(max-width:520px){main{padding:22px 10px 44px}.text{padding:4px 15px 18px;font-size:18px}h2{font-size:23px}.lede{font-size:19px}}
+</style><style>
+.plan{position:relative;background:#050403}
+.plan canvas{display:block;width:100%;height:auto}
+.hud{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(210,58,42,.5);border-top:1px solid rgba(210,58,42,.7)}
+.hud div{background:#0d0b0a;padding:10px 8px;text-align:center}
+.hud b{display:block;font:600 22px var(--head);color:var(--gold);text-shadow:0 0 12px rgba(242,193,78,.45)}
+.hud span{font:500 10px var(--caps);letter-spacing:.2em;color:var(--soft);text-transform:uppercase}
+.ctrl{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px;border-top:1px solid rgba(210,58,42,.7)}
+.ctrl button{font:500 12px var(--caps);letter-spacing:.22em;color:var(--gold);background:none;border:1px solid var(--gold);padding:0 16px;min-height:40px;cursor:pointer}
+.ctrl button[aria-pressed=true]{background:var(--gold);color:#0a0908}
+.stop{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(210,58,42,.7)}
+.stop>div{padding:14px 18px 18px}
+.stop>div+div{border-left:1px solid rgba(210,58,42,.35);background:rgba(242,193,78,.03)}
+.stop h4{margin:0 0 6px;font:500 11px var(--caps);letter-spacing:.26em;color:var(--shu)}
+.stop p{margin:0 0 8px;font-size:16px;line-height:1.75}
+.when{font:500 11px var(--caps);letter-spacing:.24em;color:var(--gold);text-align:center;padding-bottom:12px;text-transform:uppercase}
+.fut{background:#050403;border-top:1px solid rgba(210,58,42,.7)}.fut canvas{display:block;width:100%;height:auto}.fcap{display:flex;gap:12px;align-items:center;justify-content:center;padding:10px 16px 16px;min-height:52px}.fcap #fNum{font:600 13px var(--caps);color:#0a0908;background:var(--gold);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;flex:none}.fcap #fTxt{font-size:16px;color:var(--ink,#f1eadc);text-align:left}
+.open{border-left:2px solid var(--shu);padding-left:12px;margin:10px 0}
+@media(max-width:560px){.stop{grid-template-columns:1fr}.stop>div+div{border-left:0;border-top:1px solid rgba(210,58,42,.35)}.hud{grid-template-columns:repeat(2,1fr)}}
+</style>
+<header>
+<div class="kicker">a working walkthrough · for refining</div>
+<div class="mark" lang="ja">歩</div>
+<h1>The Quantum Dream</h1>
+<div class="sub">one guest, one night, walked through</div>
+<div class="by">created by the artist Zack Meyers</div>
+</header>
+<p class="lede">This follows one guest through the night, stop by stop: what they feel, and what has to happen behind the scenes to make it work. First, a live plan shows a whole evening, four tree shows, moving through the rooms: room 1, the pool room; room 2, the tree room; and room 3, the shadow of the dawn room. Smaller spaces join them up: the ticket area at the front door, the New Awakening Bar, behind a heavy curtain at the back of room 3, and the shop on the way out.</p>
+<div class="toggles"><button class="snd" id="snd" aria-pressed="false">tap here to turn the sound on</button><button class="snd" id="fogBtn" aria-pressed="false">add fog</button></div><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="haze" cx=".68" cy=".42" r=".7"><stop offset="0" stop-color="#d23a2a" stop-opacity=".35"/><stop offset=".5" stop-color="#5a130c" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<radialGradient id="fogG"><stop offset="0" stop-color="#f1eadc" stop-opacity=".55"/><stop offset=".6" stop-color="#f1eadc" stop-opacity=".2"/><stop offset="1" stop-color="#f1eadc" stop-opacity="0"/></radialGradient><radialGradient id="fogWarm"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".5"/><stop offset=".6" stop-color="#f2c14e" stop-opacity=".12"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c0" stop-opacity=".55"/><stop offset="1" stop-color="#f2c14e" stop-opacity=".08"/></linearGradient><radialGradient id="bloom"><stop offset="0" stop-color="#fff3c4" stop-opacity=".95"/><stop offset=".25" stop-color="#f2c14e" stop-opacity=".55"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f1eadc" stop-opacity=".22"/><stop offset=".45" stop-color="#f1eadc" stop-opacity=".04"/><stop offset=".8" stop-color="#f1eadc" stop-opacity=".14"/><stop offset="1" stop-color="#f1eadc" stop-opacity=".02"/></linearGradient>
+<linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c14e" stop-opacity=".2"/><stop offset=".5" stop-color="#ffe7a0"/><stop offset="1" stop-color="#f2c14e" stop-opacity=".2"/></linearGradient>
+</defs></svg>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>図</span></div>
+<div class="art plan"><div class="room">THE WHOLE NIGHT · FROM ABOVE</div><canvas id="plan" width="900" height="600" aria-label="Animated floor plan: guests arrive at the door, wander in the pool room, lie under the tree in four shows, wake together in the shadow of the dawn room, and linger at the New Awakening Bar, and leave through the shop"></canvas></div>
+<div class="hud">
+<div><b id="hClock">5:00 pm</b><span>time tonight</span></div>
+<div><b id="hTotal">0</b><span>guests so far</span></div>
+<div><b id="hNext">&mdash;</b><span>next tree show</span></div>
+<div><b id="hPool">0</b><span>pool room</span></div>
+<div><b id="hTree">0 / 300</b><span>tree room</span></div>
+<div><b id="hBar">0</b><span>rooms 3A and 3B</span></div>
+</div>
+<div class="ctrl"><button id="bPlay" aria-pressed="true">playing</button><button id="bFast" aria-pressed="false">faster</button><button id="bReset">start the night again</button></div>
+<div class="text">
+<p>Gold dots are guests. The pool room fills over an hour, then everyone goes in to the tree together. After the dream they walk straight into room 3A, the shadow of the dawn room, wake together, and go through the curtain into room 3B, the New Awakening Bar. The red is the Geiger counter: each click sends a red pulse along the line of glass, from the pool lantern, over the tree, to the dawn lantern.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>時</span></div>
+<h2>Four Shows a Night</h2>
+<div class="fr">how one show follows another</div>
+<div class="art timetable"><svg viewBox="0 0 900 372" role="img" aria-label="Timetable: four tree shows at 6, 7, 8 and 9 pm. Each show has an hour in the pool room, an hour in the tree room, a waking in the shadow of the dawn room, then as long as they like in the New Awakening Bar">
+<style>.timetable svg{display:block;width:100%;height:auto}.timetable text{font-family:"Zen Kaku Gothic New",sans-serif;fill:#f1eadc}.timetable .nowl{animation:tt 18s linear infinite}@keyframes tt{from{transform:translateX(0)}to{transform:translateX(762px)}}@media(prefers-reduced-motion:reduce){.timetable .nowl{animation:none}}</style><rect width="900" height="372" fill="#050403"/>
+<line x1="118" y1="42" x2="118" y2="352" stroke="#f1eadc" stroke-opacity=".12"/><text x="118" y="28" text-anchor="middle" font-size="15" opacity=".7">5 pm</text>
+<line x1="245" y1="42" x2="245" y2="352" stroke="#f1eadc" stroke-opacity=".12"/><text x="245" y="28" text-anchor="middle" font-size="15" opacity=".7">6 pm</text>
+<line x1="372" y1="42" x2="372" y2="352" stroke="#f1eadc" stroke-opacity=".12"/><text x="372" y="28" text-anchor="middle" font-size="15" opacity=".7">7 pm</text>
+<line x1="499" y1="42" x2="499" y2="352" stroke="#f1eadc" stroke-opacity=".12"/><text x="499" y="28" text-anchor="middle" font-size="15" opacity=".7">8 pm</text>
+<line x1="626" y1="42" x2="626" y2="352" stroke="#f1eadc" stroke-opacity=".12"/><text x="626" y="28" text-anchor="middle" font-size="15" opacity=".7">9 pm</text>
+<line x1="753" y1="42" x2="753" y2="352" stroke="#f1eadc" stroke-opacity=".12"/><text x="753" y="28" text-anchor="middle" font-size="15" opacity=".7">10 pm</text>
+<line x1="880" y1="42" x2="880" y2="352" stroke="#f1eadc" stroke-opacity=".12"/><text x="874" y="28" text-anchor="middle" font-size="15" opacity=".7">11 pm</text>
+<text x="14" y="88" font-size="16" letter-spacing="1">pool</text>
+<text x="14" y="152" font-size="16" letter-spacing="1">tree</text>
+<text x="14" y="216" font-size="16" letter-spacing="1">dawn</text>
+<text x="14" y="280" font-size="16" letter-spacing="1">bar</text>
+<rect x="119.5" y="58" width="124.0" height="48" rx="4" fill="#f2c14e" fill-opacity="0.22" stroke="#f2c14e" stroke-opacity=".9"/><text x="181.5" y="87.0" text-anchor="middle" font-size="15" style="fill:#fff6e2">6 pm show</text>
+<rect x="246.5" y="122" width="28.8" height="48" rx="4" fill="#f2c14e" fill-opacity="0.12" stroke="#f2c14e" stroke-opacity=".9"/><text x="260.9" y="151.0" text-anchor="middle" font-size="13" style="fill:#fff6e2">in</text>
+<rect x="278.2" y="122" width="60.5" height="48" rx="4" fill="#f2c14e" fill-opacity="0.42" stroke="#f2c14e" stroke-opacity=".9"/><text x="308.5" y="151.0" text-anchor="middle" font-size="14" style="fill:#fff6e2">dream</text>
+<rect x="341.8" y="122" width="18.2" height="48" rx="4" fill="#f2c14e" fill-opacity="0.12" stroke="#f2c14e" stroke-opacity=".9"/>
+<rect x="362.9" y="186" width="18.2" height="48" rx="4" fill="#f2c14e" fill-opacity="0.75" stroke="#f2c14e" stroke-opacity=".9"/>
+<rect x="384.1" y="246" width="494.4" height="23" rx="4" fill="#f2c14e" fill-opacity="0.22" stroke="#f2c14e" stroke-opacity=".9"/><text x="631.3" y="262.5" text-anchor="middle" font-size="15" style="fill:#fff6e2">as long as they like</text>
+<rect x="246.5" y="58" width="124.0" height="48" rx="4" fill="#d9583f" fill-opacity="0.22" stroke="#d9583f" stroke-opacity=".9"/><text x="308.5" y="87.0" text-anchor="middle" font-size="15" style="fill:#fff6e2">7 pm show</text>
+<rect x="373.5" y="122" width="28.8" height="48" rx="4" fill="#d9583f" fill-opacity="0.12" stroke="#d9583f" stroke-opacity=".9"/><text x="387.9" y="151.0" text-anchor="middle" font-size="13" style="fill:#fff6e2">in</text>
+<rect x="405.2" y="122" width="60.5" height="48" rx="4" fill="#d9583f" fill-opacity="0.42" stroke="#d9583f" stroke-opacity=".9"/><text x="435.5" y="151.0" text-anchor="middle" font-size="14" style="fill:#fff6e2">dream</text>
+<rect x="468.8" y="122" width="18.2" height="48" rx="4" fill="#d9583f" fill-opacity="0.12" stroke="#d9583f" stroke-opacity=".9"/>
+<rect x="489.9" y="186" width="18.2" height="48" rx="4" fill="#d9583f" fill-opacity="0.75" stroke="#d9583f" stroke-opacity=".9"/>
+<rect x="511.1" y="273" width="367.4" height="23" rx="4" fill="#d9583f" fill-opacity="0.22" stroke="#d9583f" stroke-opacity=".9"/>
+<rect x="373.5" y="58" width="124.0" height="48" rx="4" fill="#d8c9a6" fill-opacity="0.22" stroke="#d8c9a6" stroke-opacity=".9"/><text x="435.5" y="87.0" text-anchor="middle" font-size="15" style="fill:#fff6e2">8 pm show</text>
+<rect x="500.5" y="122" width="28.8" height="48" rx="4" fill="#d8c9a6" fill-opacity="0.12" stroke="#d8c9a6" stroke-opacity=".9"/><text x="514.9" y="151.0" text-anchor="middle" font-size="13" style="fill:#fff6e2">in</text>
+<rect x="532.2" y="122" width="60.5" height="48" rx="4" fill="#d8c9a6" fill-opacity="0.42" stroke="#d8c9a6" stroke-opacity=".9"/><text x="562.5" y="151.0" text-anchor="middle" font-size="14" style="fill:#fff6e2">dream</text>
+<rect x="595.8" y="122" width="18.2" height="48" rx="4" fill="#d8c9a6" fill-opacity="0.12" stroke="#d8c9a6" stroke-opacity=".9"/>
+<rect x="616.9" y="186" width="18.2" height="48" rx="4" fill="#d8c9a6" fill-opacity="0.75" stroke="#d8c9a6" stroke-opacity=".9"/>
+<rect x="638.1" y="300" width="240.4" height="23" rx="4" fill="#d8c9a6" fill-opacity="0.22" stroke="#d8c9a6" stroke-opacity=".9"/>
+<rect x="500.5" y="58" width="124.0" height="48" rx="4" fill="#b98a5a" fill-opacity="0.22" stroke="#b98a5a" stroke-opacity=".9"/><text x="562.5" y="87.0" text-anchor="middle" font-size="15" style="fill:#fff6e2">9 pm show</text>
+<rect x="627.5" y="122" width="28.8" height="48" rx="4" fill="#b98a5a" fill-opacity="0.12" stroke="#b98a5a" stroke-opacity=".9"/><text x="641.9" y="151.0" text-anchor="middle" font-size="13" style="fill:#fff6e2">in</text>
+<rect x="659.2" y="122" width="60.5" height="48" rx="4" fill="#b98a5a" fill-opacity="0.42" stroke="#b98a5a" stroke-opacity=".9"/><text x="689.5" y="151.0" text-anchor="middle" font-size="14" style="fill:#fff6e2">dream</text>
+<rect x="722.8" y="122" width="18.2" height="48" rx="4" fill="#b98a5a" fill-opacity="0.12" stroke="#b98a5a" stroke-opacity=".9"/>
+<rect x="743.9" y="186" width="18.2" height="48" rx="4" fill="#b98a5a" fill-opacity="0.75" stroke="#b98a5a" stroke-opacity=".9"/>
+<rect x="765.1" y="327" width="113.4" height="23" rx="4" fill="#b98a5a" fill-opacity="0.22" stroke="#b98a5a" stroke-opacity=".9"/>
+<line class="nowl" x1="118" y1="42" x2="118" y2="352" stroke="#ffe2a0" stroke-width="2"/></svg></div>
+<div class="text">
+<p>The tree room is the anchor: a fixed show, once an hour. Everything else is timed from it. Take the six o'clock show:</p>
+<table>
+<tr><td>5:00</td><td>doors open to the pool room; tea, the pool, the first clicks</td></tr>
+<tr><td>6:00</td><td>into the tree room, about fifteen minutes to get everyone settled</td></tr>
+<tr><td>6:15</td><td>the dream, thirty minutes</td></tr>
+<tr><td>6:45</td><td>up, and straight into the shadow of the dawn room</td></tr>
+<tr><td>6:55</td><td>the waking, about ten minutes</td></tr>
+<tr><td>7:05</td><td>the New Awakening Bar, for as long as they like</td></tr>
+</table>
+<p>The seven o'clock guests have been arriving since six, and go in to the tree at seven. By the time they wake, the dawn room has been empty for most of an hour, so no show ever meets another one until the bar.</p>
+<h3>The numbers</h3>
+<table>
+<tr><td>guests</td><td>about 1,000 a night at 250 a show; 1,200 when sold out at 300 a show</td></tr>
+<tr><td>the pool room</td><td>a whole show: 250, up to 300</td></tr>
+<tr><td>the tree room</td><td>a futon for everyone: up to 300</td></tr>
+<tr><td>the dawn room (3A)</td><td>a whole show, standing: up to 300</td></tr>
+<tr><td>new awakening bar (3B)</td><td>up to about 340 at once, near 400 when sold out, if people stay forty-five minutes or so</td></tr>
+<tr><td>closing</td><td>the last waking ends just after ten; the bar is full morning by about 10:45, and the doors close at 11</td></tr>
+</table>
+<p>Every number here is a placeholder to tune once we know the space.</p>
+</div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>券</span></div>
+<h2>The Ticket</h2>
+<div class="when">stop 1 · before you arrive · the front door</div>
+<div class="stop"><div><h4>what you feel</h4><p>You book a tree show: six, seven, eight or nine o'clock. That is the one time that matters. You can arrive up to an hour before it.</p><p>At the door it is already dim. You keep your things with you, your phone too, with two rules: no flash anywhere, and phones away in the tree room. Then you are handed your ticket: a small, blank card of washi paper. Keep it. It becomes your night.</p></div><div><h4>behind the scenes</h4><p>Four tree shows a night, an hour each, including getting people in and out. Everyone on the same ticket time moves through the night together.</p><p>For now, guests keep their coats and bags with them. Whether there is a bag and coat check is still to be decided.</p><p>Phones are welcome, because the photos and videos people post are how the show sells itself. No flash, in any room. The one exception is the tree room, where phones stay away: people are lying still in the dark, and the mirror ceiling would show every lit screen twice. The host at the door explains it.</p><p>Each washi card has a tiny chip hidden inside. How it works is explained further down.</p></div></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>池</span></div>
+<h2>The Pool</h2>
+<div class="when">stop 2 · room 1 · the pool room · up to an hour before your show</div>
+<div class="art"><div class="room">ROOM 1 · CLOSE-UP</div>
+<svg id="poolClose" viewBox="0 0 360 300" role="img" aria-label="Close-up: the glass counter glows, a drop falls, and gold rings bloom on the black pool and across the ceiling">
+<defs>
+<linearGradient id="ceilGC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0e09"/><stop offset="1" stop-color="#000"/></linearGradient>
+<radialGradient id="poolGC" cx=".5" cy=".45"><stop offset="0" stop-color="#1b1410"/><stop offset=".7" stop-color="#070605"/><stop offset="1" stop-color="#000"/></radialGradient>
+<linearGradient id="shaftC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c14e" stop-opacity=".22"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></linearGradient>
+<pattern id="seigC" width="24" height="12" patternUnits="userSpaceOnUse"><g fill="none" stroke="#f2c14e" stroke-width=".6" opacity=".22"><path d="M0 12a12 12 0 0 1 24 0M4 12a8 8 0 0 1 16 0M8 12a4 4 0 0 1 8 0M-12 6a12 12 0 0 1 24 0M12 6a12 12 0 0 1 24 0"/></g></pattern>
+<clipPath id="poolClipC"><ellipse cx="180" cy="246" rx="160" ry="34"/></clipPath>
+</defs>
+<rect width="360" height="300" fill="#000"/>
+<rect width="360" height="70" fill="url(#ceilGC)"/>
+<g id="ceilC" fill="none"></g>
+<polygon points="168,150 192,150 330,246 30,246" fill="url(#shaftC)" class="pulse"/>
+<circle id="poolGlowC" cx="180" cy="112" r="120" fill="url(#bloom)" opacity="0"/>
+<circle cx="180" cy="112" r="54" fill="url(#bloom)" opacity=".3" class="pulse"/>
+<line x1="180" y1="0" x2="180" y2="72" stroke="#f1eadc" stroke-width=".8" opacity=".7"/>
+<rect x="171" y="70" width="18" height="5" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".7"/>
+<path d="M180 75c-22 0-29 16-29 37s7 37 29 37s29-16 29-37s-7-37-29-37z" fill="url(#glass)" stroke="#f2c14e" stroke-width="1.1"/>
+<rect x="175.5" y="92" width="9" height="42" rx="4.5" fill="url(#tube)" class="pulse"/>
+<rect x="171" y="149" width="18" height="5" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".7"/>
+<g id="dropC"></g>
+<ellipse cx="180" cy="246" rx="160" ry="34" fill="url(#poolGC)"/>
+<ellipse cx="180" cy="246" rx="160" ry="34" fill="url(#seigC)"/>
+<g clip-path="url(#poolClipC)"><ellipse cx="180" cy="246" rx="40" ry="9" fill="url(#refl)" class="breathe"/><g id="ripplesC" fill="none"></g></g>
+<ellipse cx="180" cy="246" rx="160" ry="34" fill="none" stroke="#d23a2a" stroke-width="1"/><g class="fogLayer"><polygon points="171,150 189,150 250,246 110,246" fill="url(#beam)"/><ellipse class="fogd" style="animation-duration:24s;animation-delay:-3s" cx="120" cy="238" rx="150" ry="26" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:30s;animation-delay:-11s" cx="250" cy="250" rx="160" ry="24" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:20s;animation-delay:-6s" cx="180" cy="226" rx="120" ry="18" fill="url(#fogWarm)"/><ellipse class="fogd" style="animation-duration:27s;animation-delay:-15s" cx="60" cy="262" rx="120" ry="20" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:33s;animation-delay:-8s" cx="300" cy="232" rx="110" ry="18" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:40s;animation-delay:-20s" cx="180" cy="180" rx="170" ry="40" fill="url(#fogG)"/></g>
+<text class="cap" x="180" y="292" text-anchor="middle">the lantern and the pool</text>
+</svg>
+</div><div class="art"><div class="room">ROOM 1 · IN THE ROOM · 300 PEOPLE</div>
+<svg id="poolArt" viewBox="0 0 360 320" role="img" aria-label="The pool room: 300 people stand and wander around a black pool sunk two steps into the floor, ringed with raked white gravel, with a few low couches at the edge; a glowing glass counter hangs above, and each click drops a drop that sends gold rings across the water and the ceiling">
+<defs>
+<linearGradient id="ceilG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0e09"/><stop offset="1" stop-color="#000"/></linearGradient>
+<radialGradient id="poolG" cx=".5" cy=".45"><stop offset="0" stop-color="#1b1410"/><stop offset=".7" stop-color="#070605"/><stop offset="1" stop-color="#000"/></radialGradient>
+<radialGradient id="refl"><stop offset="0" stop-color="#ffe7a0" stop-opacity=".8"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c14e" stop-opacity=".2"/><stop offset="1" stop-color="#f2c14e" stop-opacity=".02"/></linearGradient>
+<radialGradient id="pitLight" cx=".5" cy=".6" r=".6"><stop offset="0" stop-color="#f2c14e" stop-opacity=".16"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<pattern id="seig" width="16" height="8" patternUnits="userSpaceOnUse"><g fill="none" stroke="#f2c14e" stroke-width=".5" opacity=".25"><path d="M0 8a8 8 0 0 1 16 0M3 8a5 5 0 0 1 10 0M-8 4a8 8 0 0 1 16 0M8 4a8 8 0 0 1 16 0"/></g></pattern>
+<clipPath id="poolClip"><ellipse cx="180" cy="232" rx="68" ry="14"/></clipPath>
+</defs>
+<rect width="360" height="320" fill="#000"/>
+<rect width="360" height="64" fill="url(#ceilG)"/>
+<g id="ceil" fill="none"></g>
+<g id="tiers"></g>
+<ellipse cx="180" cy="230" rx="100" ry="22" fill="#d9d1c2"/>
+<g id="rake" fill="none" stroke="#a89f8e" stroke-width=".45"></g>
+<ellipse cx="180" cy="232" rx="74" ry="16" fill="#1a1714" stroke="#3a332c" stroke-width=".8"/>
+<ellipse cx="180" cy="232" rx="68" ry="14" fill="url(#poolG)"/>
+<ellipse cx="180" cy="232" rx="68" ry="14" fill="url(#seig)"/>
+<g clip-path="url(#poolClip)"><ellipse cx="180" cy="232" rx="24" ry="5" fill="url(#refl)" class="breathe"/><g id="ripples" fill="none"></g></g>
+<g id="people"></g><g class="fogLayer"><polygon points="174,139 186,139 214,232 146,232" fill="url(#beam)"/><ellipse class="fogd" style="animation-duration:22s;animation-delay:-4s" cx="180" cy="232" rx="110" ry="18" fill="url(#fogWarm)"/><ellipse class="fogd" style="animation-duration:28s;animation-delay:-9s" cx="120" cy="240" rx="120" ry="20" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:31s;animation-delay:-14s" cx="250" cy="236" rx="120" ry="20" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:36s;animation-delay:-2s" cx="180" cy="214" rx="160" ry="30" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:26s;animation-delay:-18s" cx="80" cy="226" rx="90" ry="18" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:29s;animation-delay:-7s" cx="290" cy="222" rx="90" ry="18" fill="url(#fogG)"/></g>
+<ellipse cx="180" cy="215" rx="180" ry="90" fill="url(#pitLight)" class="pulse"/>
+<polygon points="173,136 187,136 236,232 124,232" fill="url(#shaft)" class="pulse"/>
+<circle id="poolGlow" cx="180" cy="106" r="110" fill="url(#bloom)" opacity="0"/>
+<circle cx="180" cy="106" r="46" fill="url(#bloom)" opacity=".3" class="pulse"/>
+<line x1="180" y1="0" x2="180" y2="76" stroke="#f1eadc" stroke-width=".8" opacity=".7"/>
+<rect x="172" y="74" width="16" height="4" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".7"/>
+<path d="M180 78c-18 0-24 13-24 29s6 29 24 29s24-13 24-29s-6-29-24-29z" fill="url(#glass)" stroke="#f2c14e" stroke-width="1.1"/>
+<rect x="176.5" y="91" width="7" height="32" rx="3.5" fill="url(#tube)" class="pulse"/>
+<rect x="172" y="135" width="16" height="4" rx="1" fill="#1a1512" stroke="#f2c14e" stroke-width=".7"/>
+<g id="drop"></g>
+<text x="346" y="86" text-anchor="end" class="cap">since opening night</text>
+<text id="tally" x="346" y="106" text-anchor="end" font-family="Shippori Mincho B1, serif" font-size="17" fill="#f2c14e">1,204,881</text>
+<text class="cap" x="180" y="308" text-anchor="middle">the sunken pool · to scale</text>
+</svg>
+</div><div class="stop"><div><h4>what you feel</h4><p>At the tea counter there is warm sleepy-time tea and water, both free. Nothing is for sale in this room. You wander around the pool, sunk a step or two into the floor. Above it hangs the Geiger counter lantern, glowing with every click.</p><p>Each click releases a single drop of water from above. It falls into the pool, and where it lands, rings of light spread across the surface. There are a few low couches around the edge if you want to sit. Then the hour comes, and the doors to the tree room open.</p></div><div><h4>behind the scenes</h4><p>The pool room is a lounge, not a theatre. Most people are on their feet, wandering, so it can hold a whole show without a seat for everyone. The next show's guests start to arrive as this one goes in.</p><p>The free tea and water are a welcome: guests have already paid for a ticket, and the first thing that happens should feel like a gift. Nothing is sold in the pool room, no snacks and no alcohol. Everything that costs money comes at the end, in the bar and the shop, where people want to stay and talk about it. Cups stay in the pool room, so nothing gets spilled on the futons.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> How deep is the pool sunk? That gets settled with the floor plan of a real space.</p></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>樹</span></div>
+<h2>The Tree</h2>
+<div class="when">stop 3 · room 2 · the tree room · a fixed show, thirty minutes</div>
+<div class="art"><div class="room">ROOM 2 · CLOSE-UP</div>
+<svg id="treeArt" viewBox="0 0 360 340" role="img" aria-label="A great fractal tree in silhouette against a red moon, its tips glowing gold; at random a spark climbs one path from the roots to a single tip, above rows of people lying on futons">
+<defs>
+<radialGradient id="sunT" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f0a27a"/><stop offset=".45" stop-color="#d23a2a"/><stop offset=".62" stop-color="#9a1f14" stop-opacity=".55"/><stop offset="1" stop-color="#d23a2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="spark"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#ffe7a0"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#160806"/><stop offset="1" stop-color="#000"/></linearGradient>
+</defs>
+<rect width="360" height="340" fill="#000"/>
+<circle cx="180" cy="128" r="150" fill="url(#sunT)" opacity=".55" class="pulse"/>
+<circle cx="180" cy="128" r="74" fill="#d23a2a"/>
+<circle cx="180" cy="128" r="74" fill="url(#sunT)" opacity=".6"/>
+<g id="branches" stroke-linecap="round" fill="none"></g>
+<g id="tips"></g>
+<g id="paths" stroke-linecap="round" fill="none"></g>
+<circle id="sparkDot" r="12" fill="url(#spark)" opacity="0"/>
+<rect y="282" width="360" height="58" fill="url(#ground)"/>
+<g id="futons"></g>
+<path d="M14 300H346" stroke="#d23a2a" stroke-width="1"/>
+<text class="cap" x="180" y="330" text-anchor="middle">infinite branches · one route lit</text>
+</svg>
+</div><div class="art mirrorArt" id="mirrorPanel" role="button" tabindex="0" aria-label="Room two in the room: tap to unfold the mirrored ceiling"><div class="room">ROOM 2 · IN THE ROOM · 300 PEOPLE</div>
+<svg id="treeRoom" viewBox="0 -40 360 370" role="img" aria-label="The tree room from above at an angle: the great tree rises from a mossy island in the centre, its canopy spreading overhead, and 300 people lie on futons radiating out from it like spokes, heads toward the trunk">
+<defs>
+<radialGradient id="floorT" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2a1a12"/><stop offset=".7" stop-color="#120b08"/><stop offset="1" stop-color="#000"/></radialGradient>
+<radialGradient id="underGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2c14e" stop-opacity=".22"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<radialGradient id="mossG" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#3b4a26"/><stop offset="1" stop-color="#151a0d"/></radialGradient>
+<filter id="silver"><feColorMatrix type="matrix" values=".55 .25 .2 0 .02  .5 .3 .2 0 .03  .5 .3 .3 0 .05  0 0 0 1 0"/><feGaussianBlur stdDeviation=".5"/></filter>
+<linearGradient id="mirrorFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".85"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+<rect x="-10" y="-400" width="380" height="800" fill="#000"/><g id="mirrorRefl" transform="translate(0,25) scale(1,0.001) translate(0,-25)" opacity="0"><g transform="translate(0,50) scale(1,-1)" filter="url(#silver)" opacity=".55"><ellipse cx="180" cy="236" rx="190" ry="70" fill="url(#floorT)"/><ellipse cx="180" cy="236" rx="186" ry="66" fill="none" stroke="#4a3624" stroke-width=".6"/><use href="#crowdTBack"/><ellipse cx="180" cy="236" rx="34" ry="11" fill="url(#mossG)" stroke="#6a7a3a" stroke-width=".6"/><use href="#branchesR"/><use href="#tipsR"/><use href="#pathsR"/><use href="#sparkR"/><use href="#crowdT"/></g><rect x="-10" y="-280" width="380" height="120" fill="url(#mirrorFade)"/></g><line x1="10" y1="25" x2="350" y2="25" stroke="#f2c14e" stroke-width="1.1" opacity=".9"/><line x1="10" y1="25" x2="350" y2="25" stroke="#f2c14e" stroke-width="6" opacity=".18"/><text id="mirrorHint" class="cap" x="180" y="14" text-anchor="middle">the ceiling is a mirror · tap to look up</text>
+<ellipse cx="180" cy="236" rx="190" ry="70" fill="url(#floorT)"/>
+<ellipse cx="180" cy="236" rx="186" ry="66" fill="none" stroke="#4a3624" stroke-width=".6"/>
+<ellipse cx="180" cy="236" rx="160" ry="62" fill="url(#underGlow)" class="pulse"/>
+<g id="crowdTBack"></g>
+<ellipse cx="180" cy="236" rx="34" ry="11" fill="url(#mossG)" stroke="#6a7a3a" stroke-width=".6"/>
+<g id="branchesR" stroke-linecap="round" fill="none"></g>
+<g id="tipsR"></g>
+<g id="pathsR" stroke-linecap="round" fill="none"></g>
+<circle id="sparkR" r="9" fill="url(#spark)" opacity="0"/>
+<g id="crowdT"></g><g class="fogLayer"><ellipse class="fogd" style="animation-duration:30s;animation-delay:-5s" cx="180" cy="236" rx="190" ry="40" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:26s;animation-delay:-12s" cx="90" cy="250" rx="140" ry="26" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:34s;animation-delay:-3s" cx="280" cy="244" rx="140" ry="26" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:40s;animation-delay:-16s" cx="180" cy="180" rx="170" ry="50" fill="url(#fogWarm)"/><ellipse class="fogd" style="animation-duration:24s;animation-delay:-9s" cx="180" cy="262" rx="170" ry="24" fill="url(#fogG)"/></g>
+<text class="cap" x="180" y="322" text-anchor="middle">lying in a ring beneath the canopy · to scale</text>
+</svg>
+</div><div class="stop"><div><h4>what you feel</h4><p>Everyone goes in together. Ushers lead you to a futon, one of hundreds laid out in rings around a great tree. You put your phone away and lie down. When the last person is settled, the guide tells you the secret of the room: the tree listens; the stiller you all get, the deeper it dreams.</p><p>Above you, the mirror ceiling shows you lying among the branches, and everyone else too: every sleeper, the whole tree, the room. You see how small you are in the whole of it. A thin line of glass runs overhead, and with every click a pulse of gold passes silently through it, on its way to the dawn.</p><p>After thirty minutes the light under the tree slowly warms, and the whole room gets up together.</p></div><div><h4>behind the scenes</h4><p>One hour for each show: about fifteen minutes to bring everyone in, thirty minutes of dreaming, then about ten to walk out and a few to straighten the room for the next show.</p><p>The futons are just futons, with nothing to power, wire or repair. Because everyone lies down at the same time, the tree can listen to the whole room at once, through microphones and motion sensors around the edges, and the audience hears itself settle.</p><p>The glass line carries the heartbeat: one Geiger tube drives both lanterns, in the pool room and at the dawn wall, so one universe decides for the whole building. In the tree room it is light only, no sound.</p></div></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>暁</span></div>
+<h2>The Waking</h2>
+<div class="when">stop 4 · room 3A · the shadow of the dawn room · straight from the tree</div>
+<div class="art"><div class="room">ROOM 3A · IN THE ROOM · 300 PEOPLE</div>
+<svg id="wakeRoom" viewBox="0 0 360 370" role="img" aria-label="Room three from behind the audience: 300 people stand together, silhouetted against a huge glowing paper wall where dawn rises; the lantern hangs before it">
+<defs>
+<linearGradient id="wallDawn" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f0a060"/><stop offset=".45" stop-color="#c8402c"/><stop offset="1" stop-color="#3a0c08"/></linearGradient>
+<radialGradient id="sunWall" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#ffe2a8" stop-opacity=".9"/><stop offset=".5" stop-color="#f2a050" stop-opacity=".35"/><stop offset="1" stop-color="#f2a050" stop-opacity="0"/></radialGradient>
+<linearGradient id="floorW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1a10"/><stop offset="1" stop-color="#000"/></linearGradient>
+<clipPath id="wallClip"><rect x="16" y="24" width="328" height="160"/></clipPath>
+</defs>
+<rect width="360" height="370" fill="#000"/>
+<g id="wallGroup"><rect x="16" y="24" width="328" height="160" fill="url(#wallDawn)"/>
+<g clip-path="url(#wallClip)"><ellipse class="rise" cx="180" cy="190" rx="200" ry="120" fill="url(#sunWall)"/><g id="shadowBranch" class="sway" stroke="#2a0a06" stroke-linecap="round" fill="none" opacity=".5"></g><g id="wallBlooms" fill="none"></g></g>
+<g stroke="#1a0806" stroke-width="1.1" opacity=".55" fill="none"><path id="kumiko"/></g>
+<rect x="16" y="24" width="328" height="160" fill="none" stroke="#0a0908" stroke-width="5"/></g>
+<text class="lbl" x="28" y="44" fill="#fff1dc">the dawn wall</text>
+<text class="lbl" x="332" y="44" text-anchor="end" fill="#fff1dc">light through paper</text>
+<rect x="0" y="184" width="360" height="186" fill="url(#floorW)"/>
+<clipPath id="reflClip"><rect x="16" y="186" width="328" height="40"/></clipPath>
+<linearGradient id="reflFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+<g clip-path="url(#reflClip)"><g id="reflection" opacity=".9"><use href="#wallGroup" transform="matrix(1 0 0 -1 0 372)"/></g><rect x="16" y="186" width="328" height="40" fill="url(#reflFade)"/><g id="wallPool" fill="none"></g></g>
+<rect x="14" y="185" width="332" height="42" fill="none" stroke="#3a2418" stroke-width="1.2"/>
+<g id="wakeDrop"></g><g class="fogLayer"><polygon points="176,98 184,98 200,206 160,206" fill="url(#beam)" opacity=".6"/><ellipse class="fogd" style="animation-duration:26s;animation-delay:-6s" cx="120" cy="200" rx="140" ry="16" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:30s;animation-delay:-13s" cx="250" cy="206" rx="140" ry="16" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:34s;animation-delay:-2s" cx="180" cy="196" rx="170" ry="20" fill="url(#fogWarm)"/></g>
+<line x1="180" y1="0" x2="180" y2="62" stroke="#f1eadc" stroke-width=".8" opacity=".75"/>
+<circle id="wakeGlow" cx="180" cy="80" r="60" fill="url(#bloom)" opacity=".3"/>
+<path d="M180 62c-12 0-16 8-16 18s4 18 16 18s16-8 16-18s-4-18-16-18z" fill="#140c08" fill-opacity=".85" stroke="#f2c14e" stroke-width="1"/>
+<rect x="177.5" y="70" width="5" height="20" rx="2.5" fill="url(#tube)" class="pulse"/>
+<g id="crowdW"></g>
+<text class="lbl" x="22" y="240" fill="#e0b088">a still pool doubles the dawn</text>
+<text class="cap" x="180" y="362" text-anchor="middle">standing at dawn · to scale</text>
+</svg>
+</div><div class="stop"><div><h4>what you feel</h4><p>You walk straight from the tree into the shadow of the dawn room, still half asleep, with everyone you dreamed with. Nobody waits. You stand together in the dark, facing a great paper wall.</p><p>The second lantern hangs there, flashing with the same clicks you saw by the pool. The dawn begins: the wall glows red, then gold, doubled in the long reflecting pool. Everyone speaks the line together: <em class="t">I am lucid in this dream.</em> And the room answers with music made from every night so far: every drop, every melody from the tree, every audience's voice, with yours now on top.</p></div><div><h4>behind the scenes</h4><p>One waking for each show, about ten minutes: everyone in, the line, then five to seven minutes of music.</p><p>It is standing only, which is how a whole show fits in the front half of the room. A few seats stay at the side for anyone who cannot stand.</p><p>While this show wakes, the tree room is being made ready for the next one.</p></div></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>朝</span></div>
+<h2>The Morning</h2>
+<div class="when">stop 5 · room 3B · the New Awakening Bar · as long as you like</div>
+<div class="stop"><div><h4>what you feel</h4><p>When the piece ends, you walk through the heavy curtain behind you into the New Awakening Bar. It is evening outside, and in here it is breakfast: coffee, pastries, breakfast bites, Bloody Marys and mimosas, all for sale. Couches, and somewhere to talk about what just happened. If you are still here an hour later, you hear the next show wake up through the curtain.</p><p>At the bar, a wax seal is pressed onto your washi card. You take it home, and when you tap your phone to it, it plays your piece again.</p></div><div><h4>behind the scenes</h4><p>The shadow of the dawn room and the New Awakening Bar are one big room, split in two by a heavy curtain that runs the full width of the room: 3A at the front by the dawn wall, 3B behind the curtain. The curtain blocks light but lets sound through.</p><p>A whole show arrives at the bar at once, and people from the show before may still be there. If people stay forty-five minutes or so, plan for about 340 at the busiest moment, near 400 on a sold-out night.</p><p><b>There are two dawns.</b> One is quick: each show gets its own dawn on the paper wall in 3A, dark to gold. The other is slow: the light in the New Awakening Bar starts at evening dimness when doors open and rises very slowly across the whole night, warmer and brighter, until it is full morning by about 10:45 pm. No one is asked to leave. When it is fully morning, people know it is time to go home, and they drift out on their own.</p><p>The heavy curtain holds back the bar's light, so the last show of the night wakes in the same darkness as the first.</p><p>This is where people linger, and where the night starts to earn: breakfast and drinks here, then the shop next door.</p></div></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>店</span></div>
+<h2>The Shop</h2>
+<div class="when">stop 6 · a connecting room · on the way out</div>
+<div class="stop"><div><h4>what you feel</h4><p>From the bar you step into a small, warm room on the way to the door. This is where you can take something of the night home with you, including a vinyl record of the piece your show woke to, ordered here and pressed for you afterwards.</p></div><div><h4>behind the scenes</h4><p>Its own room, not a table in the corner of the bar, so browsing never crowds the people sitting and talking. Everyone passes through it on the way out, and nobody has to stop.</p><p>Four shows a night means four pieces a night, so each record is pressed for a whole audience rather than for a handful of people.</p><p>It looks like the rest of the night: washi paper, black and vermilion, lantern light.</p></div></div><div class="text" style="padding-top:0"><p class="open"><b>Open question.</b> What else do we sell? The vinyl is the start of the list.</p></div>
+</div></section>
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>帰</span></div>
+<h2>Leaving</h2>
+<div class="when">stop 7 · whenever you are ready</div>
+<div class="stop"><div><h4>what you feel</h4><p>You step out of the shop. On the way you pass back by the pool room, and somewhere in the whispers you might hear your own voice from the line you spoke.</p></div><div><h4>behind the scenes</h4><p>The exit runs past the pool room so the whispers pay off, without crossing the path of people coming in.</p></div></div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>札</span></div>
+<h2>How the Card Works</h2>
+<div class="fr">from blank paper to a piece you can play</div>
+<div class="art cardart"><svg viewBox="0 0 900 300" role="img" aria-label="The card's journey: a blank washi card with a hidden chip, tapped on a reader at the front door to tie it to your show, a wax seal pressed onto it at the bar, the sealed card, and a phone touching it at home to play the piece">
+<defs>
+<pattern id="washi" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#efe6d2"/><path d="M0 4.5 Q2 3 4.5 4.6 T9 4.4" stroke="#d9ccb0" stroke-width=".6" fill="none" opacity=".6"/><path d="M3 0 L3.6 9" stroke="#e2d6bd" stroke-width=".4" opacity=".7"/></pattern>
+<radialGradient id="glo"><stop offset="0" stop-color="#f2c14e" stop-opacity=".8"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+<g id="blank"><rect x="-36" y="-52" width="72" height="104" rx="5" fill="url(#washi)"/><text y="-34" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="13" fill="#6b5b45">夢</text><text y="-20" text-anchor="middle" font-family="Zen Kaku Gothic New,sans-serif" font-size="5.5" letter-spacing="1.2" fill="#8a7a62">THE QUANTUM DREAM</text></g>
+<g id="chip"><rect x="-9" y="10" width="18" height="18" rx="2" fill="none" stroke="#c9a24a" stroke-width="1" stroke-dasharray="2 2"/><rect x="-4" y="15" width="8" height="8" rx="1" fill="#c9a24a"/></g>
+<g id="arcs" fill="none" stroke="#f2c14e" stroke-linecap="round"><path class="a1" d="M-14 -8 A18 18 0 0 1 14 -8"/><path class="a2" d="M-22 -16 A30 30 0 0 1 22 -16"/><path class="a3" d="M-30 -24 A42 42 0 0 1 30 -24"/></g>
+</defs>
+<style>
+.cardart svg{display:block;width:100%;height:auto}
+.cardart .lab{font:500 10.5px 'Zen Kaku Gothic New',sans-serif;letter-spacing:.18em;fill:rgba(241,234,220,.75);text-anchor:middle}
+.cardart .n{font:600 12px 'Zen Kaku Gothic New',sans-serif;fill:#0a0908;text-anchor:middle}
+.cardart #arcs path{opacity:0;animation:arc 2.4s infinite}
+.cardart #arcs .a2{animation-delay:.25s}.cardart #arcs .a3{animation-delay:.5s}
+@keyframes arc{0%,60%,100%{opacity:0}15%{opacity:.9}}
+.cardart .press{animation:press 4s ease-in-out infinite}.cardart .seal{opacity:0;animation:seal 4s ease-in-out infinite}
+@keyframes press{0%,15%{transform:translateY(-20px)}35%,45%{transform:translateY(0)}65%,100%{transform:translateY(-30px);opacity:.0}}@keyframes seal{0%,38%{opacity:0}44%,100%{opacity:1}}
+.cardart .ink{stroke-dasharray:120;stroke-dashoffset:120;animation:ink 5s ease-in-out infinite}
+@keyframes ink{0%,20%{stroke-dashoffset:120}55%,100%{stroke-dashoffset:0}}
+.cardart .glow{animation:breath 3s ease-in-out infinite}
+@keyframes breath{50%{opacity:.35}}
+</style>
+<rect width="900" height="300" fill="#050403"/>
+<!-- connecting dots -->
+<g fill="#d23a2a" opacity=".8"><circle cx="180" cy="140" r="2.5"/><circle cx="360" cy="140" r="2.5"/><circle cx="540" cy="140" r="2.5"/><circle cx="720" cy="140" r="2.5"/></g>
+
+<!-- 1 blank card, chip inside -->
+<g transform="translate(90 140)"><circle r="60" fill="url(#glo)" opacity=".18"/><use href="#blank"/><use href="#chip"/><circle cy="19" r="14" fill="url(#glo)" class="glow"/></g>
+<g transform="translate(90 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">1</text><text class="lab" y="26">BLANK, CHIP INSIDE</text></g>
+
+<!-- 2 tap at the door into the dawn -->
+<g transform="translate(270 150)">
+<rect x="-40" y="34" width="80" height="44" rx="8" fill="#15110e" stroke="rgba(241,234,220,.25)"/><circle cy="56" r="5" fill="#d23a2a"/>
+<g transform="translate(0 2) rotate(-12)"><use href="#blank"/><use href="#chip"/></g>
+<g transform="translate(0 38)"><use href="#arcs"/></g>
+</g>
+<g transform="translate(270 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">2</text><text class="lab" y="26">TIED TO YOUR SHOW</text></g>
+
+<!-- 3 the wax seal -->
+<g transform="translate(450 150)">
+<g transform="translate(0 6)"><use href="#blank"/><use href="#chip"/></g>
+<g class="press"><rect x="-9" y="-92" width="18" height="44" rx="6" fill="#3a2a1c"/><rect x="-15" y="-50" width="30" height="10" rx="3" fill="#2a1c12"/></g>
+<g class="seal"><circle cx="0" cy="-12" r="15" fill="#a3261c"/><circle cx="0" cy="-12" r="11" fill="none" stroke="#7a1a12" stroke-width="1.4"/><text x="0" y="-7.5" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="12" fill="#5e140e">夢</text></g>
+</g>
+<g transform="translate(450 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">3</text><text class="lab" y="26">A WAX SEAL AT THE BAR</text></g>
+
+<!-- 4 the sealed card -->
+<g transform="translate(630 136)"><circle r="64" fill="url(#glo)" opacity=".16"/><use href="#blank"/><use href="#chip"/>
+<circle cx="0" cy="-4" r="15" fill="#a3261c"/><circle cx="0" cy="-4" r="11" fill="none" stroke="#7a1a12" stroke-width="1.4"/><text x="0" y="0.5" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="12" fill="#5e140e">夢</text>
+<circle cy="19" r="14" fill="url(#glo)" class="glow"/>
+</g>
+<g transform="translate(630 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">4</text><text class="lab" y="26">YOUR CARD, SEALED</text></g>
+
+<!-- 5 phone at home -->
+<g transform="translate(810 146)">
+<g transform="translate(-14 8) rotate(-8)"><use href="#blank"/></g>
+<g transform="translate(22 -28) rotate(18)"><rect x="-24" y="-46" width="48" height="92" rx="9" fill="#15110e" stroke="rgba(241,234,220,.4)"/><rect x="-19" y="-38" width="38" height="74" rx="3" fill="#0d0b0a"/>
+<polygon points="-5,-8 7,0 -5,8" fill="#f2c14e"/><path d="M-14 22 L-10 18 L-6 26 L-2 14 L2 28 L6 18 L10 24 L14 20" fill="none" stroke="#f2c14e" stroke-width="1"/></g>
+<g transform="translate(0 -4) rotate(18)"><use href="#arcs"/></g>
+</g>
+<g transform="translate(810 252)"><circle cy="-4" r="10" fill="#f2c14e"/><text class="n" y="0">5</text><text class="lab" y="26">TAP AT HOME, IT PLAYS</text></g>
+</svg></div>
+
+<div class="text">
+<table>
+<tr><td>made ahead</td><td>Each card is two thin sheets of washi with a tiny chip pressed between them, the same kind of chip that is in a contactless sticker. The chip holds one web link with its own number, and nothing is ever written to it after that. Cards are made in batches before the run, blank except for the title.</td></tr>
+<tr><td>at the front door</td><td>The blank card is your ticket. As it is handed to you, it is tapped on a small reader, which ties it to your show.</td></tr>
+<tr><td>the waking</td><td>The system records the piece your show wakes to and notes the all-time click count at that moment. Both are stored online, ready for every card from that show.</td></tr>
+<tr><td>at the bar</td><td>A host presses a wax seal onto your card, to mark that you have woken. It happens here, and not at a door, because sealing a whole show's cards takes time and this is where people have it.</td></tr>
+<tr><td>at home</td><td>Tap your phone to the card. Its link opens a quiet page that plays your piece and shows your click count. No app, and no printer anywhere.</td></tr>
+</table>
+<p><b>A simpler version:</b> print a code on the card to scan with the phone camera instead of the chip. No chips and no readers, but it loses the magic of just touching the card.</p>
+<p class="open"><b>Open questions.</b> Cost per card for every guest, every night, and the design of the wax seal.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>音</span></div>
+<h2>The Hum</h2>
+<div class="fr">a low tone beneath each room</div>
+<div class="art hum"><svg viewBox="0 0 900 250" role="img" aria-label="Three slow pulses: theta in the pool room, a slower delta in the tree room, and a faster alpha and theta crossover in the shadow of the dawn room"><style>.hum svg{display:block;width:100%;height:auto}.hum text{font-family:"Zen Kaku Gothic New",sans-serif;fill:#f1eadc}.hum path{fill:none;stroke-width:1.3}</style><rect width="900" height="250" fill="#050403"/>
+<text x="28" y="48" font-size="19">pool room</text><text x="28" y="70" font-size="15" opacity=".65">theta</text><path d="M250 50.0 L251 50.4 L252 51.2 L253 51.5 L254 50.5 L255 48.4 L256 46.4 L257 46.0 L258 48.0 L259 51.7 L260 55.4 L261 56.6 L262 54.3 L263 49.2 L264 43.7 L265 40.9 L266 42.8 L267 48.9 L268 56.3 L269 61.0 L270 60.2 L271 53.8 L272 44.8 L273 37.9 L274 37.0 L275 42.9 L276 53.0 L277 62.1 L278 65.3 L279 60.6 L280 50.0 L281 38.9 L282 33.2 L283 36.1 L284 46.4 L285 58.9 L286 67.2 L287 66.8 L288 57.6 L289 44.2 L290 33.5 L291 31.2 L292 38.6 L293 52.0 L294 64.6 L295 69.8 L296 64.7 L297 52.1 L298 38.3 L299 30.4 L300 32.7 L301 43.8 L302 58.1 L303 68.2 L304 68.9 L305 59.9 L306 45.9 L307 34.2 L308 30.7 L309 37.1 L310 50.0 L311 62.6 L312 68.5 L313 64.8 L314 53.8 L315 41.1 L316 33.3 L317 34.3 L318 43.1 L319 55.1 L320 64.0 L321 65.5 L322 59.1 L323 48.4 L324 39.2 L325 35.9 L326 39.8 L327 48.6 L328 57.5 L329 62.0 L330 60.2 L331 53.5 L332 45.6 L333 40.7 L334 40.8 L335 45.5 L336 51.8 L337 56.4 L338 57.3 L339 54.5 L340 50.0 L341 46.3 L342 45.1 L343 46.5 L344 49.2 L345 51.6 L346 52.4 L347 51.7 L348 50.5 L349 49.8 L350 50.0 L351 49.4 L352 49.3 L353 50.2 L354 51.9 L355 53.1 L356 52.8 L357 50.5 L358 47.1 L359 44.5 L360 44.6 L361 47.9 L362 53.0 L363 57.3 L364 58.1 L365 54.5 L366 48.0 L367 41.8 L368 39.3 L369 42.5 L370 50.0 L371 58.2 L372 62.7 L373 60.7 L374 52.8 L375 42.9 L376 36.1 L377 36.3 L378 43.7 L379 54.9 L380 64.0 L381 66.2 L382 59.9 L383 48.2 L384 37.0 L385 32.2 L386 36.6 L387 48.1 L388 60.9 L389 68.4 L390 66.5 L391 55.9 L392 42.1 L393 32.2 L394 31.3 L395 40.1 L396 54.1 L397 66.1 L398 69.9 L399 63.4 L400 50.0 L401 36.6 L402 30.1 L403 33.9 L404 45.9 L405 59.9 L406 68.7 L407 67.8 L408 57.9 L409 44.1 L410 33.5 L411 31.6 L412 39.1 L413 51.9 L414 63.4 L415 67.8 L416 63.0 L417 51.8 L418 40.1 L419 33.8 L420 36.0 L421 45.1 L422 56.3 L423 63.7 L424 63.9 L425 57.1 L426 47.2 L427 39.3 L428 37.3 L429 41.8 L430 50.0 L431 57.5 L432 60.7 L433 58.2 L434 52.0 L435 45.5 L436 41.9 L437 42.7 L438 47.0 L439 52.1 L440 55.4 L441 55.5 L442 52.9 L443 49.5 L444 47.2 L445 46.9 L446 48.1 L447 49.8 L448 50.7 L449 50.6 L450 50.0 L451 50.2 L452 49.5 L453 48.3 L454 47.6 L455 48.4 L456 50.8 L457 53.5 L458 54.9 L459 53.7 L460 50.0 L461 45.5 L462 42.7 L463 43.6 L464 48.2 L465 54.5 L466 59.2 L467 59.3 L468 54.4 L469 46.5 L470 39.8 L471 38.0 L472 42.5 L473 51.4 L474 60.2 L475 64.1 L476 60.8 L477 51.6 L478 40.9 L479 34.5 L480 36.0 L481 44.9 L482 56.9 L483 65.7 L484 66.7 L485 58.9 L486 46.2 L487 35.2 L488 31.5 L489 37.4 L490 50.0 L491 62.9 L492 69.3 L493 65.8 L494 54.1 L495 40.1 L496 31.1 L497 31.8 L498 41.9 L499 56.2 L500 67.3 L501 69.6 L502 61.7 L503 47.9 L504 35.3 L505 30.2 L506 35.4 L507 48.0 L508 61.4 L509 68.8 L510 66.5 L511 55.8 L512 42.4 L513 33.2 L514 32.8 L515 41.1 L516 53.6 L517 63.9 L518 66.8 L519 61.1 L520 50.0 L521 39.4 L522 34.7 L523 37.9 L524 47.0 L525 57.1 L526 63.0 L527 62.1 L528 55.2 L529 46.2 L530 39.8 L531 39.0 L532 43.7 L533 51.1 L534 57.2 L535 59.1 L536 56.3 L537 50.8 L538 45.7 L539 43.4 L540 44.6 L541 48.3 L542 52.0 L543 54.0 L544 53.6 L545 51.6 L546 49.5 L547 48.5 L548 48.8 L549 49.6 L550 50.0 L551 50.4 L552 51.2 L553 51.5 L554 50.5 L555 48.4 L556 46.4 L557 46.0 L558 48.0 L559 51.7 L560 55.4 L561 56.6 L562 54.3 L563 49.2 L564 43.7 L565 40.9 L566 42.8 L567 48.9 L568 56.3 L569 61.0 L570 60.2 L571 53.8 L572 44.8 L573 37.9 L574 37.0 L575 42.9 L576 53.0 L577 62.1 L578 65.3 L579 60.6 L580 50.0 L581 38.9 L582 33.2 L583 36.1 L584 46.4 L585 58.9 L586 67.2 L587 66.8 L588 57.6 L589 44.2 L590 33.5 L591 31.2 L592 38.6 L593 52.0 L594 64.6 L595 69.8 L596 64.7 L597 52.1 L598 38.3 L599 30.4 L600 32.7 L601 43.8 L602 58.1 L603 68.2 L604 68.9 L605 59.9 L606 45.9 L607 34.2 L608 30.7 L609 37.1 L610 50.0 L611 62.6 L612 68.5 L613 64.8 L614 53.8 L615 41.1 L616 33.3 L617 34.3 L618 43.1 L619 55.1 L620 64.0 L621 65.5 L622 59.1 L623 48.4 L624 39.2 L625 35.9 L626 39.8 L627 48.6 L628 57.5 L629 62.0 L630 60.2 L631 53.5 L632 45.6 L633 40.7 L634 40.8 L635 45.5 L636 51.8 L637 56.4 L638 57.3 L639 54.5 L640 50.0 L641 46.3 L642 45.1 L643 46.5 L644 49.2 L645 51.6 L646 52.4 L647 51.7 L648 50.5 L649 49.8 L650 50.0 L651 49.4 L652 49.3 L653 50.2 L654 51.9 L655 53.1 L656 52.8 L657 50.5 L658 47.1 L659 44.5 L660 44.6 L661 47.9 L662 53.0 L663 57.3 L664 58.1 L665 54.5 L666 48.0 L667 41.8 L668 39.3 L669 42.5 L670 50.0 L671 58.2 L672 62.7 L673 60.7 L674 52.8 L675 42.9 L676 36.1 L677 36.3 L678 43.7 L679 54.9 L680 64.0 L681 66.2 L682 59.9 L683 48.2 L684 37.0 L685 32.2 L686 36.6 L687 48.1 L688 60.9 L689 68.4 L690 66.5 L691 55.9 L692 42.1 L693 32.2 L694 31.3 L695 40.1 L696 54.1 L697 66.1 L698 69.9 L699 63.4 L700 50.0 L701 36.6 L702 30.1 L703 33.9 L704 45.9 L705 59.9 L706 68.7 L707 67.8 L708 57.9 L709 44.1 L710 33.5 L711 31.6 L712 39.1 L713 51.9 L714 63.4 L715 67.8 L716 63.0 L717 51.8 L718 40.1 L719 33.8 L720 36.0 L721 45.1 L722 56.3 L723 63.7 L724 63.9 L725 57.1 L726 47.2 L727 39.3 L728 37.3 L729 41.8 L730 50.0 L731 57.5 L732 60.7 L733 58.2 L734 52.0 L735 45.5 L736 41.9 L737 42.7 L738 47.0 L739 52.1 L740 55.4 L741 55.5 L742 52.9 L743 49.5 L744 47.2 L745 46.9 L746 48.1 L747 49.8 L748 50.7 L749 50.6 L750 50.0 L751 50.2 L752 49.5 L753 48.3 L754 47.6 L755 48.4 L756 50.8 L757 53.5 L758 54.9 L759 53.7 L760 50.0 L761 45.5 L762 42.7 L763 43.6 L764 48.2 L765 54.5 L766 59.2 L767 59.3 L768 54.4 L769 46.5 L770 39.8 L771 38.0 L772 42.5 L773 51.4 L774 60.2 L775 64.1 L776 60.8 L777 51.6 L778 40.9 L779 34.5 L780 36.0 L781 44.9 L782 56.9 L783 65.7 L784 66.7 L785 58.9 L786 46.2 L787 35.2 L788 31.5 L789 37.4 L790 50.0 L791 62.9 L792 69.3 L793 65.8 L794 54.1 L795 40.1 L796 31.1 L797 31.8 L798 41.9 L799 56.2 L800 67.3 L801 69.6 L802 61.7 L803 47.9 L804 35.3 L805 30.2 L806 35.4 L807 48.0 L808 61.4 L809 68.8 L810 66.5 L811 55.8 L812 42.4 L813 33.2 L814 32.8 L815 41.1 L816 53.6 L817 63.9 L818 66.8 L819 61.1 L820 50.0 L821 39.4 L822 34.7 L823 37.9 L824 47.0 L825 57.1 L826 63.0 L827 62.1 L828 55.2 L829 46.2 L830 39.8 L831 39.0 L832 43.7 L833 51.1 L834 57.2 L835 59.1 L836 56.3 L837 50.8 L838 45.7 L839 43.4 L840 44.6 L841 48.3 L842 52.0 L843 54.0 L844 53.6 L845 51.6 L846 49.5 L847 48.5 L848 48.8 L849 49.6 L850 50.0" stroke="#f2c14e"/>
+<text x="28" y="123" font-size="19">tree room</text><text x="28" y="145" font-size="15" opacity=".65">delta</text><path d="M250 125.0 L251 125.1 L252 125.4 L253 125.5 L254 125.2 L255 124.5 L256 123.8 L257 123.7 L258 124.3 L259 125.6 L260 126.8 L261 127.2 L262 126.5 L263 124.7 L264 122.8 L265 121.9 L266 122.5 L267 124.6 L268 127.2 L269 128.9 L270 128.6 L271 126.3 L272 123.1 L273 120.6 L274 120.3 L275 122.4 L276 126.1 L277 129.5 L278 130.7 L279 129.0 L280 125.0 L281 120.7 L282 118.5 L283 119.5 L284 123.6 L285 128.6 L286 132.0 L287 131.9 L288 128.2 L289 122.5 L290 118.0 L291 116.9 L292 120.0 L293 125.9 L294 131.6 L295 134.1 L296 131.9 L297 126.0 L298 119.3 L299 115.4 L300 116.3 L301 121.9 L302 129.2 L303 134.6 L304 135.2 L305 130.4 L306 122.7 L307 115.9 L308 113.6 L309 117.2 L310 125.0 L311 133.0 L312 137.0 L313 134.9 L314 127.6 L315 118.7 L316 112.9 L317 113.2 L318 119.7 L319 129.1 L320 136.6 L321 138.2 L322 133.0 L323 123.6 L324 114.6 L325 110.9 L326 114.4 L327 123.5 L328 133.6 L329 139.4 L330 137.9 L331 129.6 L332 118.8 L333 111.0 L334 110.3 L335 117.2 L336 128.3 L337 137.8 L338 140.8 L339 135.7 L340 125.0 L341 114.1 L342 108.7 L343 111.6 L344 121.5 L345 133.4 L346 141.1 L347 140.5 L348 132.0 L349 119.7 L350 110.0 L351 108.0 L352 114.7 L353 126.8 L354 138.2 L355 142.8 L356 138.3 L357 126.9 L358 114.4 L359 107.2 L360 109.2 L361 119.3 L362 132.5 L363 141.9 L364 142.7 L365 134.3 L366 121.1 L367 109.8 L368 106.2 L369 112.3 L370 125.0 L371 137.8 L372 144.0 L373 140.5 L374 129.0 L375 115.3 L376 106.6 L377 107.3 L378 117.1 L379 131.0 L380 141.9 L381 144.2 L382 136.5 L383 122.9 L384 110.3 L385 105.2 L386 110.3 L387 122.9 L388 136.7 L389 144.4 L390 142.2 L391 131.2 L392 116.9 L393 106.8 L394 106.0 L395 115.0 L396 129.2 L397 141.2 L398 144.9 L399 138.4 L400 125.0 L401 111.6 L402 105.1 L403 108.8 L404 120.8 L405 135.0 L406 144.0 L407 143.2 L408 133.1 L409 118.8 L410 107.8 L411 105.6 L412 113.3 L413 127.1 L414 139.7 L415 144.8 L416 139.7 L417 127.1 L418 113.5 L419 105.8 L420 108.1 L421 119.0 L422 132.9 L423 142.7 L424 143.4 L425 134.7 L426 121.0 L427 109.5 L428 106.0 L429 112.2 L430 125.0 L431 137.7 L432 143.8 L433 140.2 L434 128.9 L435 115.7 L436 107.3 L437 108.1 L438 117.5 L439 130.7 L440 140.8 L441 142.8 L442 135.6 L443 123.1 L444 111.7 L445 107.2 L446 111.8 L447 123.2 L448 135.3 L449 142.0 L450 140.0 L451 130.3 L452 118.0 L453 109.5 L454 108.9 L455 116.6 L456 128.5 L457 138.4 L458 141.3 L459 135.9 L460 125.0 L461 114.3 L462 109.2 L463 112.2 L464 121.7 L465 132.8 L466 139.7 L467 139.0 L468 131.2 L469 120.4 L470 112.1 L471 110.6 L472 116.4 L473 126.5 L474 135.6 L475 139.1 L476 135.4 L477 126.4 L478 117.0 L479 111.8 L480 113.4 L481 120.9 L482 130.3 L483 136.8 L484 137.1 L485 131.3 L486 122.4 L487 115.1 L488 113.0 L489 117.0 L490 125.0 L491 132.8 L492 136.4 L493 134.1 L494 127.3 L495 119.6 L496 114.8 L497 115.4 L498 120.8 L499 128.1 L500 133.7 L501 134.6 L502 130.7 L503 124.0 L504 118.1 L505 115.9 L506 118.4 L507 124.1 L508 130.0 L509 133.1 L510 132.0 L511 127.5 L512 121.8 L513 118.1 L514 118.0 L515 121.4 L516 126.4 L517 130.5 L518 131.5 L519 129.3 L520 125.0 L521 121.0 L522 119.3 L523 120.5 L524 123.9 L525 127.6 L526 129.7 L527 129.4 L528 126.9 L529 123.7 L530 121.4 L531 121.1 L532 122.8 L533 125.4 L534 127.5 L535 128.1 L536 127.2 L537 125.3 L538 123.5 L539 122.8 L540 123.2 L541 124.4 L542 125.7 L543 126.3 L544 126.2 L545 125.5 L546 124.8 L547 124.5 L548 124.6 L549 124.9 L550 125.0 L551 125.1 L552 125.4 L553 125.5 L554 125.2 L555 124.5 L556 123.8 L557 123.7 L558 124.3 L559 125.6 L560 126.8 L561 127.2 L562 126.5 L563 124.7 L564 122.8 L565 121.9 L566 122.5 L567 124.6 L568 127.2 L569 128.9 L570 128.6 L571 126.3 L572 123.1 L573 120.6 L574 120.3 L575 122.4 L576 126.1 L577 129.5 L578 130.7 L579 129.0 L580 125.0 L581 120.7 L582 118.5 L583 119.5 L584 123.6 L585 128.6 L586 132.0 L587 131.9 L588 128.2 L589 122.5 L590 118.0 L591 116.9 L592 120.0 L593 125.9 L594 131.6 L595 134.1 L596 131.9 L597 126.0 L598 119.3 L599 115.4 L600 116.3 L601 121.9 L602 129.2 L603 134.6 L604 135.2 L605 130.4 L606 122.7 L607 115.9 L608 113.6 L609 117.2 L610 125.0 L611 133.0 L612 137.0 L613 134.9 L614 127.6 L615 118.7 L616 112.9 L617 113.2 L618 119.7 L619 129.1 L620 136.6 L621 138.2 L622 133.0 L623 123.6 L624 114.6 L625 110.9 L626 114.4 L627 123.5 L628 133.6 L629 139.4 L630 137.9 L631 129.6 L632 118.8 L633 111.0 L634 110.3 L635 117.2 L636 128.3 L637 137.8 L638 140.8 L639 135.7 L640 125.0 L641 114.1 L642 108.7 L643 111.6 L644 121.5 L645 133.4 L646 141.1 L647 140.5 L648 132.0 L649 119.7 L650 110.0 L651 108.0 L652 114.7 L653 126.8 L654 138.2 L655 142.8 L656 138.3 L657 126.9 L658 114.4 L659 107.2 L660 109.2 L661 119.3 L662 132.5 L663 141.9 L664 142.7 L665 134.3 L666 121.1 L667 109.8 L668 106.2 L669 112.3 L670 125.0 L671 137.8 L672 144.0 L673 140.5 L674 129.0 L675 115.3 L676 106.6 L677 107.3 L678 117.1 L679 131.0 L680 141.9 L681 144.2 L682 136.5 L683 122.9 L684 110.3 L685 105.2 L686 110.3 L687 122.9 L688 136.7 L689 144.4 L690 142.2 L691 131.2 L692 116.9 L693 106.8 L694 106.0 L695 115.0 L696 129.2 L697 141.2 L698 144.9 L699 138.4 L700 125.0 L701 111.6 L702 105.1 L703 108.8 L704 120.8 L705 135.0 L706 144.0 L707 143.2 L708 133.1 L709 118.8 L710 107.8 L711 105.6 L712 113.3 L713 127.1 L714 139.7 L715 144.8 L716 139.7 L717 127.1 L718 113.5 L719 105.8 L720 108.1 L721 119.0 L722 132.9 L723 142.7 L724 143.4 L725 134.7 L726 121.0 L727 109.5 L728 106.0 L729 112.2 L730 125.0 L731 137.7 L732 143.8 L733 140.2 L734 128.9 L735 115.7 L736 107.3 L737 108.1 L738 117.5 L739 130.7 L740 140.8 L741 142.8 L742 135.6 L743 123.1 L744 111.7 L745 107.2 L746 111.8 L747 123.2 L748 135.3 L749 142.0 L750 140.0 L751 130.3 L752 118.0 L753 109.5 L754 108.9 L755 116.6 L756 128.5 L757 138.4 L758 141.3 L759 135.9 L760 125.0 L761 114.3 L762 109.2 L763 112.2 L764 121.7 L765 132.8 L766 139.7 L767 139.0 L768 131.2 L769 120.4 L770 112.1 L771 110.6 L772 116.4 L773 126.5 L774 135.6 L775 139.1 L776 135.4 L777 126.4 L778 117.0 L779 111.8 L780 113.4 L781 120.9 L782 130.3 L783 136.8 L784 137.1 L785 131.3 L786 122.4 L787 115.1 L788 113.0 L789 117.0 L790 125.0 L791 132.8 L792 136.4 L793 134.1 L794 127.3 L795 119.6 L796 114.8 L797 115.4 L798 120.8 L799 128.1 L800 133.7 L801 134.6 L802 130.7 L803 124.0 L804 118.1 L805 115.9 L806 118.4 L807 124.1 L808 130.0 L809 133.1 L810 132.0 L811 127.5 L812 121.8 L813 118.1 L814 118.0 L815 121.4 L816 126.4 L817 130.5 L818 131.5 L819 129.3 L820 125.0 L821 121.0 L822 119.3 L823 120.5 L824 123.9 L825 127.6 L826 129.7 L827 129.4 L828 126.9 L829 123.7 L830 121.4 L831 121.1 L832 122.8 L833 125.4 L834 127.5 L835 128.1 L836 127.2 L837 125.3 L838 123.5 L839 122.8 L840 123.2 L841 124.4 L842 125.7 L843 126.3 L844 126.2 L845 125.5 L846 124.8 L847 124.5 L848 124.6 L849 124.9 L850 125.0" stroke="#d9583f"/>
+<text x="28" y="198" font-size="19">dawn room</text><text x="28" y="220" font-size="15" opacity=".65">alpha and theta</text><path d="M250 200.0 L251 200.6 L252 201.7 L253 202.0 L254 200.7 L255 197.9 L256 195.3 L257 194.7 L258 197.3 L259 202.3 L260 207.0 L261 208.7 L262 205.7 L263 198.9 L264 191.8 L265 188.2 L266 190.8 L267 198.6 L268 208.0 L269 214.0 L270 212.9 L271 204.8 L272 193.5 L273 185.0 L274 183.9 L275 191.3 L276 203.7 L277 214.6 L278 218.3 L279 212.5 L280 200.0 L281 187.1 L282 180.6 L283 184.1 L284 195.9 L285 209.9 L286 219.0 L287 218.3 L288 208.1 L289 193.8 L290 182.8 L291 180.6 L292 188.5 L293 202.0 L294 214.3 L295 219.0 L296 213.9 L297 201.9 L298 189.4 L299 182.7 L300 185.0 L301 194.8 L302 206.7 L303 214.6 L304 214.7 L305 207.4 L306 197.0 L307 188.9 L308 187.0 L309 191.7 L310 200.0 L311 207.4 L312 210.3 L313 207.8 L314 201.8 L315 195.9 L316 193.0 L317 194.0 L318 197.6 L319 201.5 L320 203.6 L321 203.3 L322 201.5 L323 199.8 L324 199.4 L325 200.0 L326 199.4 L327 199.8 L328 201.5 L329 203.3 L330 203.6 L331 201.5 L332 197.6 L333 194.0 L334 193.0 L335 195.9 L336 201.8 L337 207.8 L338 210.3 L339 207.4 L340 200.0 L341 191.7 L342 187.0 L343 188.9 L344 197.0 L345 207.4 L346 214.7 L347 214.6 L348 206.7 L349 194.8 L350 185.0 L351 182.7 L352 189.4 L353 201.9 L354 213.9 L355 219.0 L356 214.3 L357 202.0 L358 188.5 L359 180.6 L360 182.8 L361 193.8 L362 208.1 L363 218.3 L364 219.0 L365 209.9 L366 195.9 L367 184.1 L368 180.6 L369 187.1 L370 200.0 L371 212.5 L372 218.3 L373 214.6 L374 203.7 L375 191.3 L376 183.9 L377 185.0 L378 193.5 L379 204.8 L380 212.9 L381 214.0 L382 208.0 L383 198.6 L384 190.8 L385 188.2 L386 191.8 L387 198.9 L388 205.7 L389 208.7 L390 207.0 L391 202.3 L392 197.3 L393 194.7 L394 195.3 L395 197.9 L396 200.7 L397 202.0 L398 201.7 L399 200.6 L400 200.0 L401 199.4 L402 198.3 L403 198.0 L404 199.3 L405 202.1 L406 204.7 L407 205.3 L408 202.7 L409 197.7 L410 193.0 L411 191.3 L412 194.3 L413 201.1 L414 208.2 L415 211.8 L416 209.2 L417 201.4 L418 192.0 L419 186.0 L420 187.1 L421 195.2 L422 206.5 L423 215.0 L424 216.1 L425 208.7 L426 196.3 L427 185.4 L428 181.7 L429 187.5 L430 200.0 L431 212.9 L432 219.4 L433 215.9 L434 204.1 L435 190.1 L436 181.0 L437 181.7 L438 191.9 L439 206.2 L440 217.2 L441 219.4 L442 211.5 L443 198.0 L444 185.7 L445 181.0 L446 186.1 L447 198.1 L448 210.6 L449 217.3 L450 215.0 L451 205.2 L452 193.3 L453 185.4 L454 185.3 L455 192.6 L456 203.0 L457 211.1 L458 213.0 L459 208.3 L460 200.0 L461 192.6 L462 189.7 L463 192.2 L464 198.2 L465 204.1 L466 207.0 L467 206.0 L468 202.4 L469 198.5 L470 196.4 L471 196.7 L472 198.5 L473 200.2 L474 200.6 L475 200.0 L476 200.6 L477 200.2 L478 198.5 L479 196.7 L480 196.4 L481 198.5 L482 202.4 L483 206.0 L484 207.0 L485 204.1 L486 198.2 L487 192.2 L488 189.7 L489 192.6 L490 200.0 L491 208.3 L492 213.0 L493 211.1 L494 203.0 L495 192.6 L496 185.3 L497 185.4 L498 193.3 L499 205.2 L500 215.0 L501 217.3 L502 210.6 L503 198.1 L504 186.1 L505 181.0 L506 185.7 L507 198.0 L508 211.5 L509 219.4 L510 217.2 L511 206.2 L512 191.9 L513 181.7 L514 181.0 L515 190.1 L516 204.1 L517 215.9 L518 219.4 L519 212.9 L520 200.0 L521 187.5 L522 181.7 L523 185.4 L524 196.3 L525 208.7 L526 216.1 L527 215.0 L528 206.5 L529 195.2 L530 187.1 L531 186.0 L532 192.0 L533 201.4 L534 209.2 L535 211.8 L536 208.2 L537 201.1 L538 194.3 L539 191.3 L540 193.0 L541 197.7 L542 202.7 L543 205.3 L544 204.7 L545 202.1 L546 199.3 L547 198.0 L548 198.3 L549 199.4 L550 200.0 L551 200.6 L552 201.7 L553 202.0 L554 200.7 L555 197.9 L556 195.3 L557 194.7 L558 197.3 L559 202.3 L560 207.0 L561 208.7 L562 205.7 L563 198.9 L564 191.8 L565 188.2 L566 190.8 L567 198.6 L568 208.0 L569 214.0 L570 212.9 L571 204.8 L572 193.5 L573 185.0 L574 183.9 L575 191.3 L576 203.7 L577 214.6 L578 218.3 L579 212.5 L580 200.0 L581 187.1 L582 180.6 L583 184.1 L584 195.9 L585 209.9 L586 219.0 L587 218.3 L588 208.1 L589 193.8 L590 182.8 L591 180.6 L592 188.5 L593 202.0 L594 214.3 L595 219.0 L596 213.9 L597 201.9 L598 189.4 L599 182.7 L600 185.0 L601 194.8 L602 206.7 L603 214.6 L604 214.7 L605 207.4 L606 197.0 L607 188.9 L608 187.0 L609 191.7 L610 200.0 L611 207.4 L612 210.3 L613 207.8 L614 201.8 L615 195.9 L616 193.0 L617 194.0 L618 197.6 L619 201.5 L620 203.6 L621 203.3 L622 201.5 L623 199.8 L624 199.4 L625 200.0 L626 199.4 L627 199.8 L628 201.5 L629 203.3 L630 203.6 L631 201.5 L632 197.6 L633 194.0 L634 193.0 L635 195.9 L636 201.8 L637 207.8 L638 210.3 L639 207.4 L640 200.0 L641 191.7 L642 187.0 L643 188.9 L644 197.0 L645 207.4 L646 214.7 L647 214.6 L648 206.7 L649 194.8 L650 185.0 L651 182.7 L652 189.4 L653 201.9 L654 213.9 L655 219.0 L656 214.3 L657 202.0 L658 188.5 L659 180.6 L660 182.8 L661 193.8 L662 208.1 L663 218.3 L664 219.0 L665 209.9 L666 195.9 L667 184.1 L668 180.6 L669 187.1 L670 200.0 L671 212.5 L672 218.3 L673 214.6 L674 203.7 L675 191.3 L676 183.9 L677 185.0 L678 193.5 L679 204.8 L680 212.9 L681 214.0 L682 208.0 L683 198.6 L684 190.8 L685 188.2 L686 191.8 L687 198.9 L688 205.7 L689 208.7 L690 207.0 L691 202.3 L692 197.3 L693 194.7 L694 195.3 L695 197.9 L696 200.7 L697 202.0 L698 201.7 L699 200.6 L700 200.0 L701 199.4 L702 198.3 L703 198.0 L704 199.3 L705 202.1 L706 204.7 L707 205.3 L708 202.7 L709 197.7 L710 193.0 L711 191.3 L712 194.3 L713 201.1 L714 208.2 L715 211.8 L716 209.2 L717 201.4 L718 192.0 L719 186.0 L720 187.1 L721 195.2 L722 206.5 L723 215.0 L724 216.1 L725 208.7 L726 196.3 L727 185.4 L728 181.7 L729 187.5 L730 200.0 L731 212.9 L732 219.4 L733 215.9 L734 204.1 L735 190.1 L736 181.0 L737 181.7 L738 191.9 L739 206.2 L740 217.2 L741 219.4 L742 211.5 L743 198.0 L744 185.7 L745 181.0 L746 186.1 L747 198.1 L748 210.6 L749 217.3 L750 215.0 L751 205.2 L752 193.3 L753 185.4 L754 185.3 L755 192.6 L756 203.0 L757 211.1 L758 213.0 L759 208.3 L760 200.0 L761 192.6 L762 189.7 L763 192.2 L764 198.2 L765 204.1 L766 207.0 L767 206.0 L768 202.4 L769 198.5 L770 196.4 L771 196.7 L772 198.5 L773 200.2 L774 200.6 L775 200.0 L776 200.6 L777 200.2 L778 198.5 L779 196.7 L780 196.4 L781 198.5 L782 202.4 L783 206.0 L784 207.0 L785 204.1 L786 198.2 L787 192.2 L788 189.7 L789 192.6 L790 200.0 L791 208.3 L792 213.0 L793 211.1 L794 203.0 L795 192.6 L796 185.3 L797 185.4 L798 193.3 L799 205.2 L800 215.0 L801 217.3 L802 210.6 L803 198.1 L804 186.1 L805 181.0 L806 185.7 L807 198.0 L808 211.5 L809 219.4 L810 217.2 L811 206.2 L812 191.9 L813 181.7 L814 181.0 L815 190.1 L816 204.1 L817 215.9 L818 219.4 L819 212.9 L820 200.0 L821 187.5 L822 181.7 L823 185.4 L824 196.3 L825 208.7 L826 216.1 L827 215.0 L828 206.5 L829 195.2 L830 187.1 L831 186.0 L832 192.0 L833 201.4 L834 209.2 L835 211.8 L836 208.2 L837 201.1 L838 194.3 L839 191.3 L840 193.0 L841 197.7 L842 202.7 L843 205.3 L844 204.7 L845 202.1 L846 199.3 L847 198.0 L848 198.3 L849 199.4 L850 200.0" stroke="#ffe2a0"/>
+</svg></div>
+<div class="text">
+<p>Cedd's idea: beneath the sound design in every room, so low you may not notice it, there is a soft hum with a slow pulse inside it. These are binaural beats, each tuned to a different stage of the night.</p>
+<table>
+<tr><td>the pool room</td><td>theta, the drowsy state just before sleep, as people wind down</td></tr>
+<tr><td>the tree room</td><td>delta, the slowest, the rhythm of deep sleep</td></tr>
+<tr><td>the dawn room</td><td>where alpha and theta cross over, the edge between dreaming and awake</td></tr>
+</table>
+<p>Classic binaural beats are heard on headphones, with a slightly different tone in each ear. Here both tones play in the room and beat against each other in the air, so the pulse is something everyone shares.</p>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>問</span></div>
+<h2>Still Open</h2>
+<div class="fr">to decide before pricing</div>
+<div class="text">
+<table>
+<tr><td>shows a night</td><td>Decided: four, at six, seven, eight and nine. Doors open at five and close at eleven. The nine o'clock guests get a little under an hour at the bar.</td></tr>
+<tr><td>guests a show</td><td>250 as the estimate, 300 sold out. To settle: how many futons really fit around the tree.</td></tr>
+<tr><td>loading in</td><td>Can 300 people be lying down, in the dark, in fifteen minutes? Something to test early.</td></tr>
+<tr><td>phones</td><td>Decided: guests keep their phones and can take photos and videos. No flash in any room, and no phones in the tree room.</td></tr>
+<tr><td>bags and coats</td><td>TBD: should there be a bag and coat check, or not? Without one, the door is quicker, needs fewer staff, and there is no queue at the end. With one, nobody carries bags into the dark or lies down beside them.</td></tr>
+<tr><td>rooms</td><td>TBD until we choose a stage. The pool room, the tree room and the dawn room each need to hold a full show of 300: standing, lying down, and standing.</td></tr>
+<tr><td>the morning</td><td>TBD: how fast the light rises, so people leave on their own.</td></tr>
+<tr><td>staff</td><td>Door, tea counter, tree ushers, waking guide, wax seals, bar and breakfast, shop: who and how many.</td></tr>
+</table>
+</div>
+</div></section>
+
+<section class="plate"><div class="frame">
+<div class="num" lang="ja"><span>工</span></div>
+<h2>Before the Stage</h2>
+<div class="fr">the road there, in milestones</div>
+<div class="text">
+<p>Every week on a soundstage costs money before a single ticket is sold. So the night gets built small first.</p>
+<p>Zack takes an artist studio, about 1,000 to 1,500 square feet, and builds a working miniature: a small pool, the Geiger counter lantern, a smaller tree, a handful of futons and the music, all running together. When the whole night works at that scale, the stage only has to hold the big build: the tree, the pools, the rooms.</p>
+<p>That also shapes the money. Investors commit up front, and each piece is called only when its milestone is reached:</p>
+<table>
+<tr><td>one</td><td>the studio prototype: the tech and the feeling, working in a small room</td></tr>
+<tr><td>two</td><td>the soundstage build: the full-size rooms</td></tr>
+<tr><td>three</td><td>opening night</td></tr>
+</table>
+</div>
+</div></section>
+</main>
+<script>
+(() => {
+const cv = document.getElementById('plan'), cx = cv.getContext('2d');
+const W = 900, H = 600, OY = 40;
+const $ = id => document.getElementById(id);
+const rand = (a, b) => a + Math.random() * (b - a);
+const gauss = () => { let u = 0, v = 0; while (!u) u = Math.random(); while (!v) v = Math.random(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+
+/* ---- the floor ---- */
+const R = {
+  door: { x: 18, y: 230, w: 82, h: 110, name: 'door' },
+  pool: { x: 118, y: 50, w: 230, h: 460, name: 'room 1\nthe pool room' },
+  tree: { x: 366, y: 30, w: 328, h: 500, name: 'room 2\nthe tree room' },
+  shop: { x: 712, y: 480, w: 172, h: 50, name: 'the shop' },
+  morn: { x: 712, y: 30, w: 172, h: 440, name: 'room 3A\nthe shadow of the dawn' }
+};
+const poolC = { x: 233, y: 280 }, treeC = { x: 530, y: 288 };
+const lanternA = { x: 233, y: 150 }, lanternB = { x: 798, y: 104 };
+/* the glass line: lantern one, over the tree, to the dawn lantern */
+const LINE = [lanternA, { x: 233, y: 70 }, { x: 530, y: 70 }, treeC, { x: 703, y: 104 }, lanternB];
+const segLen = LINE.slice(1).map((p, i) => Math.hypot(p.x - LINE[i].x, p.y - LINE[i].y));
+const lineLen = segLen.reduce((a, b) => a + b, 0);
+const along = d => { for (let i = 0; i < segLen.length; i++) { if (d <= segLen[i]) { const k = d / segLen[i]; return { x: LINE[i].x + (LINE[i + 1].x - LINE[i].x) * k, y: LINE[i].y + (LINE[i + 1].y - LINE[i].y) * k }; } d -= segLen[i]; } return lanternB; };
+/* futons: 300 places in rings around the tree */
+const FUT = [];
+[[62, 28], [81, 38], [100, 46], [119, 54], [138, 62], [156, 72]].forEach(([r, n]) => {
+  for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2 + r; FUT.push({ x: treeC.x + Math.cos(a) * r * .98, y: treeC.y + Math.sin(a) * r * 1.38, who: null }); }
+});
+const COUCH = [[132, 90, 40, 12], [296, 90, 40, 12], [132, 470, 40, 12], [296, 470, 40, 12], [126, 260, 12, 40], [328, 260, 12, 40]];
+const DOORS = { poolIn: { x: 118, y: 285 }, treeIn: { x: 366, y: 285 }, mornIn: { x: 712, y: 220 } };
+
+const spotPool = () => { const a = rand(0, Math.PI * 2), r = rand(62, 104); return { x: poolC.x + Math.cos(a) * r, y: poolC.y + Math.sin(a) * r * 1.9 }; };
+const spotWake = () => ({ x: rand(724, 872), y: rand(124, 256) });
+const spotBar = () => ({ x: rand(724, 872), y: rand(318, 430) });
+
+/* ---- the night ---- */
+/* four tree shows: load in for 15 minutes, dream for 30, walk out into the dawn */
+const START = 17 * 60, CLOSE = 22.75 * 60, SHOWS = [18, 19, 20, 21].map(h => h * 60), LOAD = 15, DREAM = 30, OUT = 9, WAKE_AT = 55, WAKE = 10;
+let PER = 250, G, t, plan, total, playing = true, speed = 1, pulses = [], flashA = 0, flashB = 0;
+const reset = () => {
+  G = []; t = START; total = 0; FUT.forEach(f => f.who = null);
+  plan = [];
+  SHOWS.forEach(S => { const seats = FUT.map((_, i) => i).sort(() => Math.random() - .5); for (let i = 0; i < PER; i++) plan.push({ at: S - 60 + 56 * Math.pow(Math.random(), .75), S, seat: seats[i] }); });
+  plan.sort((a, b) => a.at - b.at);
+};
+reset();
+const wakingNow = () => SHOWS.find(S => t >= S + WAKE_AT && t < S + WAKE_AT + WAKE);
+const go = (g, p) => { g.tx = p.x; g.ty = p.y; };
+function step(dt) {
+  t += dt;
+  while (plan.length && plan[0].at <= t) {
+    const p = plan.shift(), g = { x: 4, y: rand(250, 320), s: 'door', until: t + rand(1, 2.5), S: p.S, f: FUT[p.seat] };
+    g.in = g.S + rand(0, LOAD - 2); g.out = g.S + LOAD + DREAM + rand(0, OUT);
+    go(g, { x: rand(34, 86), y: rand(246, 324) }); G.push(g); total++;
+  }
+  for (const g of G) {
+    if (g.s === 'door' && t >= g.until) { g.s = 'pool'; go(g, spotPool()); }
+    else if (g.s === 'pool' && t >= g.in) { g.s = 'tree'; g.f.who = g; go(g, g.f); }
+    else if (g.s === 'pool' && Math.random() < dt * .15) go(g, spotPool()); /* people wander round the water */
+    else if (g.s === 'tree' && t >= g.out) { g.f.who = null; g.s = 'waking'; go(g, spotWake()); }
+    else if (g.s === 'waking' && t >= g.S + WAKE_AT + WAKE) { g.s = 'morn'; g.until = t + Math.max(8, -Math.log(Math.random()) * 40); go(g, spotBar()); }
+    else if (g.s === 'morn' && (t >= g.until || (t >= CLOSE && Math.random() < dt * .4))) { g.s = 'out'; go(g, { x: 896, y: rand(496, 522) }); }
+  }
+  G = G.filter(g => !(g.s === 'out' && g.x > 890));
+}
+
+/* ---- drawing ---- */
+function room(r, glow) {
+  cx.fillStyle = glow ? `rgba(242,160,60,${.05 + glow * .12})` : 'rgba(241,234,220,.025)';
+  cx.strokeStyle = 'rgba(210,58,42,.75)'; cx.lineWidth = 1.2;
+  cx.beginPath(); cx.roundRect(r.x, r.y, r.w, r.h, 6); cx.fill(); cx.stroke();
+  if (!r.name) return;
+  cx.fillStyle = 'rgba(241,234,220,.6)'; cx.font = '500 11px "Zen Kaku Gothic New", sans-serif';
+  cx.textAlign = 'left'; r.name.split('\n').forEach((ln, i) => cx.fillText(ln.toUpperCase(), r.x + 10, r.y + 18 + i * 13));
+}
+function draw() {
+  cx.setTransform(1, 0, 0, 1, 0, 0);
+  cx.fillStyle = '#050403'; cx.fillRect(0, 0, W, H);
+  cx.translate(0, OY);
+  const ws = wakingNow(), wk = ws ? Math.sin(Math.min(1, (t - ws - WAKE_AT) / 4) * Math.PI / 2) : 0;
+  Object.values(R).forEach(r => room(r, r === R.morn ? wk : 0));
+  /* pool: one sunken step, water, low couches at the edges */
+  cx.strokeStyle = 'rgba(241,234,220,.14)'; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 52, 98, 0, 0, Math.PI * 2); cx.stroke();
+  cx.fillStyle = '#0b1416'; cx.beginPath(); cx.ellipse(poolC.x, poolC.y, 40, 78, 0, 0, Math.PI * 2); cx.fill();
+  const rp = (t * 2) % 1; cx.strokeStyle = `rgba(255,74,51,${.6 * (1 - rp)})`; cx.beginPath(); cx.ellipse(poolC.x, poolC.y + 20, 6 + rp * 30, (6 + rp * 30) * 1.8, 0, 0, Math.PI * 2); cx.stroke();
+  cx.fillStyle = 'rgba(160,110,60,.4)'; COUCH.forEach(c => { cx.beginPath(); cx.roundRect(c[0], c[1], c[2], c[3], 4); cx.fill(); });
+  /* tree */
+  cx.strokeStyle = 'rgba(160,110,60,.55)'; cx.lineWidth = 2;
+  for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2; cx.beginPath(); cx.moveTo(treeC.x, treeC.y); cx.lineTo(treeC.x + Math.cos(a) * 46, treeC.y + Math.sin(a) * 64); cx.stroke(); }
+  cx.lineWidth = 1; cx.fillStyle = '#2a3a1c'; cx.beginPath(); cx.ellipse(treeC.x, treeC.y, 18, 24, 0, 0, Math.PI * 2); cx.fill();
+  FUT.forEach(f => { cx.fillStyle = f.who ? 'rgba(241,234,220,.08)' : 'rgba(241,234,220,.30)'; cx.beginPath(); cx.arc(f.x, f.y, 2.2, 0, Math.PI * 2); cx.fill(); });
+  /* dawn wall at the front of the morning room, bar at the back */
+  const d = R.morn, g2 = cx.createLinearGradient(0, d.y + 30, 0, d.y + 62);
+  g2.addColorStop(0, `rgba(242,193,78,${.15 + wk * .85})`); g2.addColorStop(1, `rgba(210,58,42,${.1 + wk * .5})`);
+  cx.fillStyle = g2; cx.fillRect(d.x + 12, d.y + 38, d.w - 24, 30);
+  cx.fillStyle = 'rgba(20,30,34,.9)'; cx.fillRect(d.x + 12, d.y + 70, d.w - 24, 10);
+  cx.fillStyle = `rgba(242,193,78,${.08 + wk * .3})`; cx.fillRect(d.x + 12, d.y + 70, d.w - 24, 10);
+  cx.strokeStyle = 'rgba(210,58,42,.85)'; cx.lineWidth = 3; cx.beginPath(); for (let x = d.x; x <= d.x + d.w; x += 6) { const yy = 274 + Math.sin(x * .45) * 2; x === d.x ? cx.moveTo(x, yy) : cx.lineTo(x, yy); } cx.stroke(); cx.lineWidth = 1;
+  cx.fillStyle = 'rgba(241,234,220,.45)'; cx.font = '500 9px "Zen Kaku Gothic New", sans-serif'; cx.textAlign = 'right';
+  cx.fillText('3A · WAKING', d.x + d.w - 10, 262); cx.textAlign = 'center'; cx.fillStyle = 'rgba(210,58,42,.95)'; cx.fillText('CURTAIN', d.x + d.w / 2, 290); cx.textAlign = 'right'; cx.fillStyle = 'rgba(241,234,220,.45)'; cx.fillText('3B · NEW AWAKENING BAR', d.x + d.w - 10, 304);
+  cx.fillStyle = 'rgba(160,110,60,.45)'; cx.fillRect(d.x + 14, d.y + 418, d.w - 28, 12);
+  /* the glass line and its pulses */
+  cx.strokeStyle = 'rgba(255,74,51,.38)'; cx.lineWidth = 1.5; cx.beginPath(); LINE.forEach((p, i) => i ? cx.lineTo(p.x, p.y) : cx.moveTo(p.x, p.y)); cx.stroke(); cx.lineWidth = 1;
+  pulses.forEach(p => { /* a red streak with a tail, so it never reads as a guest */
+    for (let k = 9; k >= 0; k--) { const q = along(Math.max(0, p * lineLen - k * 6)); cx.fillStyle = `rgba(255,74,51,${1 - k * .1})`; if (!k) { cx.shadowColor = 'rgba(255,74,51,1)'; cx.shadowBlur = 16; } cx.beginPath(); cx.arc(q.x, q.y, k ? 3.2 - k * .22 : 4.6, 0, Math.PI * 2); cx.fill(); cx.shadowBlur = 0; }
+  });
+  [[lanternA, flashA], [lanternB, flashB]].forEach(([l, f]) => {
+    cx.fillStyle = `rgba(255,74,51,${.6 + f * .4})`; cx.shadowColor = 'rgba(255,74,51,1)'; cx.shadowBlur = 6 + f * 22;
+    cx.beginPath(); cx.roundRect(l.x - 6, l.y - 9, 12, 18, 4); cx.fill(); cx.shadowBlur = 0;
+  });
+  for (const g of G) {
+    cx.fillStyle = g.s === 'tree' ? 'rgba(242,193,78,.8)' : g.s === 'waking' ? 'rgba(255,236,190,1)' : 'rgba(242,193,78,.95)';
+    cx.beginPath(); cx.arc(g.x, g.y, g.s === 'tree' ? 2.2 : 2.4, 0, Math.PI * 2); cx.fill();
+  }
+}
+function move(realDt) {
+  const k = Math.min(1, realDt * 2.2);
+  for (const g of G) {
+    let tx = g.tx, ty = g.ty;
+    if (g.s === 'pool' && g.x < R.pool.x) { tx = DOORS.poolIn.x + 8; ty = DOORS.poolIn.y; }
+    if (g.s === 'tree' && g.x < R.tree.x) { tx = DOORS.treeIn.x + 8; ty = DOORS.treeIn.y; }
+    if (g.s === 'out' && g.y < R.shop.y + 6) { tx = 760; ty = R.shop.y + 26; } /* out through the shop */
+    if (g.s === 'waking' && g.x < R.morn.x) { tx = DOORS.mornIn.x + 8; ty = DOORS.mornIn.y; }
+    g.x += (tx - g.x) * k; g.y += (ty - g.y) * k;
+    if (Math.abs(tx - g.x) < 1.5 && Math.abs(ty - g.y) < 1.5 && (tx !== g.tx || ty !== g.ty)) { g.x = tx + 2; }
+  }
+  /* the Geiger heartbeat: real-time random clicks, one tube, both lanterns */
+  if (Math.random() < realDt / 1.6) { pulses.push(0); flashA = 1; }
+  pulses = pulses.map(p => p + realDt / 1.4).filter(p => { if (p >= 1) { flashB = 1; return false; } return true; });
+  flashA = Math.max(0, flashA - realDt * 2.5); flashB = Math.max(0, flashB - realDt * 2.5);
+}
+const fmt = m => { m = Math.floor(m); const h = Math.floor(m / 60), mi = m % 60, hh = ((h + 11) % 12) + 1; return `${hh}:${String(mi).padStart(2, '0')} ${h >= 12 && h < 24 ? 'pm' : 'am'}`; };
+function hud() {
+  const c = s => G.filter(g => g.s === s).length;
+  $('hClock').textContent = t >= CLOSE + 20 && !G.length ? 'night over' : fmt(t);
+  $('hTotal').textContent = total;
+  $('hPool').textContent = c('pool') + c('door');
+  $('hTree').textContent = `${c('tree')} / 300`;
+  $('hBar').textContent = c('morn') + c('waking');
+  $('hNext').textContent = (() => { const S = SHOWS.find(S => t < S); return S ? fmt(S) : 'last one'; })();
+}
+let last = performance.now(), visible = true;
+new IntersectionObserver(e => { visible = e[0].isIntersecting; }).observe(cv);
+function loop(now) {
+  const real = Math.min(.1, (now - last) / 1000); last = now;
+  if (playing && visible && t < 24 * 60) {
+    const mins = real * (speed === 1 ? 2 : 8), n = Math.ceil(mins / .25);
+    for (let i = 0; i < n; i++) step(mins / n);
+  }
+  if (visible) { move(real); draw(); hud(); }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+$('bPlay').onclick = e => { playing = !playing; e.target.setAttribute('aria-pressed', playing); e.target.textContent = playing ? 'playing' : 'paused'; };
+$('bFast').onclick = e => { speed = speed === 1 ? 4 : 1; e.target.setAttribute('aria-pressed', speed > 1); e.target.textContent = speed > 1 ? 'fast' : 'faster'; };
+$('bReset').onclick = () => reset();
+window.__sim = { set per(n) { PER = n; }, step, reset, move, get t() { return t; }, get G() { return G; }, FUT, get total() { return total; } };
+})();
+
+{
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const NS = 'http://www.w3.org/2000/svg';
+const $ = id => document.getElementById(id) || document.createElementNS('http://www.w3.org/2000/svg', 'g'); /* the walkthrough uses only some of these drawings */
+const el = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); return e; };
+const wait = m => -Math.log(1 - Math.random()) * m;
+const later = (node, ms) => setTimeout(() => node.remove(), ms);
+let sd = 7; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const GOLD = '#f2c14e';
+
+/* ---------- sound ---------- */
+let ac = null, on = false, rev = null, verb = null, master = null;
+const buildGraph = ctx => {
+  master = ctx.createGain(); master.gain.value = .9;
+  const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3;
+  master.connect(comp); comp.connect(ctx.destination);
+  /* short echo, as before */
+  const d = ctx.createDelay(1), fb = ctx.createGain(), lp = ctx.createBiquadFilter();
+  d.delayTime.value = .29; fb.gain.value = .32; lp.type = 'lowpass'; lp.frequency.value = 2200;
+  d.connect(lp); lp.connect(fb); fb.connect(d); lp.connect(master); rev = d;
+  /* a long dark stone-room reverb, synthesized: about 5 seconds */
+  const sr = ctx.sampleRate, len = Math.floor(sr * 3.9), pre = Math.floor(sr * .025), ir = ctx.createBuffer(2, len, sr);
+  for (let ch = 0; ch < 2; ch++) {
+    const data = ir.getChannelData(ch); let lpv = 0;
+    for (let i = 0; i < len; i++) {
+      const k = i / len, white = Math.random() * 2 - 1, damp = .35 + .6 * k;
+      lpv += (white - lpv) * (1 - damp);
+      data[i] = i < pre ? 0 : lpv * Math.pow(1 - k, 3.2) * (1 + .15 * Math.sin(i * .0007 + ch));
+    }
+  }
+  const conv = ctx.createConvolver(); conv.buffer = ir;
+  const wet = ctx.createGain(); wet.gain.value = .55;
+  const hpv = ctx.createBiquadFilter(); hpv.type = 'highpass'; hpv.frequency.value = 160;
+  const shelf = ctx.createBiquadFilter(); shelf.type = 'lowshelf'; shelf.frequency.value = 120; shelf.gain.value = -6;
+  hpv.connect(conv); conv.connect(shelf); shelf.connect(wet); wet.connect(master); verb = hpv;
+};
+const sb = $('snd');
+/* sound is on by default; browsers only let it start after the first touch, click or key anywhere on the page */
+const wake = () => {
+  try {
+    if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); buildGraph(ac); }
+    if (ac.state !== 'running') ac.resume();
+  } catch (e) { sb.textContent = 'sound unavailable'; }
+};
+['pointerdown', 'pointerup', 'mousedown', 'click', 'keydown', 'touchstart', 'touchend', 'wheel'].forEach(ev => window.addEventListener(ev, wake, { passive: true }));
+sb.addEventListener('click', () => {
+  wake(); on = !on;
+  sb.setAttribute('aria-pressed', on); sb.textContent = on ? 'sound on · tap to mute' : 'tap here to turn the sound on';
+});
+const send = (node, dry, wetAmt) => {
+  const g1 = ac.createGain(), g2 = ac.createGain(); g1.gain.value = dry; g2.gain.value = wetAmt;
+  node.connect(g1); node.connect(g2); g1.connect(master); g2.connect(verb);
+};
+/* the Geiger click: a sharp tick that rings out into the big room */
+const tick = (v, t0 = 0) => {
+  if (!on || !ac || ac.state !== 'running') return;
+  const t = ac.currentTime + t0;
+  const n = ac.createBufferSource(), b = ac.createBuffer(1, 180, ac.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 2);
+  const hp = ac.createBiquadFilter(), bp = ac.createBiquadFilter(), g = ac.createGain();
+  hp.type = 'highpass'; hp.frequency.value = 1800; bp.type = 'peaking'; bp.frequency.value = 3200; bp.gain.value = 6; bp.Q.value = 1.4;
+  g.gain.value = v * .9;
+  n.buffer = b; n.connect(hp); hp.connect(bp); bp.connect(g); send(g, .8, 2.2); n.start(t);
+};
+/* each drop is a soft glass bell: a sine and its octave, filtered warm, walking a pentatonic, blooming in the big room */
+const BELLS = [62, 64, 67, 69, 71, 74, 76, 79, 81, 83, 86];
+let bellAt = 4;
+const waterDrop = (vol = 1, t0 = 0, leap = false) => {
+  if (!on || !ac || ac.state !== 'running') return;
+  /* never the same note twice in a row; room three leaps anywhere in the scale */
+  const prev = bellAt;
+  if (leap) { do { bellAt = Math.floor(Math.random() * BELLS.length); } while (bellAt === prev); }
+  else {
+    const step = (Math.random() < .5 ? -1 : 1) * (Math.random() < .7 ? 1 : 2);
+    bellAt = prev + step; if (bellAt < 0 || bellAt >= BELLS.length) bellAt = prev - step;
+  }
+  const hz = 440 * Math.pow(2, (BELLS[bellAt] - 69) / 12), t = ac.currentTime + t0;
+  const g = ac.createGain(), f = ac.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 2400; f.Q.value = .2;
+  const o1 = ac.createOscillator(), o2 = ac.createOscillator(), g2 = ac.createGain();
+  o1.type = 'sine'; o1.frequency.value = hz; o2.type = 'sine'; o2.frequency.value = hz * 2; g2.gain.value = .18;
+  o1.connect(f); o2.connect(g2); g2.connect(f); f.connect(g);
+  let out = g; if (ac.createStereoPanner) { const pn = ac.createStereoPanner(); pn.pan.value = (Math.random() - .5) * .8; g.connect(pn); out = pn; }
+  send(out, .55, 1.3);
+  const lvl = .16 * vol * (.75 + Math.random() * .4);
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(lvl, t + .02); g.gain.exponentialRampToValueAtTime(.0005, t + 5.5);
+  o1.start(t); o2.start(t); o1.stop(t + 5.6); o2.stop(t + 5.6);
+  /* a faint shimmer a fifth above, breathing in late */
+  const sh = ac.createOscillator(), sg = ac.createGain(); sh.type = 'sine'; sh.frequency.value = hz * 3;
+  sg.gain.setValueAtTime(0, t); sg.gain.linearRampToValueAtTime(lvl * .07, t + .9); sg.gain.exponentialRampToValueAtTime(.0003, t + 4.5);
+  sh.connect(sg); sg.connect(verb); sh.start(t); sh.stop(t + 4.6);
+};
+const tone = (f, t0, dur, vol, slide) => {
+  if (!on || !ac || ac.state !== 'running') return;
+  const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + t0;
+  o.frequency.setValueAtTime(f, t);
+  if (slide) o.frequency.exponentialRampToValueAtTime(f * slide, t + dur);
+  g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + .012); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+  o.connect(g); g.connect(master); g.connect(rev);
+  o.start(t); o.stop(t + dur + .05);
+};
+const scale = [293.7, 349.2, 392, 440, 523.3, 587.3, 698.5, 784, 880, 1046.5];
+
+/* fog switch: clean by default */
+const fb = $('fogBtn');
+fb.addEventListener('click', () => { const f = document.body.classList.toggle('fog'); fb.setAttribute('aria-pressed', f); fb.textContent = f ? 'fog on' : 'add fog'; });
+/* starfields */
+const stars = (g, n, w, h) => { for (let i = 0; i < n; i++) { const c = el('circle', { cx: r() * w, cy: r() * h, r: .4 + r() * .9, fill: '#f1eadc' }); c.setAttribute('class', 'tw'); c.style.animationDelay = (-r() * 4) + 's'; g.appendChild(c); } };
+stars($('dStars'), 50, 360, 190);
+stars($('aStars'), 60, 360, 270);
+
+/* ---------- plate: the dream, orbs rising from the sleeper ---------- */
+const orbs = $('dOrbs');
+const rise = () => {
+  const x = 90 + Math.random() * 120, rr = 3 + Math.random() * 5;
+  const c = el('circle', { cx: x, cy: 196, r: rr * 3, fill: 'url(#orb)' });
+  c.setAttribute('class', 'float'); c.style.animationDuration = (7 + Math.random() * 4) + 's';
+  orbs.appendChild(c); later(c, 11500);
+};
+
+/* ---------- plate: the click ---------- */
+const atomsG = $('atoms'), shotsG = $('shots'), lg = $('lanternGlow'), cr = $('cRings');
+const atoms = Array.from({ length: 30 }, () => {
+  const x = 22 + r() * 180, y = 30 + r() * 190, g = el('g', {});
+  const o = el('ellipse', { cx: x, cy: y, rx: 7, ry: 2.6, fill: 'none', stroke: '#f1eadc', 'stroke-width': .5, opacity: .45, transform: `rotate(${r() * 180} ${x} ${y})` });
+  const c = el('circle', { cx: x, cy: y, r: 1.9, fill: '#f6efe2' });
+  c.setAttribute('class', 'tw'); c.style.animationDelay = (-r() * 4) + 's';
+  g.appendChild(o); g.appendChild(c); atomsG.appendChild(g); return { x, y, g, dead: 0 };
+});
+const pop = () => {
+  const live = atoms.filter(a => !a.dead); if (!live.length) return;
+  const a = live[Math.floor(Math.random() * live.length)];
+  a.dead = 1; a.g.style.opacity = .1; setTimeout(() => { a.dead = 0; a.g.style.opacity = ''; }, 9000);
+  const f = el('circle', { cx: a.x, cy: a.y, r: 26, fill: 'url(#bloom)', class: 'glow' }); shotsG.appendChild(f); later(f, 1000);
+  const len = Math.hypot(262 - a.x, 128 - a.y);
+  for (const [w, o, d] of [[7, .25, 26], [1.8, 1, 18]]) {
+    const l = el('line', { x1: a.x, y1: a.y, x2: 262, y2: 128, stroke: '#fff0b8', 'stroke-width': w, 'stroke-linecap': 'round', opacity: o });
+    l.style.strokeDasharray = `${d} ${len + 40}`;
+    l.animate([{ strokeDashoffset: d }, { strokeDashoffset: -len }], { duration: 380, easing: 'cubic-bezier(.4,0,1,1)', fill: 'forwards' });
+    shotsG.appendChild(l); later(l, 420);
+  }
+  setTimeout(() => {
+    lg.animate([{ opacity: .95 }, { opacity: 0 }], { duration: 1300, easing: 'cubic-bezier(.1,.7,.3,1)' });
+    for (let k = 0; k < 3; k++) {
+      const c = el('circle', { cx: 262, cy: 128, r: 130, stroke: GOLD, 'stroke-width': 1.2 - k * .3, fill: 'none', class: 'ring' });
+      c.style.animationDelay = (k * .18) + 's'; c.style.opacity = 0; cr.appendChild(c); later(c, 5200);
+    }
+    tick(.4);
+  }, 380);
+};
+
+/* ---------- plate: the pool ---------- */
+/* room one: a wide floor around a pool sunk two steps, 300 people on their feet, a few low couches */
+const tiersG = $('tiers'), peopleG = $('people'), rakeG = $('rake');
+[[178, 84, 212, '#1b1613'], [132, 39, 227, '#241d18'], [117, 30, 229, '#2c241d']].forEach(([rx, ry, cy, fill], i) => {
+  tiersG.appendChild(el('ellipse', { cx: 180, cy: cy + (i ? 0 : 5), rx, ry, fill: '#0c0a09' }));
+  tiersG.appendChild(el('ellipse', { cx: 180, cy, rx, ry, fill, stroke: '#8a7458', 'stroke-width': .7 }));
+});
+for (let k = 1; k < 5; k++) rakeG.appendChild(el('ellipse', { cx: 180, cy: 230.5, rx: 74 + k * 5.2, ry: 16 + k * 1.3 }));
+const folk = [];
+for (let k = 0; k < 8; k++) { const a = (k + .5) / 8 * Math.PI * 2; folk.push({ x: 180 + Math.cos(a) * 160, y: 212 + Math.sin(a) * 72, couch: 1 }); }
+for (let tries = 0; folk.length < 308 && tries < 60000; tries++) {
+  const a = r() * Math.PI * 2, q = Math.sqrt(r()), x = 180 + Math.cos(a) * (137 + (170 - 137) * q), y = 227 + (212 - 227) * q + Math.sin(a) * (42 + (80 - 42) * q);
+  if (folk.every(p => Math.hypot(p.x - x, (p.y - y) * 1.9) > (p.couch ? 13 : tries < 30000 ? 6.2 : 4.6))) folk.push({ x, y });
+}
+folk.sort((a, b) => a.y - b.y).forEach(({ x, y, couch }) => {
+  const k = .62 + (y - 130) / 330;
+  if (couch) { peopleG.appendChild(el('rect', { x: x - 11 * k, y: y - 5 * k, width: 22 * k, height: 7 * k, rx: 2.4 * k, fill: '#4a3424', stroke: '#9a7a58', 'stroke-width': .4 })); return; }
+  peopleG.appendChild(el('path', { d: `M${x - 2.7 * k} ${y}V${y - 9 * k}q${2.7 * k} ${-4.4 * k} ${5.4 * k} 0V${y}z`, fill: '#0a0908', stroke: '#a88a66', 'stroke-width': .38 }));
+  peopleG.appendChild(el('circle', { cx: x, cy: y - 13.4 * k, r: 2.1 * k, fill: '#0a0908', stroke: '#a88a66', 'stroke-width': .38 }));
+});
+let tally = 1204881;
+const tallyEl = $('tally');
+
+const pools = [
+  { rip: $('ripples'), ceil: $('ceil'), drop: $('drop'), glow: $('poolGlow'), y0: 141, dy: 80, tr: [138, 154], p: [232, 68, 14], c: [30, 230, 26], sp: 14 },
+  { rip: $('ripplesC'), ceil: $('ceilC'), drop: $('dropC'), glow: $('poolGlowC'), y0: 160, dy: 74, tr: [156, 176], p: [246, 158, 33], c: [34, 230, 26], sp: 18 }
+];
+const dripOne = P => {
+  P.glow.animate([{ opacity: .9 }, { opacity: 0 }], { duration: 1100, easing: 'cubic-bezier(.1,.7,.3,1)' });
+  const g = el('g', {}); P.drop.appendChild(g); later(g, 760);
+  g.appendChild(el('line', { x1: 180, y1: P.tr[0], x2: 180, y2: P.tr[1], stroke: '#ffe7a0', 'stroke-width': 1.2, opacity: .5, 'stroke-linecap': 'round' }));
+  g.appendChild(el('path', { d: `M180 ${P.y0}c-4.5 8-4.5 13 0 14c4.5-1 4.5-6 0-14z`, fill: '#fff6dc' }));
+  g.animate([{ transform: 'translateY(0)' }, { transform: `translateY(${P.dy}px)` }], { duration: 720, easing: 'cubic-bezier(.55,0,1,.6)', fill: 'forwards' });
+  setTimeout(() => {
+    const splash = el('circle', { cx: 180, cy: P.p[0], r: P.sp, fill: 'url(#bloom)', class: 'glow' }); P.rip.appendChild(splash); later(splash, 1000);
+    for (let k = 0; k < 4; k++) {
+      const w = el('ellipse', { cx: 180, cy: P.p[0], rx: P.p[1], ry: P.p[2], fill: 'none', stroke: GOLD, 'stroke-width': 1.6 - k * .3, class: 'ring' });
+      w.style.animationDelay = (k * .32) + 's'; w.style.opacity = 0; P.rip.appendChild(w); later(w, 6000);
+      const c = el('ellipse', { cx: 180, cy: P.c[0], rx: P.c[1], ry: P.c[2], fill: 'none', stroke: '#ffe7a0', 'stroke-width': 2.2 - k * .4, class: 'ring' });
+      c.style.animationDelay = (.12 + k * .32) + 's'; c.style.opacity = 0; P.ceil.appendChild(c); later(c, 6000);
+    }
+  }, 720);
+};
+const drip = () => {
+  tick(.4); tally++; tallyEl.textContent = tally.toLocaleString('en-US');
+  waterDrop(1, .72);
+  pools.forEach(dripOne);
+};
+
+/* ---------- plate: the tree ---------- */
+const DEPTH = 9, segs = new Map(), br = $('branches'), tipsG = $('tips'), pathsG = $('paths'), spark = $('sparkDot');
+const h = p => { let v = 7; for (const ch of p) v = (v * 31 + ch.charCodeAt(0)) % 1009; return v / 1009 - .5; };
+const shade = d => { const k = d / DEPTH; return `rgb(${Math.round(22 + 120 * k)},${Math.round(14 + 90 * k)},${Math.round(12 + 40 * k)})`; };
+const grow = (x0, y0, a, len, d, p) => {
+  if (d > DEPTH) return;
+  const rad = a * Math.PI / 180, x1 = x0 + len * Math.cos(rad), y1 = y0 + len * Math.sin(rad);
+  segs.set(p, { x0, y0, x1, y1, d });
+  br.appendChild(el('line', { x1: x0, y1: y0, x2: x1, y2: y1, stroke: shade(d), 'stroke-width': Math.max(.45, (DEPTH + 1 - d) ** 1.25 * .42) }));
+  if (d === DEPTH && r() < .5) { const t = el('circle', { cx: x1, cy: y1, r: .9 + r() * 1.2, fill: GOLD }); t.setAttribute('class', 'tw'); t.style.animationDelay = (-r() * 4) + 's'; tipsG.appendChild(t); }
+  const sp = 20 + h(p) * 12;
+  grow(x1, y1, a - sp + h(p + 'a') * 9, len * .77, d + 1, p + 'L');
+  grow(x1, y1, a + sp + h(p + 'b') * 9, len * .77, d + 1, p + 'R');
+};
+grow(180, 296, -90, 54, 0, '');
+/* room two, to scale: the same tree, huge, at the far end of the room */
+const segsR = new Map(), brR = $('branchesR'), tipsR = $('tipsR'), pathsR = $('pathsR'), sparkR = $('sparkR');
+const growR = (x0, y0, a, len, d, p) => {
+  if (d > DEPTH) return;
+  const rad = a * Math.PI / 180, x1 = x0 + len * Math.cos(rad), y1 = y0 + len * Math.sin(rad);
+  segsR.set(p, { x0, y0, x1, y1, d });
+  brR.appendChild(el('line', { x1: x0, y1: y0, x2: x1, y2: y1, stroke: shade(d), 'stroke-width': Math.max(.4, (DEPTH + 1 - d) ** 1.2 * .45) }));
+  if (d === DEPTH && r() < .45) { const t = el('circle', { cx: x1, cy: y1, r: .7 + r(), fill: GOLD }); t.setAttribute('class', 'tw'); t.style.animationDelay = (-r() * 4) + 's'; tipsR.appendChild(t); }
+  const sp = 27 + h(p) * 12;
+  growR(x1, y1, a - sp + h(p + 'a') * 9, len * .8, d + 1, p + 'L');
+  growR(x1, y1, a + sp + h(p + 'b') * 9, len * .8, d + 1, p + 'R');
+};
+growR(180, 234, -90, 46, 0, '');
+/* 300 people lying like spokes around the trunk, heads in */
+const crowdT = $('crowdT'), crowdTBack = $('crowdTBack');
+const KY = 66 / 186;
+[[46, 26], [68, 38], [90, 48], [112, 56], [134, 62], [156, 70]].forEach(([rx, n], ring) => {
+  for (let k = 0; k < n; k++) {
+    const a = (k + ring * .37) / n * Math.PI * 2, ca = Math.cos(a), sa = Math.sin(a);
+    const P = (rr, off) => [180 + ca * rr - sa * off, 236 + (sa * rr + ca * off) * KY];
+    const inner = rx - 5, outer = rx + 13, wd = 4.5;
+    const q = [P(inner, -wd), P(outer, -wd), P(outer, wd), P(inner, wd)];
+    const g = sa < -.05 ? crowdTBack : crowdT;
+    g.appendChild(el('path', { d: 'M' + q.map(v => v.map(n => n.toFixed(1)).join(' ')).join('L') + 'Z', fill: '#2c241c', stroke: '#7a6650', 'stroke-width': .4 }));
+    const [hx, hy] = P(inner + 3, 0), [bx, by] = P(inner + 10, 0);
+    g.appendChild(el('line', { x1: hx, y1: hy, x2: bx, y2: by, stroke: '#0a0908', 'stroke-width': 3.6 * (.75 + .25 * (sa + 1)), 'stroke-linecap': 'round' }));
+    g.appendChild(el('circle', { cx: hx, cy: hy, r: 1.8 * (.8 + .2 * (sa + 1)), fill: '#0a0908', stroke: '#e0b878', 'stroke-width': .45 }));
+  }
+});
+const fut = $('futons');
+for (let i = 0; i < 6; i++) {
+  const x = 22 + i * 55;
+  fut.appendChild(el('rect', { x, y: 288, width: 46, height: 9, rx: 2, fill: '#0d0b0a', stroke: '#6a4a2a', 'stroke-width': .6 }));
+  fut.appendChild(el('ellipse', { cx: x + 7, cy: 286, rx: 4, ry: 3.2, fill: '#0d0b0a', stroke: '#6a4a2a', 'stroke-width': .6 }));
+}
+let sparkRun = null, sparkRunR = null;
+const climb = () => {
+  tick(.25);
+  let p = '', pts = [], idx = 3;
+  const s0 = segs.get(''); pts.push(`M${s0.x0} ${s0.y0}L${s0.x1} ${s0.y1}`);
+  for (let i = 0; i < DEPTH; i++) {
+    const right = Math.random() < .5; p += right ? 'R' : 'L';
+    const sg = segs.get(p); pts.push(`L${sg.x1} ${sg.y1}`);
+    idx = Math.max(0, Math.min(scale.length - 1, idx + (right ? 1 : -1)));
+    tone(scale[idx], .14 + i * .13, .6, .07);
+  }
+  const halo = el('path', { d: pts.join(''), stroke: GOLD, 'stroke-width': 10, 'stroke-opacity': .18 });
+  const path = el('path', { d: pts.join(''), stroke: '#ffe7a0', 'stroke-width': 2 });
+  pathsG.appendChild(halo); pathsG.appendChild(path);
+  const len = path.getTotalLength();
+  for (const q of [halo, path]) { q.style.setProperty('--len', len); q.setAttribute('class', 'climb'); }
+  later(path, 5000); later(halo, 5000);
+  sparkRun = { path, len, t0: performance.now() };
+  const pr = [], s0r = segsR.get(''); pr.push(`M${s0r.x0} ${s0r.y0}L${s0r.x1} ${s0r.y1}`);
+  for (let i = 1; i <= DEPTH; i++) { const sg = segsR.get(p.slice(0, i)); pr.push(`L${sg.x1} ${sg.y1}`); }
+  const haloR = el('path', { d: pr.join(''), stroke: GOLD, 'stroke-width': 8, 'stroke-opacity': .2 });
+  const pathR = el('path', { d: pr.join(''), stroke: '#ffe7a0', 'stroke-width': 1.7 });
+  pathsR.appendChild(haloR); pathsR.appendChild(pathR);
+  const lenR = pathR.getTotalLength();
+  for (const q of [haloR, pathR]) { q.style.setProperty('--len', lenR); q.setAttribute('class', 'climb'); }
+  later(pathR, 5000); later(haloR, 5000);
+  sparkRunR = { path: pathR, len: lenR, t0: performance.now() };
+};
+const moveOne = (run, dot, r0) => {
+  if (!run) return null;
+  const k = (performance.now() - run.t0) / 1300;
+  if (k >= 1.6) { dot.setAttribute('opacity', 0); return null; }
+  const kk = Math.min(1, k), pt = run.path.getPointAtLength(kk * kk * run.len);
+  dot.setAttribute('cx', pt.x); dot.setAttribute('cy', pt.y);
+  dot.setAttribute('r', k < 1 ? r0 : r0 + (k - 1) * 30);
+  dot.setAttribute('opacity', k < 1 ? 1 : Math.max(0, 1 - (k - 1) / .6));
+  return run;
+};
+const moveSpark = () => { sparkRun = moveOne(sparkRun, spark, 12); sparkRunR = moveOne(sparkRunR, sparkR, 9); };
+
+/* ---------- room three, to scale ---------- */
+const crowdW = $('crowdW');
+(() => {
+  let d = '';
+  for (let x = 16; x <= 344; x += 20.5) d += `M${x} 24V184`;
+  for (let y = 24; y <= 184; y += 26.7) d += `M16 ${y}H344`;
+  $('kumiko').setAttribute('d', d);
+})();
+[26, 27, 28, 29, 30, 31, 31, 32, 33, 33].forEach((n, i) => { /* 300 people on their feet, seen from behind */
+  const y = 262 + i * 9.4, k = .62 + i * .052, wRow = 166 + i * 3, step = wRow * 2 / n;
+  for (let q = 0; q < n; q++) {
+    const x = 180 - wRow + step * (q + .5) + (i % 2 ? step * .45 : 0) + (r() - .5) * 3, yy = y + (r() - .5) * 2.4, t = k * (.94 + r() * .12);
+    crowdW.appendChild(el('path', { d: `M${x - 4.4 * t} ${yy + 6 * t}V${yy - 7 * t}q${4.4 * t} ${-6 * t} ${8.8 * t} 0V${yy + 6 * t}z`, fill: '#050403', stroke: '#e09a5a', 'stroke-width': .42 }));
+    crowdW.appendChild(el('circle', { cx: x, cy: yy - 13.2 * t, r: 3 * t, fill: '#050403', stroke: '#e09a5a', 'stroke-width': .42 }));
+  }
+});
+const sb2 = $('shadowBranch'), blooms = $('wallBlooms'), wg = $('wakeGlow');
+const shadowGrow = (x0, y0, a, len, d) => {
+  if (d > 7) return;
+  const rad = a * Math.PI / 180, x1 = x0 + len * Math.cos(rad), y1 = y0 + len * Math.sin(rad);
+  sb2.appendChild(el('line', { x1: x0, y1: y0, x2: x1, y2: y1, 'stroke-width': Math.max(.6, (8 - d) * 1.1) }));
+  const k = 18 + r() * 14;
+  shadowGrow(x1, y1, a - k, len * (.72 + r() * .1), d + 1);
+  shadowGrow(x1, y1, a + k * .8, len * (.7 + r() * .1), d + 1);
+};
+shadowGrow(372, 190, -148, 66, 0);
+const turn = () => {
+  tick(.3); waterDrop(.8, .65, true); padTurn();
+  wg.animate([{ opacity: .95 }, { opacity: .3 }], { duration: 1100, easing: 'cubic-bezier(.1,.7,.3,1)' });
+  const dg = el('g', {}); $('wakeDrop').appendChild(dg); later(dg, 700);
+  dg.appendChild(el('path', { d: 'M180 100c-3.5 6-3.5 10 0 11c3.5-1 3.5-5 0-11z', fill: '#fff6dc' }));
+  dg.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(98px)' }], { duration: 650, easing: 'cubic-bezier(.55,0,1,.6)', fill: 'forwards' });
+  setTimeout(() => {
+    for (let k = 0; k < 3; k++) {
+      const c = el('ellipse', { cx: 180, cy: 206, rx: 150, ry: 16, stroke: '#ffe7a0', 'stroke-width': 1.3 - k * .3, class: 'ring' });
+      c.style.animationDelay = (k * .3) + 's'; c.style.opacity = 0; $('wallPool').appendChild(c); later(c, 6000);
+    }
+    $('reflection').animate([{ transform: 'translateX(0)' }, { transform: 'translateX(2px) scaleY(.98)' }, { transform: 'translateX(-2px)' }, { transform: 'translateX(1px) scaleY(1.01)' }, { transform: 'translateX(0)' }], { duration: 1600, easing: 'ease-out' });
+  }, 650);
+  const x = 50 + Math.random() * 260, y = 60 + Math.random() * 100;
+  const glow = el('circle', { cx: x, cy: y, r: 46, fill: 'url(#bloom)', class: 'glow' }); blooms.appendChild(glow); later(glow, 1000);
+  for (let k = 0; k < 3; k++) {
+    const c = el('ellipse', { cx: x, cy: y, rx: 90, ry: 60, stroke: '#fff1c8', 'stroke-width': 1.4 - k * .3, class: 'ring' });
+    c.style.animationDelay = (k * .3) + 's'; c.style.opacity = 0; blooms.appendChild(c); later(c, 6000);
+  }
+};
+const drawBraid = () => {};
+
+
+/* room three: no melody, just whispers. Each click, a few voices murmur from all around and dissolve into the room */
+let noiseBuf = null;
+const VOWELS = [[800, 1200], [500, 1900], [300, 2300], [500, 900], [350, 800], [650, 1700]];
+const whisperVoice = (at, pan, lvl) => {
+  if (!noiseBuf) { noiseBuf = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate); const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
+  const out = ac.createGain(); out.gain.value = lvl;
+  let dest = out; if (ac.createStereoPanner) { const pn = ac.createStereoPanner(); pn.pan.value = pan; out.connect(pn); dest = pn; }
+  send(dest, .35, 1.4);
+  let t = at; const syl = 3 + Math.floor(Math.random() * 5);
+  for (let k = 0; k < syl; k++) {
+    const len = .09 + Math.random() * .16, src = ac.createBufferSource(); src.buffer = noiseBuf;
+    const env = ac.createGain(); env.gain.setValueAtTime(0, t);
+    if (Math.random() < .25) { /* an s or sh */
+      const hp = ac.createBiquadFilter(); hp.type = 'bandpass'; hp.frequency.value = 4200 + Math.random() * 2500; hp.Q.value = 1.2;
+      src.connect(hp); hp.connect(env);
+      env.gain.linearRampToValueAtTime(.35, t + .03); env.gain.linearRampToValueAtTime(0, t + len);
+    } else { /* a breathy vowel: two formants on noise */
+      const [f1, f2] = VOWELS[Math.floor(Math.random() * VOWELS.length)], s1 = ac.createBiquadFilter(), s2 = ac.createBiquadFilter(), g2 = ac.createGain();
+      s1.type = s2.type = 'bandpass'; s1.frequency.value = f1 * (.9 + Math.random() * .2); s2.frequency.value = f2 * (.9 + Math.random() * .2); s1.Q.value = 9; s2.Q.value = 11; g2.gain.value = .7;
+      src.connect(s1); src.connect(s2); s1.connect(env); s2.connect(g2); g2.connect(env);
+      env.gain.linearRampToValueAtTime(1.6, t + len * .35); env.gain.linearRampToValueAtTime(0, t + len);
+    }
+    env.connect(out); src.start(t, Math.random() * 1.5, len + .02);
+    t += len + (Math.random() < .3 ? .12 + Math.random() * .15 : .015);
+  }
+};
+const padTurn = () => {
+  if (!on || !ac || ac.state !== 'running') return;
+  const n = 3 + Math.floor(Math.random() * 4), t = ac.currentTime;
+  for (let v = 0; v < n; v++) whisperVoice(t + .9 + Math.random() * 1.8, (Math.random() - .5) * 1.6, .1 + Math.random() * .08);
+};
+
+/* ---------- the dream mirror: tap to unfold the ceiling ---------- */
+{
+  const mp = $('mirrorPanel'), ms = $('treeRoom'), mr = $('mirrorRefl'), hint = $('mirrorHint');
+  let open = false, t0 = 0, from = 0;
+  const ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  const set = k => {
+    const sy = Math.max(.001, k);
+    mr.setAttribute('transform', `translate(0,25) scale(1,${sy}) translate(0,-25)`);
+    mr.setAttribute('opacity', Math.min(1, k * 1.4));
+    const top = -40 - 240 * k; ms.setAttribute('viewBox', `0 ${top} 360 ${330 - top}`);
+  };
+  const step = now => {
+    const d = Math.min(1, (now - t0) / 1800), e = ease(d), k = from + ((open ? 1 : 0) - from) * e;
+    set(k); if (d < 1) requestAnimationFrame(step); else from = open ? 1 : 0;
+  };
+  const toggle = () => {
+    open = !open; hint.textContent = open ? 'tap to fold the mirror away' : 'the ceiling is a mirror · tap to look up';
+    t0 = performance.now(); requestAnimationFrame(step);
+  };
+  mp.addEventListener('click', toggle);
+  mp.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+  window.__mirror = k => { open = k > 0; from = k; set(k); };
+}
+/* ---------- run each plate only while it is on screen ---------- */
+const jobs = [
+  { node: orbs.ownerSVGElement, fire: rise, rate: 1600 },
+  { node: $('atomArt'), fire: pop, rate: 2200 },
+  { node: $('poolArt'), fire: drip, rate: 2600 },
+  { node: $('treeArt'), fire: climb, rate: 2600 },
+  { node: $('treeRoom'), fire: climb, rate: 2600, shared: 'tree' },
+  { node: $('poolClose'), fire: drip, rate: 2600, shared: 'pool' },
+  { node: $('wakeRoom'), fire: turn, rate: 3000 }
+];
+window.__fire = () => { pop(); drip(); climb(); rise(); rise(); turn(); drawBraid(performance.now()); };
+const plateIO = new IntersectionObserver(es => es.forEach(e => { const j = jobs.find(q => q.node === e.target); if (j) j.vis = e.isIntersecting; }));
+jobs.forEach(j => { if (j.node && j.node.isConnected) plateIO.observe(j.node); j.next = performance.now() + 400 + Math.random() * 1200; });
+const loop = now => {
+  const visTree = jobs[3].vis || jobs[4].vis, visPool = jobs[2].vis || jobs[5].vis;
+  for (const j of jobs) if (now > j.next) {
+    const ok = j.fire === climb ? visTree : j.fire === drip ? visPool : j.vis;
+    if (ok && !reduce && !document.hidden && !j.shared) j.fire();
+    j.next = now + Math.max(500, wait(j.rate));
+  }
+  moveSpark(now);
+
+  requestAnimationFrame(loop);
+};
+requestAnimationFrame(loop);
+}
+
+</script>
+</body></html>
