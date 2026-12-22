@@ -50,7 +50,6 @@ The tree room is a **fixed show**, once an hour. Four shows, at 6, 7, 8 and 9 pm
 - Room sizes and pool depth, once there is a stage. Concrete stage floors cannot be dug into, so a sunken pool means a raised deck.
 - Bag and coat check, or not.
 - How fast the bar's light rises. What else the shop sells. Staff. Card cost and wax seal design.
-- The brief (`index.html`) still says 150 people a show and describes seating in room three. It has not been updated to the fixed-show plan.
 
 ## Next steps
 
@@ -78,7 +77,7 @@ The tree room is a **fixed show**, once an hour. Four shows, at 6, 7, 8 and 9 pm
 
 ## Working on it
 
-- `index.html` is edited by hand. It is the source.
+- `index.html` is edited by hand. It is the source, and it matches the walkthrough as of 22 December (300 a show, everyone standing in the pool and dawn rooms). The walkthrough reads its room drawings, sound and animation code from this file when it is built, so change a drawing here, then rebuild.
 - `walkthrough.html` is **built**. Edit `src/build_walkthrough.py` (all the words), `src/floorplan.js` (the moving plan), `src/card.html`, or `src/make_drawings.py` (timetable and hum), then from the repo root:
 
 ```
