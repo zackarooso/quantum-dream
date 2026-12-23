@@ -20,23 +20,25 @@ Copies also exist as Claude artifacts in Zack's account: brief `e9599b96-25ef-4b
 
 Every night you fall asleep and something happens that cannot be predicted. An audience moves together through one night's sleep, in three rooms. A real Geiger counter, built by hand as a lantern of washi paper and glass, picks up atoms breaking apart at random. Each click chooses what everyone sees and hears. Nature is in every room, and every room holds a mirror (water, ceiling, water): things become real because they are watched.
 
-## How a night works now (decided 22 December, Zack and Cedd by phone)
+## How a night works now (22 December by phone; timing changed 23 December to Cedd's 90-minute plan)
 
-The tree room is a **fixed show**, once an hour. Four shows, at 6, 7, 8 and 9 pm. Doors open at 5 and close at 11. Example, the 6 pm show:
+The tree room is a **fixed show**, once an hour. Four shows a night. **The ticket time is when you arrive: 5, 6, 7 or 8 pm.** The tree starts half an hour later, and it is 90 minutes from ticket time to the bar. Doors open at 5 and close at 10:30. Example, the 5 pm ticket:
 
 | time | where |
 |---|---|
-| 5:00 | Room 1, the pool room. Arrive any time in the hour before. Free tea and water. Nothing is sold here. |
-| 6:00 | Room 2, the tree room. About 15 minutes to load in. |
-| 6:15 | The dream, 30 minutes, everyone lying on futons round a real tree under a mirror ceiling. |
-| 6:45 | Out, straight into Room 3A, the shadow of the dawn room. No waiting room between. |
-| 6:55 | The waking, about 10 minutes, **standing only**. The paper wall goes red to gold over a long reflecting pool. Everyone says "I am lucid in this dream." Then 5 to 7 minutes of music made from every night so far. |
-| 7:05 | Room 3B, the New Awakening Bar (Cedd's name), behind a heavy curtain. Breakfast in the evening: coffee, pastries, Bloody Marys, mimosas. Stay as long as you like. Then the shop, then out past the pool room. |
+| 5:00 | Room 1, the pool room, half an hour. Free tea and water. Nothing is sold here. |
+| 5:30 | Room 2, the tree room. Up to 20 minutes to load in. |
+| 5:50 | The dream, 25 minutes (was 30), everyone lying on futons round a real tree under a mirror ceiling. |
+| 6:15 | Out, straight into Room 3A, the shadow of the dawn room. No waiting room between. |
+| 6:20 | The waking, about 10 minutes, **standing only**. The paper wall goes red to gold over a long reflecting pool. Everyone says "I am lucid in this dream." Then 5 to 7 minutes of music made from every night so far. |
+| 6:30 | Room 3B, the New Awakening Bar (Cedd's name), behind a heavy curtain. Breakfast in the evening: coffee, pastries, Bloody Marys, mimosas. Stay as long as you like. Then the shop, then out past the pool room. |
+
+What is tight (also in the walkthrough, under "Where It Is Tight"): 300 people through the door in half an hour; 300 lying down in 20 minutes; 15 minutes to empty and reset the tree room; wide doors to the dawn room; no entry once everyone is lying down. The earlier plan, tree shows at 6 to 9, is saved as `archive/walkthrough_shows_6_to_9.html`.
 
 - **Size:** 250 a show as the estimate, 300 sold out. Four shows is 1,000 a night, 1,200 sold out: Cedd's numbers.
 - **Futons are just futons.** No lights, vibration or pressure pads. The tree listens for stillness with microphones and motion sensors around the room.
 - **The hum:** binaural beats, low beneath the sound design. Theta in the pool room, delta in the tree room, alpha and theta crossover in the dawn room. Cedd's idea; Zack knows the science wants headphones and wants it in anyway.
-- **Two dawns:** a quick one on the paper wall for each show, and a slow one in the bar, from evening dim to full morning by about 10:45 pm. The bar never dims.
+- **Two dawns:** a quick one on the paper wall for each show, and a slow one in the bar, from evening dim to full morning by about 10:15 pm. The bar never dims.
 - **Two lanterns, one heartbeat:** one Geiger tube drives the lanterns in the pool room and the dawn room, joined by a thin glass line that carries a silent gold pulse over the tree.
 - **Phones:** kept, photos and video welcome, no flash anywhere, none in the tree room.
 - **The card:** the ticket is a blank washi card with a chip holding one web link. It is tied to your show at the front door, gets a wax seal at the bar, and plays your piece when you tap a phone to it at home. No printer.
@@ -46,7 +48,7 @@ The tree room is a **fixed show**, once an hour. Four shows, at 6, 7, 8 and 9 pm
 ## Still open
 
 - How many futons really fit round the tree.
-- Can 300 people be lying down in the dark in 15 minutes? Test early.
+- Can 300 people be lying down in the dark in 20 minutes? Test early.
 - Room sizes and pool depth, once there is a stage. Concrete stage floors cannot be dug into, so a sunken pool means a raised deck.
 - Bag and coat check, or not.
 - How fast the bar's light rises. What else the shop sells. Staff. Card cost and wax seal design.

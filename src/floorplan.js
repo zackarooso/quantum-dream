@@ -33,13 +33,13 @@ const spotWake = () => ({ x: rand(724, 872), y: rand(124, 256) });
 const spotBar = () => ({ x: rand(724, 872), y: rand(318, 430) });
 
 /* ---- the night ---- */
-/* four tree shows: load in for 15 minutes, dream for 30, walk out into the dawn */
-const START = 17 * 60, CLOSE = 22.75 * 60, SHOWS = [18, 19, 20, 21].map(h => h * 60), LOAD = 15, DREAM = 30, OUT = 9, WAKE_AT = 55, WAKE = 10;
+/* four shows, tickets for 5, 6, 7 and 8; the tree half an hour after: load in for 20 minutes, dream for 25, walk out into the dawn */
+const START = 17 * 60, CLOSE = 22.25 * 60, SHOWS = [17.5, 18.5, 19.5, 20.5].map(h => h * 60), LOAD = 20, DREAM = 25, OUT = 5, WAKE_AT = 50, WAKE = 10;
 let PER = 250, G, t, plan, total, playing = true, speed = 1, pulses = [], flashA = 0, flashB = 0;
 const reset = () => {
   G = []; t = START; total = 0; FUT.forEach(f => f.who = null);
   plan = [];
-  SHOWS.forEach(S => { const seats = FUT.map((_, i) => i).sort(() => Math.random() - .5); for (let i = 0; i < PER; i++) plan.push({ at: S - 60 + 56 * Math.pow(Math.random(), .75), S, seat: seats[i] }); });
+  SHOWS.forEach(S => { const seats = FUT.map((_, i) => i).sort(() => Math.random() - .5); for (let i = 0; i < PER; i++) plan.push({ at: S - 33 + 30 * Math.random(), S, seat: seats[i] }); });
   plan.sort((a, b) => a.at - b.at);
 };
 reset();
