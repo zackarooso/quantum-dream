@@ -16,8 +16,6 @@ Last updated: 22 December 2026
 
 Copies also exist as Claude artifacts in Zack's account: brief `e9599b96-25ef-4b35-b184-52106c0fdf49`, walkthrough `a0476e34-b159-43b1-85fa-b65329193f23`.
 
-**Brainstorm list:** [`IDEAS.md`](IDEAS.md) holds ideas Zack likes that are not decided. They stay out of the brief and the walkthrough until he says so.
-
 ## The idea in short
 
 Every night you fall asleep and something happens that cannot be predicted. An audience moves together through one night's sleep, in three rooms. A real Geiger counter, built by hand as a lantern of washi paper and glass, picks up atoms breaking apart at random. Each click chooses what everyone sees and hears. Nature is in every room, and every room holds a mirror (water, ceiling, water): things become real because they are watched.
