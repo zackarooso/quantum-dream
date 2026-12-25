@@ -26,13 +26,25 @@ Last added to: 25 December 2026.
 - A flash every couple of seconds, at random, is ideal. Constant clicking would be an anticlimax. Each click blooms and fades slowly.
 - No radioactive source. It only listens to what is already in the room.
 
-## The drop
+## From the click to the water (the design for now)
 
-- Each click opens a tiny valve that lets go of one drop, always the same size.
-- It lands dead centre and makes perfectly even circles, going out in all directions.
-- The lantern hangs low, a few feet over the water. The valve hides in its base and the water line runs up the cable, so the drop falls out of the lantern itself.
-- Not from the ceiling: a long fall drifts off centre and splashes.
-- The light flashes on the click, then the drop lands a beat later. From three feet up, that is a little under half a second.
+1. **Click.** The lantern flashes. It hangs high, above everyone's heads, so the whole room can see it.
+2. **A bead of light runs down** a thin clear rod from the lantern to the water. Between clicks the rod is almost dark, so it disappears.
+3. **One drop falls** from a tiny dark nozzle at the bottom of the rod, just above the water, as the bead arrives.
+4. **Rings spread** in perfect circles, through the lantern's reflection.
+
+- You can watch the cause become the effect. It speaks the same language as the glass line that carries the pulses over the tree.
+- The rod holds the light strip and the water line, so lantern, rod and nozzle are one piece. The nozzle adds weight at the bottom.
+- Why not drop it from the lantern: from that high it lands too fast and splashes. A clear tube would stop the wind, but not the speed.
+
+## Making every ripple the same
+
+- **Same drop:** the same valve, open for the same few milliseconds, fed from water kept at a steady pressure.
+- **Same fall:** a short, fixed drop, and a pool kept topped up to the same level.
+- **Same spot:** every drop lands in the exact centre, so a flurry still looks right. Each new set of rings sits inside the last one.
+- **A calm edge:** ripples that bounce back off the side are what would spoil the circles. A gently sloping edge, like a tiny beach under the gravel ring, should soak them up.
+- **A flurry:** if two clicks come almost together, the second drop waits a fraction of a second so it doesn't land in the first one's splash. The lantern still flashes for every click, and no drop is ever skipped.
+- **If one drop is too small for a big pool:** a small disc hidden just under the surface could give the same gentle push each time a drop lands, for bigger rings that never vary.
 
 ## The pool
 
@@ -49,14 +61,17 @@ Last added to: 25 December 2026.
 ## Lights
 
 - Run it on DMX from Zack's own code. Small fixtures in the studio, bigger ones on the stage, same code.
+- Proper Macs, not Raspberry Pis, so fixing things is easy in both places. One for the studio. For the stage, one per room and a spare.
 - LED strips may suit the dawn wall.
 
 ## To find out
 
-- **Can everyone see it?** If the lantern hangs at eye level, the people at the front block it for the rest of the 300. A much bigger lantern, a raised floor at the back, or a mirror overhead could fix that.
+- **How far do one drop's rings travel** before they fade? Fine in the studio. On a big pool it may not be enough. Test this first.
+- **How to keep the rod still and straight** at stage height. A long rod can still swing or bend, and it may have to be made in sections. If it moves, the drop is no longer in the centre.
+- Can everyone see the rings? The lantern is high now, but the front rows still stand between the water and everyone behind them. People wander for half an hour, so they may simply take turns.
 - How often a real counter clicks in the room. The guess of 20 to 30 a minute is from memory. Measure it on the first kit.
 - The best height for the drop. Test a few with a tape measure.
-- How to stop ripples bouncing back off the edge and spoiling the circles. The gravel ring might soak them up.
+- How long the wait between two drops needs to be, and whether the sloped edge really calms the water.
 - How still the air has to be.
 - Paper near water and a hot light, in a public building: what fire rating does it need?
 - Who made the custom LED strips for Zack's black box piece in 2022?
